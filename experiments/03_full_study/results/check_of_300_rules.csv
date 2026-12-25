@@ -1,0 +1,21 @@
+﻿what,value
+rules read by both,300
+"same answer: YES, NO or NOT SURE",288
+agreement in %,96.0
+kappa,0.92
+both YES,141
+"both YES, same ALL or SOME",129
+kappa for ALL or SOME,0.83
+rows still to settle,0
+main number as marked by the insurer,12.6
+"final answers: of 150 marked yes, really ask",139
+"final answers: of 150 marked no, really ask",8
+final answers: main number after correction (95% interval),12.4 (11.5 to 13.1)
+"only rules that both readers marked YES: of 150 marked yes, really ask",136
+"only rules that both readers marked YES: of 150 marked no, really ask",5
+only rules that both readers marked YES: main number after correction (95% interval),11.9 (11.1 to 12.6)
+"rules that at least one reader marked YES: of 150 marked yes, really ask",139
+"rules that at least one reader marked YES: of 150 marked no, really ask",11
+rules that at least one reader marked YES: main number after correction (95% interval),12.6 (11.8 to 13.4)
+"final YES, all uses",64
+"final YES, some uses",83

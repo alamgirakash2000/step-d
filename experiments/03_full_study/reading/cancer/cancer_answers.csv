@@ -1,0 +1,146 @@
+text_id,reading_a,reading_b,reading_c,quote_a,quote_b
+c001,NO,NO,,,Drug is FDA approved for indication and regimen requested
+c002,NO,NO,,,Drug is FDA approved for indication and regimen requested
+c003,NO,NOT SURE,NO,Approved when ANY of the following inclusion criteria is met,Inadequate response or inability to tolerate Calquence.
+c004,NO,NO,,,Documentation of BRCA pathogenic variant.
+c005,NO,NO,,,Documentation of ALK Gene rearrangement.
+c006,NO,NO,,,Documentation of T315I mutation expression.
+c007,NO,NO,,,As limited by FDA labeling.
+c008,NO,NO,,,As limited by FDA labeling.
+c009,NO,NO,,,Documentation of BRAF Point mutation.
+c010,NO,NO,,,"NTRK Gene fusions, ROS-1 Gene rearrangement."
+c011,NO,NO,,,Documentation of HER2 Protein expression and Hormone receptor expression
+c012,NO,NO,,,"HER2 protein expression, Hormone Receptor expression, PIK3CA gene mutation."
+c013,NO,NO,,,"HER2 Protein overexpression, hormone receptor expression."
+c014,NO,NO,,,Documentation of NTRK Gene fusions.
+c015,NO,NO,,,Documentation of Child-Pugh liver disease stage.
+c016,NO,NO,,,Documentation of HER2 Protein overexpression.
+c017,NO,NO,,,Documentation of FGFR genomic alteration.
+c018,NO,NO,,,Documentation of RET Gene rearrangement.
+c019,NO,NO,,,Documentation of FLT3 gene mutation.
+c020,NO,NO,,,Documentation of KRAS Point mutation.
+c021,NO,NO,,,As limited by FDA labeling.
+c022,NO,NO,,,Documentation of MET exon 14 gene skipping mutation.
+c023,NO,NO,,,
+c024,YES,YES,,rationale supporting why Iclusig cannot be used in place,why Iclusig cannot be used in place of Scemblix
+c025,YES,YES,,Must first try tazarotene,Must first try tazarotene.
+c026,NO,NO,,,
+c027,NO,NO,,,
+c028,YES,YES,,rationale supporting why Calquence or Imbruvica cannot be used,why Calquence or Imbruvica cannot be used in place of
+c029,NO,NO,,Individual is concomitantly receiving a gonadotropin-releasing hormone (GnRH) analog,Individual is concomitantly receiving a gonadotropin-releasing hormone (GnRH) analog
+c030,NO,NO,,,
+c031,NO,NO,,,"For CML, Ph status, T315I status."
+c032,NO,NO,,,Individual has a diagnosis of acute myeloid leukemia (AML)
+c033,NO,NO,,,"ATC, Solid Tumors, LGG, BRAF V600 mutation status."
+c034,NO,NO,,,Individual is using as monotherapy.
+c035,YES,YES,,has comorbidities that preclude use of intensive induction chemotherapy,has comorbidities that preclude use of intensive induction chemotherapy
+c036,NO,NO,,,"For breast cancer, ER , HER2 , ESR1 status."
+c037,YES,YES,,Individual has progressed during adjuvant endocrine treatment,Individual has progressed during adjuvant endocrine treatment
+c038,NO,NO,,,Cancer has been confirmed HER2 positive.
+c039,NO,NO,,individual is unable to swallow the oral capsule dose form,individual is unable to swallow the oral capsule dose form
+c040,NO,NO,,,Individual has HER2- overexpressed/amplified confirmed by one of the following
+c041,YES,YES,,after one or more prior lines of systemic therapy,after one or more prior lines of systemic therapy
+c042,NO,NO,,has not received treatment with another RET rearrangement positive-targeted agent,individual has not received treatment with another RET rearrangement
+c043,NO,NO,,,FLT3 internal tandem duplication (ITD)-positive mutation status
+c044,NO,NO,,,Individual is using as a single agent
+c045,YES,YES,,disease progression after one or more prior lines of systemic therapy,disease progression after one or more prior lines of systemic
+c046,NO,NO,,,"For NSCLC, individual using as monotherapy."
+c047,NO,NO,,has not received treatment with another MET exon 14,has not received treatment with another MET exon 14
+c048,NO,NO,,Individual has no prior BTK inhibitor usage,Individual has no prior BTK inhibitor usage.
+c049,NO,NO,,The medication is used in combination with prednisone,The medication is used in combination with prednisone
+c050,NOT SURE,NOT SURE,,pt has ALK-positive disease AND pt has relapsed or refractory,pt has ALK-positive disease AND pt has relapsed or refractory
+c051,YES,YES,,Patient has tried at least one other tyrosine kinase inhibitor,Patient has tried at least one other tyrosine kinase inhibitor
+c052,NOT SURE,NOT SURE,,the medication is used for post-remission maintenance therapy,the medication is used for post-remission maintenance therapy
+c053,NO,NO,,this medication is used as first-line therapy,this medication is used as first-line therapy
+c054,YES,YES,,"has progressed on one of the first-line therapies, Gavreto",patient has tried Lenvima (lenvatinib capsules) or sorafenib tablets
+c055,NOT SURE,NOT SURE,,this will be used for relapsed/refractory disease,this will be used for relapsed/refractory disease
+c056,NO,NO,,either as adjuvant therapy or for recurrent or progressive disease,the patient has ROS1-positive metastatic disease
+c057,NO,NO,,Daurismo will be used in combination with cytarabine,approve if Daurismo will be used in combination with cytarabine
+c058,YES,YES,,Tried at least one endocrine therapy,Tried at least one endocrine therapy
+c059,YES,YES,,has disease progression while on adjuvant endocrine therapy,has disease progression while on adjuvant endocrine therapy
+c060,YES,YES,,patient has tried at least two prior anti-HER2 based regimens,the patient has tried at least two prior anti-HER2 based
+c061,NO,NO,,medication is used as adjuvant therapy or,the tumor is positive for neurotrophic receptor tyrosine kinase
+c062,YES,YES,,the patient has tried at least one systemic therapy,the patient has tried at least one chemotherapy regimen
+c063,YES,YES,,patient has completed one year of adjuvant therapy with trastuzumab,the patient has tried at least two prior anti-HER2 based
+c064,YES,YES,,the patient has tried TWO of the following: Gleevec,"the patient has tried TWO of the following: Gleevec, Ayvakit"
+c065,YES,YES,,previously treated with at least one systemic therapy regimen,previously treated with at least one systemic therapy regimen
+c066,NO,NO,,carcinoma and the disease is radioactive iodine-refractory,the disease is radioactive iodine-refractory
+c067,NO,NO,,,approve if the patient has FLT3-ITD mutation-positive disease
+c068,YES,YES,,the patient has tried imatinib or avapritinib tablets,the patient has tried imatinib or avapritinib tablets
+c069,YES,YES,,has been previously treated with at least one systemic regimen,previously received a chemotherapy regimen for colon or rectal cancer
+c070,NO,NO,,,ROS1-positive non-small cell lung cancer as detected by
+c071,NO,NO,,,approve if the patient has advanced or metastatic disease
+c072,NO,NO,,approve if refractory to radioactive iodine therapy,approve if refractory to radioactive iodine therapy
+c073,YES,YES,,pt tried at least two other systemic regimens,approve if pt tried at least two other systemic regimens
+c074,NO,NO,,The medication is used in combination with prednisone,The medication is used in combination with prednisone
+c075,NOT SURE,NOT SURE,,pt has ALK-positive disease AND pt has relapsed or refractory,pt has ALK-positive disease AND pt has relapsed or refractory
+c076,YES,YES,,Patient has tried at least one other tyrosine kinase inhibitor,Patient has tried at least one other tyrosine kinase inhibitor
+c077,NOT SURE,NOT SURE,,the medication is used for post-remission maintenance therapy,the medication is used for post-remission maintenance therapy
+c078,NO,NO,,this medication is used as first-line therapy,this medication is used as first-line therapy
+c079,YES,YES,,"has progressed on one of the first-line therapies, Gavreto","has progressed on one of the first-line therapies, Gavreto"
+c080,NOT SURE,NOT SURE,,this will be used for relapsed/refractory disease,this will be used for relapsed/refractory disease
+c081,NO,NO,,either as adjuvant therapy or for recurrent or progressive disease,the patient has ROS1-positive metastatic disease
+c082,YES,YES,,Tried at least one endocrine therapy,Tried at least one endocrine therapy
+c083,YES,YES,,patient has tried at least two prior anti-HER2 based regimens,the patient has tried at least two prior anti-HER2 based
+c084,NO,NO,,medication is used as adjuvant therapy or,the tumor is positive for neurotrophic receptor tyrosine kinase
+c085,YES,YES,,the patient has tried at least one systemic therapy,the patient has tried at least one chemotherapy regimen
+c086,YES,YES,,Patient has completed one year of adjuvant therapy with trastuzumab,the patient has tried at least two prior anti-HER2 based
+c087,YES,YES,,the patient has tried TWO of the following: Gleevec,"the patient has tried TWO of the following: Gleevec, Ayvakit"
+c088,YES,YES,,previously treated with at least one systemic therapy regimen,previously treated with at least one systemic therapy regimen
+c089,NO,NO,,carcinoma and the disease is radioactive iodine-refractory,the disease is radioactive iodine-refractory
+c090,NO,NO,,,approve if the patient has FLT3-ITD mutation-positive disease
+c091,YES,YES,,the patient has tried imatinib or avapritinib tablets,the patient has tried imatinib or avapritinib tablets
+c092,YES,YES,,has been previously treated with at least one systemic regimen,previously received a chemotherapy regimen for colon or rectal cancer
+c093,NO,NO,,,approve if the patient has advanced or metastatic disease
+c094,NO,NO,,approve if refractory to radioactive iodine therapy,approve if refractory to radioactive iodine therapy
+c095,YES,YES,,approve if the patient has tried Calquence or Imbruvica,approve if the patient has tried Calquence or Imbruvica
+c096,NO,NO,,,used in combination with prednisone or
+c097,NO,NO,,adjuvant treatment in adult patients following tumor resection,adjuvant treatment in adult patients following tumor resection
+c098,NOT SURE,NOT SURE,,Previously treated Philadelphia chromosome-positive chronic myeloid leukemia,Previously treated Philadelphia chromosome-positive chronic myeloid leukemia
+c099,YES,YES,,following intensive induction chemotherapy and are not able,following intensive induction chemotherapy and are not able to complete
+c100,YES,YES,,"patient had an inadequate response, is intolerant to","contraindication to at least one prior systemic therapy (e.g., corticosteroids)"
+c101,NO,NO,,"Diagnosis of progressive, metastatic medullary thyroid cancer","Diagnosis of progressive, metastatic medullary thyroid cancer"
+c102,NOT SURE,NOT SURE,,have progressed following prior treatment and have no satisfactory,have progressed following prior treatment
+c103,NOT SURE,NOT SURE,,have either progressed following treatment or have no satisfactory,progressed following treatment or have no satisfactory alternative therapy
+c104,YES,YES,,have comorbidities that preclude use of intensive induction chemotherapy,comorbidities that preclude use of intensive induction chemotherapy
+c105,YES,YES,,disease progression following at least one line of endocrine therapy,disease progression following at least one line of endocrine therapy
+c106,NOT SURE,YES,NOT SURE,"locally advanced or metastatic endocrine resistant, hormone receptor positive","locally advanced or metastatic endocrine resistant, hormone receptor positive"
+c107,YES,YES,,"received prior therapy including an anthracycline, a taxane, and trastuzumab","received prior therapy including an anthracycline, a taxane, and trastuzumab"
+c108,NOT SURE,NOT SURE,,no satisfactory alternative treatments or that have progressed following treatment,no satisfactory alternative treatments or that have progressed following treatment
+c109,YES,YES,,"in combination with everolimus, following one prior anti-angiogenic therapy","in combination with everolimus, following one prior anti-angiogenic therapy"
+c110,YES,YES,,patient has received 2 or more prior anti-HER2-based regimens,patient has received 2 or more prior anti-HER2-based regimens
+c111,YES,YES,,"Advanced soft tissue sarcoma (STS), has received prior chemotherapy","Advanced soft tissue sarcoma (STS), has received prior chemotherapy"
+c112,NOT SURE,NOT SURE,,"Previously treated, unresectable locally advanced or metastatic cholangiocarcinoma","Previously treated, unresectable locally advanced or metastatic cholangiocarcinoma"
+c113,NO,NO,,requires systemic therapy and is radioactive iodine-refractory,patient requires systemic therapy and is radioactive iodine-refractory
+c114,NO,NO,,Used in combination with standard cytarabine and anthracycline induction,Newly diagnosed acute myeloid leukemia with FLT3-ITD mutation
+c115,YES,YES,,received prior treatment with 3 or more kinase inhibitors,received prior treatment with 3 or more kinase inhibitors
+c116,YES,YES,,patient has received at least one prior systemic therapy,patient has received at least one prior systemic therapy
+c117,NO,NO,,,Diagnosis of locally advanced or metastatic ROS1-positive non-small cell lung
+c118,NO,NO,,,Diagnosis of metastatic non-small cell lung cancer (NSCLC)
+c119,NO,NO,,,Diagnosis of metastatic or unresectable locally advanced medullary thyroid cancer
+c120,YES,YES,,have received at least one anti-CD20-based regimen,who have received at least one anti-CD20-based regimen
+c121,NO,NO,,,Used in combination with prednisone.
+c122,NO,NO,,Used as adjuvant treatment following tumor resection,Used as adjuvant treatment following tumor resection.
+c123,NO,NO,,,Disease is in chronic phase or disease is in accelerated
+c124,YES,YES,,received previous treatment with an intensive induction chemotherapy regimen,received previous treatment with an intensive induction chemotherapy regimen
+c125,NO,NO,,,Diagnosis of cutaneous T-cell lymphoma (CTCL).
+c126,NO,NO,,,Diagnosis of medullary thyroid cancer (MTC).
+c127,YES,YES,,Patient has progressed on or following prior systemic treatment,Patient has progressed on or following prior systemic treatment
+c128,NO,NO,,,Patient has ROS1 rearrangement positive tumor(s)
+c129,YES,YES,,significant comorbidities that preclude the use of intensive induction chemotherapy,comorbidities that preclude the use of intensive induction chemotherapy
+c130,YES,YES,,has occurred following at least one line of endocrine therapy,progression has occurred following at least one line of endocrine
+c131,YES,YES,,following recurrence on or after completing adjuvant endocrine therapy,Used following recurrence on or after completing adjuvant endocrine therapy
+c132,YES,YES,,Breast cancer is unresponsive to preoperative systemic therapy,"Breast cancer is unresponsive to preoperative systemic therapy (e.g., chemotherapy)"
+c133,NO,NO,,,Disease is one of the following: metastatic or unresectable.
+c134,NO,NO,,,Endometrial Carcinoma: Diagnosis of endometrial carcinoma.
+c135,YES,YES,,Patient has received adjuvant trastuzumab based therapy,Patient has received two or more prior anti-HER2 based regimens
+c136,NO,NO,,,Soft tissue sarcoma (STS): Diagnosis of advanced STS.
+c137,NOT SURE,NOT SURE,,Patient has been previously treated,Patient has been previously treated.
+c138,NO,NO,,patient is radioactive iodine-refractory or radioactive iodine therapy is,patient is radioactive iodine-refractory or radioactive iodine therapy is not
+c139,NO,NO,,used in combination with standard cytarabine and anthracycline induction,used in combination with standard cytarabine and anthracycline induction
+c140,YES,YES,,"Trial and failure, contraindication, or intolerance to all","Trial and failure, contraindication, or intolerance to all of the"
+c141,YES,YES,,Patient has received at least one prior systemic therapy,Patient has received at least one prior systemic therapy
+c142,NO,NO,,,Tumor is ROS1 positive.
+c143,NO,NO,,,Diagnosis of non-small cell lung cancer (NSCLC).
+c144,NO,NO,,,Thyroid Cancer: Diagnosis of medullary thyroid cancer.
+c145,YES,YES,,Contraindication or intolerance to Calquence (acalabrutinib),Contraindication or intolerance to Calquence (acalabrutinib).

@@ -1,0 +1,44 @@
+﻿insurer,parent_company,formulary_id,plan_kind,enrollment,left_out,covered_codes,flag_alone,flag_or_insurer_rule,share_flag_alone,share_flag_or_insurer_rule,cancer_covered_codes,cancer_flag_alone,cancer_flag_or_insurer_rule,cancer_share_flag_alone,cancer_share_flag_or_insurer_rule,other_covered_codes,other_flag_alone,other_flag_or_insurer_rule,other_share_flag_alone,other_share_flag_or_insurer_rule
+UnitedHealthcare,"UnitedHealth Group, Inc.",00026002,Medicare Advantage,6479811,106,3512,39,431,1.1,12.3,357,0,170,0.0,47.6,2986,39,261,1.3,8.7
+Wellcare,Centene Corporation,00026195,stand-alone,6364984,82,3184,17,411,0.5,12.9,336,0,205,0.0,61.0,2713,17,206,0.6,7.6
+Wellcare,Centene Corporation,00026191,stand-alone,2738152,76,2916,17,407,0.6,14.0,336,0,205,0.0,61.0,2453,17,202,0.7,8.2
+Aetna,CVS Health Corporation,00026010,Medicare Advantage,2673780,110,3638,4,444,0.1,12.2,365,0,116,0.0,31.8,3100,4,328,0.1,10.6
+UnitedHealthcare,"UnitedHealth Group, Inc.",00026000,stand-alone,1729970,106,3495,39,416,1.1,11.9,357,0,170,0.0,47.6,2973,39,246,1.3,8.3
+HealthSpring,Health Care Service Corporation,00026089,stand-alone,1216678,96,3191,29,433,0.9,13.6,349,0,220,0.0,63.0,2679,29,213,1.1,8.0
+SilverScript,CVS Health Corporation,00026007,stand-alone,1089329,106,3299,2,394,0.1,11.9,362,0,116,0.0,32.0,2769,2,278,0.1,10.0
+UnitedHealthcare,"UnitedHealth Group, Inc.",00026003,Medicare Advantage,845193,106,3497,39,416,1.1,11.9,357,0,170,0.0,47.6,2971,39,246,1.3,8.3
+SilverScript,CVS Health Corporation,00026008,stand-alone,698751,110,3637,4,445,0.1,12.2,365,0,116,0.0,31.8,3099,4,329,0.1,10.6
+UnitedHealthcare,"UnitedHealth Group, Inc.",00026001,stand-alone,583903,98,3040,33,402,1.1,13.2,357,0,170,0.0,47.6,2522,33,232,1.3,9.2
+HealthSpring,Health Care Service Corporation,00026096,Medicare Advantage,547439,118,3565,31,451,0.9,12.7,363,0,226,0.0,62.3,3032,31,225,1.0,7.4
+Wellcare,Centene Corporation,00026187,Medicare Advantage,389809,83,3234,17,411,0.5,12.7,336,0,205,0.0,61.0,2760,17,206,0.6,7.5
+HealthSpring,Health Care Service Corporation,00026094,stand-alone,364169,96,3274,34,438,1.0,13.4,349,0,220,0.0,63.0,2761,34,218,1.2,7.9
+MCS Classicare,"MHH Healthcare, L.P.",00026265,Medicare Advantage,325026,137,3214,22,472,0.7,14.7,352,0,199,0.0,56.5,2773,18,269,0.6,9.7
+Priority Health,Corewell Health,00026328,Medicare Advantage,257838,90,3231,26,295,0.8,9.1,333,0,17,0.0,5.1,2798,26,278,0.9,9.9
+Excellus BlueCross BlueShield,"Lifetime Healthcare, Inc.",00026059,Medicare Advantage,235714,117,3966,21,339,0.5,8.5,355,0,32,0.0,9.0,3449,21,307,0.6,8.9
+Healthfirst,"Healthfirst, Inc.",00026088,Medicare Advantage,225667,132,3247,24,444,0.7,13.7,354,0,101,0.0,28.5,2750,24,343,0.9,12.5
+Devoted Health,"Devoted Health, Inc.",00026124,Medicare Advantage,216920,132,3271,30,440,0.9,13.5,354,0,101,0.0,28.5,2768,30,339,1.1,12.2
+Molina,"Molina Healthcare, Inc.",00026144,Medicare Advantage,206181,141,3415,48,494,1.4,14.5,354,0,101,0.0,28.5,2888,47,392,1.6,13.6
+Wellcare,Centene Corporation,00026329,Medicare Advantage,202928,83,3294,17,411,0.5,12.5,336,0,205,0.0,61.0,2795,17,206,0.6,7.4
+Blue Cross Blue Shield of Michigan,Blue Cross Blue Shield of Michigan Mutual Ins. Co.,00026449,both,187470,80,3005,59,441,2.0,14.7,341,0,162,0.0,47.5,2585,59,279,2.3,10.8
+BlueCross BlueShield of Tennessee,BlueCross BlueShield of Tennessee,00026163,Medicare Advantage,184032,140,3344,0,287,0.0,8.6,357,0,106,0.0,29.7,2826,0,181,0.0,6.4
+Wellcare,Centene Corporation,00026330,Medicare Advantage,183652,83,3298,17,411,0.5,12.5,336,0,205,0.0,61.0,2799,17,206,0.6,7.4
+Blue MedicareRx,"Elevance Health, Inc. & BCBSMA & BCBSRI & BCBSVT",00026129,stand-alone,166142,129,3123,15,429,0.5,13.7,351,0,101,0.0,28.8,2629,15,328,0.6,12.5
+MMM,"Elevance Health, Inc.",00026393,Medicare Advantage,162642,145,3461,24,348,0.7,10.1,343,0,139,0.0,40.5,3001,24,209,0.8,7.0
+Devoted Health,"Devoted Health, Inc.",00026122,Medicare Advantage,150878,141,3406,48,482,1.4,14.2,354,0,101,0.0,28.5,2879,47,380,1.6,13.2
+Clover Health,"Clover Health Holdings, Inc.",00026082,Medicare Advantage,133816,141,3414,48,483,1.4,14.1,354,0,101,0.0,28.5,2885,47,381,1.6,13.2
+Tufts Medicare Preferred,"Point32Health, Inc.",00026452,Medicare Advantage,116063,101,3463,38,352,1.1,10.2,356,0,170,0.0,47.8,2983,38,182,1.3,6.1
+Devoted Health,"Devoted Health, Inc.",00026119,Medicare Advantage,109985,132,3271,30,440,0.9,13.5,354,0,101,0.0,28.5,2768,30,339,1.1,12.2
+HAP,Henry Ford Health System,00026062,Medicare Advantage,102923,92,3406,2,320,0.1,9.4,346,0,56,0.0,16.2,2918,2,264,0.1,9.0
+HealthSun and Simply,"Elevance Health, Inc.",00026045,Medicare Advantage,99403,117,3547,4,270,0.1,7.6,355,2,18,0.6,5.1,3071,2,252,0.1,8.2
+Trinity Health,Trinity Health Corporation,00026127,Medicare Advantage,99019,141,3400,48,482,1.4,14.2,354,0,101,0.0,28.5,2873,47,380,1.6,13.2
+Geisinger,"Risant Health, Inc.",00026230,Medicare Advantage,93857,91,3582,10,427,0.3,11.9,356,0,4,0.0,1.1,3099,10,423,0.3,13.6
+Independence Blue Cross,"Independence Health Group, Inc.",00026201,Medicare Advantage,93454,67,3375,60,312,1.8,9.2,367,0,0,0.0,0.0,2861,60,312,2.1,10.9
+Wellcare,Centene Corporation,00026188,Medicare Advantage,93286,83,3238,17,411,0.5,12.7,336,0,205,0.0,61.0,2764,17,206,0.6,7.5
+UPMC,UPMC Health System,00026308,Medicare Advantage,86553,106,3519,46,441,1.3,12.5,347,0,31,0.0,8.9,3012,46,410,1.5,13.6
+Optimum and Freedom,"Elevance Health, Inc.",00026042,Medicare Advantage,86522,112,3300,10,275,0.3,8.3,350,2,18,0.6,5.1,2820,8,257,0.3,9.1
+Blue Cross Blue Shield of Arizona,Blue Cross Blue Shield of Arizona,00026225,Medicare Advantage,38522,81,3430,42,370,1.2,10.8,360,0,120,0.0,33.3,2933,42,250,1.4,8.5
+BlueCross BlueShield of Tennessee,BlueCross BlueShield of Tennessee,00026162,Medicare Advantage,31750,136,3267,0,287,0.0,8.8,357,0,106,0.0,29.7,2750,0,181,0.0,6.6
+Quartz,University of Wisconsin Hospitals and Clincs Autho,00026450,Medicare Advantage,19202,78,3419,42,355,1.2,10.4,351,0,120,0.0,34.2,2892,42,235,1.5,8.1
+Mass General Brigham Health Plan,Mass General Brigham Incorporated,00026445,Medicare Advantage,18376,130,4027,44,418,1.1,10.4,368,0,137,0.0,37.2,3500,44,281,1.3,8.0
+Martin's Point,"Martin's Point Health Care, Inc.",00026110,Medicare Advantage,3603,132,3249,24,444,0.7,13.7,354,0,101,0.0,28.5,2752,24,343,0.9,12.5
+Contra Costa Health Plan,Contra Costa Health Services,00026315,Medicare Advantage,874,111,3695,57,528,1.5,14.3,363,0,39,0.0,10.7,3172,57,489,1.8,15.4

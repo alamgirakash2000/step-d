@@ -1,0 +1,279 @@
+text_id,reading_a,uses_a,reading_b,uses_b,reading_c,uses_c,quote_a,quote_b
+h001,NO,NONE,NO,NONE,,,The member has metastatic castration-resistant prostate cancer (mCRPC),The member has metastatic castration-resistant prostate cancer (mCRPC)
+h002,NO,NONE,NO,NONE,,,The member has metastatic castration-resistant prostate cancer (mCRPC),The member has metastatic castration-resistant prostate cancer (mCRPC)
+h003,YES,ALL,YES,ALL,,,"previous treatment, contraindication, or intolerance to methotrexate or cyclosporine","previous treatment, contraindication, or intolerance to methotrexate or cyclosporine"
+h004,NO,NONE,NO,NONE,,,using Actimmune to reduce the frequency and severity of infections,The member has chronic granulomatous disease (CGD)
+h005,YES,SOME,YES,SOME,,,prior therapy with or intolerance to a single DMARD,prior therapy with or intolerance to a single DMARD
+h006,NO,NONE,NO,NONE,,,classified as inoperable or persistent/recurrent after surgical treatment,classified as inoperable or persistent/recurrent after surgical treatment
+h007,NO,NONE,NO,NONE,,,Member will use in combination with prednisone or prednisolone,in combination with androgen deprivation therapy
+h008,NO,NONE,NO,NONE,,,The member has documented anaplastic lymphoma kinase (ALK)-positive disease,will be using Alecensa (alectinib) as monotherapy
+h009,YES,ALL,YES,ALL,,,"previous treatment with, contraindication, or intolerance to at least two","previous treatment with, contraindication, or intolerance to at least two"
+h010,NO,NONE,NO,NONE,,,Alunbrig will be given as monotherapy,Alunbrig will be given as monotherapy
+h011,NO,NONE,NO,NONE,,,must have a diagnosis of pulmonary arterial hypertension,must have a diagnosis of pulmonary arterial hypertension (WHO Group I)
+h012,NO,NONE,NO,NONE,,,The member has a diagnosis of pulmonary arterial hypertension,The member has a diagnosis of pulmonary arterial hypertension
+h013,YES,ALL,YES,ALL,,,is currently taking carbidopa/levodopa and will continue taking carbidopa/levodopa,is experiencing breakthrough off periods related to their Parkinson's disease
+h014,NO,NONE,NO,NONE,,,Member has a diagnosis of recurrent pericarditis,Member has a diagnosis of recurrent pericarditis defined by
+h015,YES,ALL,YES,ALL,,,minimum of 6 consecutive months of a multi-drug regimen,after a minimum of 6 consecutive months of a multi-drug regimen
+h016,YES,ALL,YES,ALL,,,prior therapy or intolerance or contraindication to at least two,prior therapy or intolerance or contraindication to at least two
+h017,YES,ALL,YES,ALL,,,"previous treatment, contraindication, or intolerance to Spiriva","previous treatment, contraindication, or intolerance to Spiriva"
+h018,NOT SURE,NONE,NOT SURE,NONE,,,progressed following treatment or does not have satisfactory alternative therapy,progressed following treatment or does not have satisfactory alternative therapy
+h019,NO,NONE,NO,NONE,,,Discontinuation or reduction in dose of dopamine blocking agent(s),Discontinuation or reduction in dose of dopamine blocking agent(s)
+h020,NO,NONE,NO,NONE,,,Discontinuation or reduction in dose of dopamine blocking agent(s),Discontinuation or reduction in dose of dopamine blocking agent(s)
+h021,YES,ALL,YES,ALL,,,The member has received previous systemic therapy,The member has received previous systemic therapy
+h022,NO,NONE,NO,NONE,,,The member has a diagnosis of advanced systemic mastocytosis,Ayvakit (avapritinib) will be given as monotherapy
+h023,YES,ALL,YES,ALL,,,following at least one prior line of systemic therapy,following at least one prior line of systemic therapy
+h024,NO,NONE,NO,NONE,,,in combination with standard treatment regimens for SLE,in combination with standard treatment regimens for SLE
+h025,YES,SOME,NO,NONE,NO,NONE,"contraindication, or intolerance to at least one prior systemic therapy",The member will be using bexarotene as primary treatment
+h026,YES,SOME,YES,SOME,,,"intolerance to, or unable to achieve treatment goals with imatinib","intolerance to, or unable to achieve treatment goals with imatinib"
+h027,YES,SOME,YES,SOME,,,unable to achieve treatment goals with imatinib,"intolerance to, or unable to achieve treatment goals with imatinib"
+h028,NOT SURE,NONE,NOT SURE,NONE,,,metastatic colorectal cancer and progressive disease on prior therapy,metastatic colorectal cancer and progressive disease on prior therapy
+h029,YES,ALL,YES,ALL,,,unable to achieve seizure control with levetiracetam,Member has been unable to achieve seizure control with levetiracetam
+h030,YES,ALL,YES,ALL,,,has been unable to achieve seizure control with levetiracetam,unable to achieve seizure control with levetiracetam
+h031,YES,ALL,YES,ALL,,,previous treatment or intolerance to at least two of the,previous treatment or intolerance to at least two of the following
+h032,YES,ALL,YES,ALL,,,"previous treatment, contraindication, or intolerance to one of the following","previous treatment, contraindication, or intolerance to one of the following"
+h033,YES,SOME,YES,SOME,,,"previously treated with a first line therapy (e.g., sorafenib)","previously treated with a first line therapy (e.g., sorafenib)"
+h034,YES,ALL,YES,ALL,,,contraindication or intolerance with a high potency topical corticosteroid,contraindication or intolerance with a high potency topical corticosteroid
+h035,NOT SURE,NONE,NOT SURE,NONE,,,The member has received at least one prior therapy,The member has received at least one prior therapy
+h036,YES,ALL,YES,ALL,,,"prior therapy, intolerance, or contraindication to at least two","prior therapy, intolerance, or contraindication to at least two of the following"
+h037,NO,NONE,NO,NONE,,,diagnosis of locally advanced or metastatic medullary thyroid cancer,The member has symptomatic or progressive disease
+h038,NO,NONE,NO,NONE,,,and will be utilized prior to Cayston,The member must have a diagnosis of cystic fibrosis
+h039,YES,ALL,YES,ALL,,,unable to achieve seizure control with at least one other,unable to achieve seizure control with at least one other drug
+h040,NOT SURE,NONE,NO,NONE,NOT SURE,NONE,(clozapine oral solution) for treatment-resistant schizophrenia,prior therapy or intolerance to generic clozapine tablets
+h041,NO,NONE,NO,NONE,,,"diagnosis of progressive, metastatic medullary thyroid carcinoma MTC","has a diagnosis of progressive, metastatic medullary thyroid carcinoma"
+h042,NOT SURE,NONE,NOT SURE,NONE,,,the member has relapsed or refractory disease,the member has relapsed or refractory disease
+h043,NO,NONE,NO,NONE,,,using Cotellic (cobimetinib) in combination with Zelboraf(vemurafenib),using Cotellic (cobimetinib) in combination with Zelboraf(vemurafenib)
+h044,NO,NONE,NO,NONE,,,must have diagnosis of invasive aspergillosis or invasive mucormycosis,must have diagnosis of invasive aspergillosis or invasive mucormycosis
+h045,NO,NONE,NO,NONE,,,The member has a diagnosis of cystinosis,in the treatment of corneal cystine crystal accumulation
+h046,NO,NONE,NO,NONE,,,The member has a diagnosis of chronic myeloid leukemia,has a diagnosis of chronic myeloid leukemia (CML)
+h047,YES,SOME,YES,SOME,,,is intolerant to prior therapy with imatinib or sunitinib,intolerant to prior therapy with imatinib or sunitinib or Stivarga
+h048,YES,SOME,NO,NONE,NO,NONE,comorbidities that preclude the use of intensive induction chemotherapy,has a diagnosis of newly-diagnosed acute myeloid leukemia (AML)
+h049,NO,NONE,NO,NONE,,,Diagnosis of chronic iron overload (hemosiderosis) secondary to multiple RBC,Diagnosis of chronic iron overload (hemosiderosis) secondary to multiple RBC transfusions
+h050,NOT SURE,NONE,NOT SURE,NONE,,,The member is refractory on current therapy,The member is refractory on current therapy
+h051,YES,SOME,YES,SOME,,,"prior therapy, intolerance, or contraindication with venlafaxine (IR or ER)","prior therapy, intolerance, or contraindication with venlafaxine (IR or ER)"
+h052,YES,ALL,YES,ALL,,,"previous treatment, intolerance or contraindication to a SSRI","previous treatment, intolerance or contraindication to a SSRI"
+h053,YES,ALL,YES,ALL,,,"prior therapy, intolerance, or contraindication with a generic SSRI","prior therapy, intolerance, or contraindication with a generic SSRI"
+h054,YES,ALL,YES,ALL,,,cannot be initiated or continued as first-line therapy,medical reason as to why Alecensa (alectinib) or Alunbrig (brigatinib) cannot
+h055,NO,NONE,NO,NONE,,,Must be using in combination with other immunosuppressants,Must be using in combination with other immunosuppressants
+h056,NO,NONE,NO,NONE,,,criteria will be applied consistent with current AASLD-IDSA guidance,must have a diagnosis of chronic hepatitis C (HCV)
+h057,YES,SOME,YES,SOME,,,unable to achieve seizure control with at least one other,unable to achieve seizure control with at least one other drug
+h058,YES,SOME,YES,SOME,,,"previous treatment, intolerance, or contraindication with one of the following",a seratonin and norepinephrine reuptake inhibitor or a tricyclic antidepressant
+h059,NO,NONE,NO,NONE,,,The member has disease that has recurred following surgery,The member has disease that has recurred following surgery
+h060,NO,NONE,NO,NONE,,,in combination with androgen deprivation therapy,will use Erleada (apalutamide) in combination with androgen deprivation therapy
+h061,NO,NONE,NO,NONE,,,erlotinib is being used in combination with gemcitabine,erlotinib is being used in combination with gemcitabine
+h062,YES,ALL,YES,ALL,,,unable to achieve seizure control with at least TWO other drugs,unable to achieve seizure control with at least TWO other drugs
+h063,NO,NONE,NO,NONE,,,alone or in combination therapy with a luteinizing hormone-releasing hormone,The member has a diagnosis of prostate cancer
+h064,YES,SOME,YES,SOME,,,the member has been treated with endocrine therapy,the member has been treated with endocrine therapy
+h065,YES,ALL,YES,ALL,,,"prior therapy, contraindication, or intolerance to any two antidepressants","prior therapy, contraindication, or intolerance to any two antidepressants"
+h066,YES,ALL,YES,ALL,,,prior therapy or intolerance or contraindication to at least 2,must have prior therapy or intolerance or contraindication to at least 2
+h067,YES,ALL,YES,ALL,,,unable to achieve seizure control with at least TWO other drugs,unable to achieve seizure control with at least TWO other drugs
+h068,YES,ALL,YES,ALL,,,"documentation of prior therapy, intolerance, or contraindication to a serotonin",contraindication to a serotonin and norepinephrine reuptake inhibitor (SNRI)
+h069,NO,NONE,NO,NONE,,,diagnosis of a relapsing form of multiple sclerosis,has a diagnosis of a relapsing form of multiple sclerosis
+h070,YES,ALL,YES,ALL,,,unable to achieve seizure control with at least one other,unable to achieve seizure control with at least one other drug
+h071,NO,NONE,NO,NONE,,,The patient has a diagnosis of advanced prostate cancer,has a diagnosis of advanced prostate cancer or has a high risk
+h072,YES,SOME,YES,SOME,,,failed or is intolerant to at least ONE other available,failed or is intolerant to at least ONE other available osteoporosis therapy
+h073,YES,ALL,YES,ALL,,,The member has received two prior systemic therapies,The member has received two prior systemic therapies
+h074,YES,ALL,YES,ALL,,,"previously treated with the following: fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy","previously treated with the following: fluoropyrimidine-, oxaliplatin-, and irinotecan-based chemotherapy"
+h075,YES,ALL,YES,ALL,,,unable to achieve seizure control with at least TWO other drugs,unable to achieve seizure control with at least TWO other drugs
+h076,YES,SOME,YES,SOME,,,has failed treatment with corticosteroids and azathioprine or methotrexate,has failed treatment with corticosteroids and azathioprine or methotrexate
+h077,NO,NONE,NO,NONE,,,The disease no longer responds to radioactive iodine treatment,The disease no longer responds to radioactive iodine treatment
+h078,NO,NONE,NO,NONE,,,diagnosis of metastatic or recurrent non-small cell lung cancer (NSCLC),using Iressa (gefitinib) as monotherapy (without concomitant chemotherapy)
+h079,YES,SOME,YES,SOME,,,after disease progression on platinum containing chemotherapy,after disease progression on platinum containing chemotherapy
+h080,NO,NONE,NO,NONE,,,diagnosis of a relapsing form of multiple sclerosis,has a diagnosis of a relapsing form of multiple sclerosis
+h081,NO,NONE,NO,NONE,,,diagnosis of a relapsing form of multiple sclerosis,has a diagnosis of a relapsing form of multiple sclerosis
+h082,YES,SOME,YES,SOME,,,the member has disease progression following initial chemotherapy,the member has disease progression following initial chemotherapy
+h083,YES,ALL,YES,ALL,,,"previous treatment, intolerance, or contraindication with hydroxyurea capsule","previous treatment, intolerance, or contraindication with hydroxyurea capsule"
+h084,NO,NONE,NO,NONE,,,The disease is not amenable to complete resection,The disease is not amenable to complete resection
+h085,NO,NONE,NO,NONE,,,using Haegarda for prophylaxis to prevent attacks of HAE,The member must be using Haegarda for prophylaxis
+h086,NO,NONE,NO,NONE,,,Hernexeos (zongertinib) will be given as monotherapy,Hernexeos (zongertinib) will be given as monotherapy
+h087,YES,ALL,YES,ALL,,,"has received prior systemic therapy (e.g., platinum-based chemotherapy)","received prior systemic therapy (e.g., platinum-based chemotherapy)"
+h088,YES,SOME,YES,SOME,,,after disease progression on or following endocrine based therapy,after disease progression on or following endocrine based therapy
+h089,NO,NONE,NO,NONE,,,The member has disease which is ROS-1 rearrangement(s) positive,The member will be using Ibtrozi (taletrectinib) as monotherapy
+h090,NO,NONE,NO,NONE,,,using icatibant for treatment of acute attacks of HAE,using icatibant for treatment of acute attacks of HAE
+h091,YES,SOME,YES,SOME,,,"intolerance, resistance, or contraindication to at least two available tyrosine",contraindication to at least two available tyrosine kinase inhibitors
+h092,NOT SURE,NONE,NOT SURE,NONE,,,The member has relapsed or refractory disease,The member has relapsed or refractory disease
+h093,YES,SOME,YES,SOME,,,in chronic phase after failure of interferon-alpha therapy,in chronic phase after failure of interferon-alpha therapy
+h094,YES,SOME,YES,SOME,,,at least one prior line of systemic therapy (e.g. corticosteroids),unable to achieve treatment goals with at least one prior line
+h095,YES,SOME,YES,SOME,,,in chronic phase after failure of interferon-alpha therapy,in chronic phase after failure of interferon-alpha therapy
+h096,NO,NONE,NO,NONE,,,GH gene deletion with development of neutralizing antibodies to GH,diagnosis of severe primary IGF-1 deficiency
+h097,YES,ALL,YES,ALL,,,progressive disease following at least one prior line of endocrine,progressive disease following at least one prior line of endocrine therapy
+h098,YES,SOME,YES,SOME,,,medical reason as to why Cabometyx (cabozantinib) can not be,medical reason as to why Cabometyx (cabozantinib) can not be initiated
+h099,NO,NONE,NOT SURE,NONE,NO,NONE,"including previously treated and untreated, de novo or secondary MDS",comorbidities that preclude the use of intensive induction chemotherapy
+h100,YES,ALL,YES,ALL,,,medical reason as to why Jakafi (ruxolitinib) cannot be used,medical reason as to why Jakafi (ruxolitinib) cannot be used
+h101,YES,ALL,YES,ALL,,,"previous treatment, contraindication, or intolerance to Spiriva","previous treatment, contraindication, or intolerance to Spiriva"
+h102,YES,ALL,YES,ALL,,,disease progression on or after adjuvant endocrine therapy,disease progression on or after adjuvant endocrine therapy
+h103,YES,ALL,YES,ALL,,,"prior multiagent, multimodality therapy including anti-GD2 immunotherapy","prior multiagent, multimodality therapy including anti-GD2 immunotherapy (e.g., dinutuximab)"
+h104,YES,SOME,YES,SOME,,,"has an intolerance, or contraindication to hydroxyurea","not achieved treatment goals, has an intolerance, or contraindication to hydroxyurea"
+h105,YES,SOME,YES,SOME,,,"has an intolerance, or contraindication to hydroxyurea","not achieved treatment goals, has an intolerance, or contraindication to hydroxyurea"
+h106,YES,ALL,YES,ALL,,,the member has previously received a covalent BTK inhibitor,"at least two prior lines of systemic therapy, including a BTK inhibitor"
+h107,NO,NONE,NO,NONE,,,intolerance or documented difficulty swallowing generic methotrexate tablets,"previous treatment, intolerance or documented difficulty swallowing generic methotrexate tablets"
+h108,NO,NONE,NO,NONE,,,Medication is being used to slow kidney function decline,Has a diagnosis of autosomal dominant polycystic kidney disease (ADPKD)
+h109,YES,SOME,NO,NONE,NO,NONE,"currently receiving, unless contraindicated or intolerant, the maximally tolerated dose","currently receiving, unless contraindicated or intolerant, the maximally tolerated dose"
+h110,NO,NONE,NO,NONE,,,member has a diagnosis of a systemic fungal infection,member has a diagnosis of a systemic fungal infection
+h111,NO,NONE,NO,NONE,,,"in combination with an aromatase inhibitor (e.g., letrozole) as first line",using Kisqali (ribociclib) in combination with fulvestrant
+h112,NOT SURE,NONE,NOT SURE,NONE,,,The member has a diagnosis of relapsed or refractory AML,The member has a diagnosis of relapsed or refractory AML
+h113,NO,NONE,NO,NONE,,,The member has a diagnosis of neurofibromatosis type 1,"neurofibromatosis type 1 which is symptomatic, inoperable plexiform neurofibromas"
+h114,YES,ALL,YES,ALL,,,the member has received prior systemic treatment with chemotherapy,the member has received prior systemic treatment with chemotherapy
+h115,YES,SOME,YES,SOME,,,"prior therapy, contraindication, or intolerance with an anthracycline","prior therapy, contraindication, or intolerance with an anthracycline"
+h116,NO,NONE,NO,NONE,,,in the first-line setting or as subsequent therapy,in the first-line setting or as subsequent therapy
+h117,YES,SOME,YES,SOME,,,will be using for third line or subsequent systemic therapy,will be using for third line or subsequent systemic therapy
+h118,YES,SOME,YES,SOME,,,the member has experienced intolerance on Cabometyx (cabozantinib),experienced intolerance on Cabometyx (cabozantinib) as second line therapy
+h119,YES,ALL,YES,ALL,,,one of the prior systemic treatment regimens included bevacizumab product,at least one but no more than three prior systemic treatment regimens
+h120,YES,ALL,YES,ALL,,,"refractory to treatment with ganciclovir, valganciclovir, cidofovir or foscarnet","refractory to treatment with ganciclovir, valganciclovir, cidofovir or foscarnet"
+h121,YES,SOME,YES,SOME,,,the member has disease progression following initial chemotherapy,the member has disease progression following initial chemotherapy
+h122,YES,ALL,YES,ALL,,,"disease progression, intolerance, or contraindication with the following therapies",disease progression on or after two lines of therapy including fluoropyrimidine
+h123,YES,ALL,YES,ALL,,,Subsequent therapy after disease progression on prior ALK inhibitor,Subsequent therapy after disease progression on prior ALK inhibitor
+h124,YES,ALL,YES,ALL,,,member has received prior systemic treatment with chemotherapy,The member has received prior systemic treatment with chemotherapy
+h125,NOT SURE,NONE,NO,NONE,NOT SURE,NONE,Patient has recurrent ovarian cancer,Diagnosis of advanced prostate cancer or at risk for disease recurrence
+h126,YES,ALL,YES,ALL,,,"prior therapy, intolerance, or contraindication to at least one","prior therapy, intolerance, or contraindication to at least one of the following"
+h127,YES,SOME,YES,SOME,,,progressive disease following prior treatment with Xtandi (enzalutamide) or abiraterone,progressive disease following prior treatment with Xtandi (enzalutamide) or abiraterone
+h128,NOT SURE,NONE,NOT SURE,NONE,,,The member has received prior treatment AND Lytgobi,The member has received prior treatment AND Lytgobi
+h129,NOT SURE,NONE,NOT SURE,NONE,,,the member has disease that has progressed on prior therapy,progressed on prior therapy and has no satisfactory alternative treatments
+h130,NO,NONE,NO,NONE,,,using Braftovi (encorafenib) in combination with Mektovi (binimetinib),using Braftovi (encorafenib) in combination with Mektovi (binimetinib)
+h131,NO,NONE,NO,NONE,,,automatic approval if member is greater than 26 years,Prior Auth required for age 26 or younger
+h132,NO,NONE,NO,NONE,,,Failed surgery or are not candidates for surgery,Failed surgery or are not candidates for surgery
+h133,NOT SURE,NONE,NOT SURE,NONE,,,experienced disease progression or recurrence following prior therapy,experienced disease progression or recurrence following prior therapy
+h134,NO,NONE,NO,NONE,,,The member has a diagnosis of type 2 diabetes mellitus,The member has a diagnosis of type 2 diabetes mellitus
+h135,YES,ALL,YES,ALL,,,completed adjuvant therapy with a trastuzumab containing treatment,completed adjuvant therapy with a trastuzumab containing treatment
+h136,YES,ALL,YES,ALL,,,failure to achieve goal LDL-C reduction on recommended statin therapy,failure to achieve goal LDL-C reduction on recommended statin therapy
+h137,YES,ALL,YES,ALL,,,failure to achieve goal LDL-C reduction on recommended statin therapy,failure to achieve goal LDL-C reduction on recommended statin therapy
+h138,YES,SOME,YES,SOME,,,"intolerant to prior therapy with imatinib, sunitinib, or Stivarga","intolerant to prior therapy with imatinib, sunitinib, or Stivarga"
+h139,NOT SURE,NONE,NOT SURE,NONE,,,used after disease progression on at least one prior therapy,after disease progression on at least one prior therapy
+h140,NO,NONE,NO,NONE,,,Member has a progressive phenotype confirmed by one of the,Member has a progressive phenotype confirmed by one of the following
+h141,NO,NONE,NO,NONE,,,diagnosis of neutropenia associated with myelodysplastic syndrome,must have a diagnosis of neutropenia associated with myelodysplastic syndrome
+h142,NO,NONE,NO,NONE,,,in combination with androgen deprivation therapy,in combination with androgen deprivation therapy
+h143,NO,NONE,NO,NONE,,,The member has a diagnosis of Pseudobulbar Affect (PBA),The member has a diagnosis of Pseudobulbar Affect (PBA)
+h144,NO,NONE,NO,NONE,,,hallucinations and delusions associated with Parkinson's disease (PD) psychosis,symptoms of psychosis have appeared after the diagnosis of PD
+h145,YES,SOME,YES,SOME,,,Patient must have tried and failed antimicrobial agents,Patient must have tried and failed antimicrobial agents
+h146,NO,NONE,NO,NONE,,,recurrence or disease progression following surgery or radiation,recurrence or disease progression following surgery or radiation
+h147,NO,NONE,NO,NONE,,,Member has been diagnosed with progressing desmoid tumor,Member has been diagnosed with progressing desmoid tumor
+h148,NOT SURE,NONE,NOT SURE,NONE,,,diagnosis of relapsed or refractory pediatric low-grade glioma,relapsed or refractory pediatric low-grade glioma (LGG)
+h149,NO,NONE,NO,NONE,,,The member has a diagnosis of primary myelofibrosis,The member will be using Ojjaara (momelotinib) as monotherapy
+h150,NO,NONE,NO,NONE,,,Must have previous tx with Omnitrope,Must have previous tx with Omnitrope
+h151,YES,ALL,YES,ALL,,,following intensive induction chemotherapy,complete remission with incomplete blood count recovery (CRi) following intensive induction chemotherapy
+h152,NO,NONE,NO,NONE,,,The member has a diagnosis of advanced prostate cancer,The member has a diagnosis of advanced prostate cancer
+h153,YES,ALL,YES,ALL,,,progressive disease following at least one prior line endocrine therapy,progressive disease following at least one prior line endocrine therapy
+h154,YES,SOME,YES,SOME,,,prior therapy or intolerance to one or more oral systemic,prior therapy or intolerance to one or more oral systemic
+h155,NO,NONE,NO,NONE,,,The member has a diagnosis of type 2 diabetes mellitus,The member has a diagnosis of type 2 diabetes mellitus
+h156,NO,NONE,NO,NONE,,,diagnosis of AIDS-related Kaposi's sarcoma AND systemic therapy is not required,AIDS-related Kaposi's sarcoma AND systemic therapy is not required
+h157,YES,SOME,YES,SOME,,,The member has progressed after prior chemotherapy,The member has progressed after prior chemotherapy
+h158,YES,ALL,YES,ALL,,,"prior therapy, contraindication, or intolerance with both of the following","prior therapy, contraindication, or intolerance with both of the following"
+h159,NOT SURE,NONE,NOT SURE,NONE,,,the member has received prior treatment,the member has received prior treatment AND Pemazyre
+h160,YES,ALL,YES,ALL,,,unable to achieve seizure control with at least TWO other drugs,unable to achieve seizure control with at least TWO other drugs
+h161,YES,ALL,YES,ALL,,,previous treatment with one of the following topical generic products,previous treatment with one of the following topical generic products
+h162,YES,ALL,YES,ALL,,,experienced disease progression on or after endocrine based therapy,disease progression on or after endocrine based therapy
+h163,NO,NONE,NO,NONE,,,computed tomography (CT) scan that is indicative of usual interstitial,Documentation of Pulmonary Fibrosis by one of the following
+h164,YES,SOME,YES,SOME,,,disease progression while on Revlimid (lenalidomide) OR Thalomid (thalidomide),disease progression while on Revlimid (lenalidomide) OR Thalomid (thalidomide)
+h165,YES,SOME,YES,SOME,,,documented inadequate response/refractory or intolerant to itraconazole and fluconazole,inadequate response/refractory or intolerant to itraconazole and fluconazole
+h166,YES,SOME,YES,SOME,,,medical reason as to why valganciclovir therapy cannot be started,medical reason as to why valganciclovir therapy cannot be started
+h167,YES,SOME,YES,SOME,,,contraindication to at least one course of prednisone or dexamethasone,contraindication to at least one course of prednisone or dexamethasone
+h168,YES,ALL,YES,ALL,,,received prior therapy with three or more kinase inhibitors,"received prior therapy with three or more kinase inhibitors, including imatinib"
+h169,NO,NONE,NO,NONE,,,Diagnosis of uncomplicated chloroquine-resistant Plasmodium falciparum malaria,Diagnosis of uncomplicated chloroquine-resistant Plasmodium falciparum malaria
+h170,NO,NONE,NO,NONE,,,utilizing Qulipta (atogepant) for the preventative treatment of migraines,utilizing Qulipta (atogepant) for the preventative treatment of migraines
+h171,NO,NONE,NO,NONE,,,Diagnosis of anemia associated with chronic kidney disease,Diagnosis of anemia associated with chronic kidney disease
+h172,YES,SOME,YES,SOME,,,progressed on or following prior systemic treatment,has progressed on or following prior systemic treatment
+h173,NO,NONE,NO,NONE,,,diagnosis of adenosine deaminase severe combined immune deficiency,has a diagnosis of adenosine deaminase severe combined immune deficiency
+h174,NOT SURE,NONE,NOT SURE,NONE,,,the member has relapsed or refractory disease,the member has relapsed or refractory disease
+h175,YES,SOME,YES,SOME,,,"prior therapy, intolerance, or contraindication to at least one generic","prior therapy, intolerance, or contraindication to at least one generic oral"
+h176,NO,NONE,NO,NONE,,,will use Rezdiffra in combination with diet and exercise,use Rezdiffra in combination with diet and exercise
+h177,NOT SURE,NONE,NOT SURE,NONE,,,The member has relapsed or refractory disease,The member has relapsed or refractory disease
+h178,YES,SOME,YES,SOME,,,contraindication or intolerance with one or more TNF blockers,"prior therapy, contraindication or intolerance with one or more TNF blockers"
+h179,YES,ALL,YES,ALL,,,contraindication or intolerance with one or more TNF blockers,"prior therapy, contraindication or intolerance with one or more TNF blockers"
+h180,NO,NONE,NO,NONE,,,Surgical resection will potentially cause worsening functional limitation,Member has symptomatic tenosynovial giant cell tumor (TGCT)
+h181,NOT SURE,NONE,NOT SURE,NONE,,,The member's disease has progressed following treatment or does not,progressed following treatment or does not have satisfactory alternative therapy options
+h182,YES,ALL,YES,ALL,,,has had prior treatment with androgen receptor-directed therapy,has had prior treatment with androgen receptor-directed therapy
+h183,YES,ALL,YES,ALL,,,unable to achieve seizure control with at least one other drug,unable to achieve seizure control with at least one other drug
+h184,NOT SURE,NONE,NOT SURE,NONE,,,The member has relapsed or refractory acute myeloid leukemia,as a component of repeating the initial successful induction regimen
+h185,NO,NONE,NO,NONE,,,using icatibant for treatment of acute attacks of HAE,using icatibant for treatment of acute attacks of HAE
+h186,NO,NONE,NO,NONE,,,Member will be using Santyl (collagenase) for wound debridement,Member will be using Santyl (collagenase) for wound debridement
+h187,NO,NONE,NO,NONE,,,The member has a diagnosis of PKU,The member has a diagnosis of PKU
+h188,NO,NONE,NO,NONE,,,The member has newly diagnosed disease OR,The member has newly diagnosed disease OR
+h189,YES,ALL,YES,ALL,,,prior therapy or intolerance or contraindication to at least two,prior therapy or intolerance or contraindication to at least two
+h190,NO,NONE,NO,NONE,,,Pituitary surgery is not an option or has not been,Pituitary surgery is not an option or has not been curative
+h191,NO,NONE,NO,NONE,,,must have a diagnosis of pulmonary arterial hypertension,must have a diagnosis of pulmonary arterial hypertension (WHO Group I)
+h192,NO,NONE,NO,NONE,,,Bedaquiline will be used as part of a multidrug regimen,Bedaquiline will be used as part of a multidrug regimen
+h193,YES,SOME,YES,SOME,,,intolerance to a single conventional oral systemic treatment,prior therapy with or intolerance to a single conventional oral systemic
+h194,YES,SOME,YES,SOME,,,"previous treatment, intolerance, or contraindication to at least one CNS","previous treatment, intolerance, or contraindication to at least one CNS stimulant"
+h195,YES,ALL,YES,ALL,,,"previous treatment, contraindication, or intolerance to one dopamine agonists","previous treatment, contraindication, or intolerance to one dopamine agonists"
+h196,NO,NONE,NO,NONE,,,Diagnosis of advanced renal cell carcinoma (stage IV),Tumors are not responsive to radio-iodine treatment
+h197,YES,SOME,YES,SOME,,,prior therapy or intolerance to one or more oral systemic,prior therapy or intolerance to one or more oral systemic
+h198,YES,SOME,YES,SOME,,,"disease progression, intolerance, or contraindication with imatinib mesylate and sunitinib","intolerance, or contraindication with imatinib mesylate and sunitinib malate"
+h199,YES,SOME,YES,SOME,,,disease progression on or intolerance to imatinib mesylate,disease progression on or intolerance to imatinib mesylate
+h200,NO,NONE,NO,NONE,,,the disease is documented MET exon 14 skipping positive,the disease is documented MET exon 14 skipping positive
+h201,YES,ALL,YES,ALL,,,failed previous treatment or has a contraindication/intolerance to an alpha blocker,failed previous treatment or has a contraindication/intolerance to an alpha blocker
+h202,NO,NONE,NO,NONE,,,must have a diagnosis of pulmonary arterial hypertension,must have a diagnosis of pulmonary arterial hypertension (WHO Group I)
+h203,NOT SURE,NONE,NOT SURE,NONE,,,the member has disease that has progressed on prior therapy,progressed on prior therapy and has no satisfactory alternative treatments
+h204,YES,SOME,YES,SOME,,,used as monotherapy after progression of EGFR inhibitors,used as monotherapy after progression of EGFR inhibitors
+h205,YES,SOME,YES,SOME,,,has hormone receptor positive disease then is endocrine refractory,if member has hormone receptor positive disease then is endocrine refractory
+h206,NO,NONE,NO,NONE,,,documented diagnosis of Non-24-Hour Sleep-Wake Disorder,The member has a documented diagnosis of Non-24-Hour Sleep-Wake Disorder
+h207,NO,NONE,NO,NONE,,,The disease is documented MET exon 14 skipping positive,The disease is documented MET exon 14 skipping positive
+h208,NO,NONE,NO,NONE,,,diagnosis of a relapsing form of multiple sclerosis,has a diagnosis of a relapsing form of multiple sclerosis
+h209,NO,NONE,NO,NONE,,,Documentation of two morning serum testosterone levels,Documentation of two morning serum testosterone levels
+h210,NO,NONE,NO,NONE,,,Documentation of two morning serum testosterone levels,Documentation of two morning serum testosterone levels
+h211,NO,NONE,NO,NONE,,,Documentation of two morning serum testosterone levels,Documentation of two morning serum testosterone levels
+h212,NO,NONE,NO,NONE,,,Diagnosis of chorea associated with Huntington's disease,Diagnosis of chorea associated with Huntington's disease
+h213,NO,NONE,NO,NONE,,,The member has a diagnosis of Multiple Myeloma,"being used for primary therapy, progressive or relapsed disease"
+h214,NOT SURE,NONE,NOT SURE,NONE,,,The member has relapsed or refractory disease,will be a subsequent therapy and used as monotherapy
+h215,YES,SOME,YES,SOME,,,"previous treatment, intolerance, or contraindication with one of the following",a seratonin and norepinephrine reuptake inhibitor or a tricyclic antidepressant
+h216,YES,SOME,YES,SOME,,,The member has been treated with endocrine therapy,"has been treated with endocrine therapy (e.g., letrozole, anastrozole)"
+h217,NO,NONE,NO,NONE,,,the member has a diagnosis of acne vulgaris,the member has a diagnosis of acne vulgaris
+h218,NO,NONE,NO,NONE,,,documentation of a mutation in the CFTR gene,documentation of a mutation in the CFTR gene
+h219,YES,SOME,YES,SOME,,,Member has progressed on at least one prior endocrine-based regimens,Member has progressed on at least one prior endocrine-based regimens
+h220,YES,ALL,YES,ALL,,,received one or more prior anti-HER2 based regimen,received one or more prior anti-HER2 based regimen
+h221,NO,NONE,NO,NONE,,,the disease is not amenable to improvement with surgery,the disease is not amenable to improvement with surgery
+h222,YES,ALL,YES,ALL,,,"previous treatment, intolerance, or contraindication to ONE of the following","previous treatment, intolerance, or contraindication to ONE of the following"
+h223,YES,ALL,YES,ALL,,,"must have had prior therapy, intolerance to, or contraindication to","must have had prior therapy, intolerance to, or contraindication to"
+h224,YES,SOME,YES,SOME,,,prior therapy or intolerance to one or more oral systemic,prior therapy or intolerance to one or more oral systemic
+h225,NOT SURE,NONE,NO,NONE,NO,NONE,prior therapy with skin-directed therapy or using as primary treatment,prior therapy with skin-directed therapy or using as primary treatment
+h226,YES,SOME,YES,SOME,,,maintenance monotherapy following consolidation with systemic chemotherapy,as maintenance monotherapy following consolidation with systemic chemotherapy
+h227,NOT SURE,NONE,NOT SURE,NONE,,,The member has received at least one prior therapy,The member has received at least one prior therapy
+h228,NO,NONE,NO,NONE,,,hospitalization or use of IV diuretics within the past six,Worsening cardiac event resulting in hospitalization or use of IV diuretics
+h229,NO,NONE,NO,NONE,,,prior therapy or intolerance to generic clozapine tablets,prior therapy or intolerance to generic clozapine tablets
+h230,YES,SOME,YES,SOME,,,member has experienced disease progression on endocrine therapy,"has experienced disease progression on endocrine therapy (e.g., anastrazole)"
+h231,YES,SOME,YES,SOME,,,unable to achieve seizure control with at least TWO other drugs,unable to achieve seizure control with at least TWO other drugs
+h232,YES,SOME,YES,SOME,,,unable to achieve seizure control with at least TWO other drugs,unable to achieve seizure control with at least TWO other drugs
+h233,NO,NONE,NO,NONE,,,The member has a documented diagnosis of infantile spasms,has a documented diagnosis of infantile spasms
+h234,YES,ALL,YES,ALL,,,"documentation of prior therapy, intolerance, or contraindication to a selective","prior therapy, intolerance, or contraindication to a selective serotonin reuptake inhibitor"
+h235,NOT SURE,NONE,NOT SURE,NONE,,,does not have alternative systemic therapy treatment options,does not have alternative systemic therapy treatment options
+h236,NO,NONE,NO,NONE,,,The member has a platelet count below 50 X 109/L,The member will be using Vonjo (pacritinib) as monotherapy
+h237,NO,NONE,NO,NONE,,,using Voranigo (vorasidenib) as single agent following surgery,using Voranigo (vorasidenib) as single agent following surgery
+h238,YES,ALL,YES,ALL,,,completing a full course of or has a contraindication to Epclusa,relapsed after completing a full course of or has a contraindication
+h239,YES,ALL,YES,ALL,,,has completed OR will complete CDI standard of care treatment,has completed OR will complete CDI standard of care treatment
+h240,YES,ALL,YES,ALL,,,"prior therapy, intolerance, or contraindication to at least 2","prior therapy, intolerance, or contraindication to at least 2 of the following"
+h241,YES,SOME,YES,SOME,,,documented intolerance when previously treated with both of the following,failed to achieve treatment goals or has documented intolerance when previously treated
+h242,YES,ALL,YES,ALL,,,due to intolerance of combination therapy,Member is stable on PAH monotherapy
+h243,YES,SOME,YES,SOME,,,medical reason as to why Alecensa (alectinib) or Alunbrig (brigatinib),medical reason as to why Alecensa (alectinib) or Alunbrig (brigatinib) cannot be started
+h244,NO,NONE,NO,NONE,,,previous treatment or intolerance to generic methotrexate,has had previous treatment or intolerance to generic methotrexate
+h245,NO,NONE,NO,NONE,,,Has a diagnosis of Demodex blepharitis,Has a diagnosis of Demodex blepharitis
+h246,YES,ALL,YES,ALL,,,inadequately controlled with somatostatin analog (SSA) therapy,inadequately controlled with somatostatin analog (SSA) therapy
+h247,NO,NONE,NO,NONE,,,The member must have documented bone metastases,The member must have documented bone metastases
+h248,YES,SOME,YES,SOME,,,"has tried or cannot use ciprofloxacin, levofloxacin, or azithromycin","has tried or cannot use ciprofloxacin, levofloxacin, or azithromycin"
+h249,YES,SOME,YES,SOME,,,remained symptomatic despite at least 2 weeks of H1 antihistamine,remained symptomatic despite at least 2 weeks of H1 antihistamine therapy
+h250,NOT SURE,NONE,NOT SURE,NONE,,,The member has relapsed or refractory disease,The member has relapsed or refractory disease
+h251,YES,ALL,YES,ALL,,,received at least two prior lines of systemic therapy,has received at least two prior lines of systemic therapy
+h252,NO,NONE,NO,NONE,,,The member has metastatic castration-resistant prostate cancer (CRPC),The member has metastatic castration-resistant prostate cancer (CRPC)
+h253,YES,SOME,YES,SOME,,,prior therapy or intolerance to one or more oral systemic,prior therapy or intolerance to one or more oral systemic
+h254,YES,ALL,YES,ALL,,,in complete or partial response to their last platinum regimen,in complete or partial response to their last platinum regimen
+h255,NO,NONE,NO,NONE,,,The member has a documented BRAF V600 activating mutation,The member has a documented BRAF V600 activating mutation
+h256,NO,NONE,NO,NONE,,,Diagnosis of congenital alpha1-antitrypsin deficiency with clinically evident emphysema,Diagnosis of congenital alpha1-antitrypsin deficiency with clinically evident emphysema
+h257,NO,NONE,NO,NONE,,,using Zolinza (vorinostat) as primary treatment or adjuvant therapy,using Zolinza (vorinostat) as primary treatment or adjuvant therapy
+h258,YES,ALL,YES,ALL,,,"at least one other drug for controlling partial-onset seizures (e.g., levetiracetam","AND at least one other drug for controlling partial-onset seizures (e.g., levetiracetam"
+h259,YES,ALL,YES,ALL,,,"previous treatment, intolerance, or contraindication to one of the following","previous treatment, intolerance, or contraindication to one of the following topical products"
+h260,NO,NONE,NO,NONE,,,the member has a diagnosis of cyclin-dependent kinase-like 5,the member has a diagnosis of cyclin-dependent kinase-like 5
+h261,NO,NONE,NO,NONE,,,has a documented diagnosis of a major depressive episode,documented diagnosis of a major depressive episode
+h262,YES,ALL,YES,ALL,,,Alecensa (alectinib) OR Alunbrig (brigatinib) cannot be started or continued,Alecensa (alectinib) OR Alunbrig (brigatinib) cannot be started or continued
+h263,NOT SURE,NONE,NOT SURE,NONE,,,the member has disease that has progressed on prior therapy,progressed on prior therapy and has no satisfactory alternative treatments
+h264,YES,ALL,YES,ALL,,,"trial, intolerance, or contraindication to generic imiquimod 5% cream","trial, intolerance, or contraindication to generic imiquimod 5% cream"
+h265,NO,NONE,NO,NONE,,,diagnosis of a relapsing form of multiple sclerosis,has a diagnosis of a relapsing form of multiple sclerosis
+h266,NO,NONE,NO,NONE,,,will use abiraterone in combination with androgen deprivation therapy,will use abiraterone in combination with androgen deprivation therapy
+h267,YES,SOME,YES,SOME,,,asthma while on maximum tolerated inhaled corticosteroid therapy,unable to achieve adequate control of asthma while on maximum tolerated
+h268,NO,NONE,NO,NONE,,,diagnosis of a relapsing form of multiple sclerosis,has a diagnosis of a relapsing form of multiple sclerosis
+h269,NO,NONE,NO,NONE,,,diagnosis of pulmonary arterial hypertension (WHO Group I),The member has a diagnosis of pulmonary arterial hypertension
+h270,YES,SOME,YES,SOME,,,asthma while on maximum tolerated inhaled corticosteroid therapy,adequate control of asthma while on maximum tolerated inhaled corticosteroid therapy
+h271,NO,NONE,NO,NONE,,,The member has a diagnosis of advanced prostate cancer,has a diagnosis of advanced prostate cancer or has a high risk
+h272,NO,NONE,NO,NONE,,,The member has a diagnosis of type 2 diabetes mellitus,The member has a diagnosis of type 2 diabetes mellitus
+h273,YES,SOME,NO,NONE,YES,SOME,failed or is intolerant to at least ONE other available,The member must meet one of the following criteria
+h274,NO,NONE,NO,NONE,,,must have a diagnosis of non-myeloid malignancy,must have a diagnosis of non-myeloid malignancy
+h275,YES,ALL,YES,ALL,,,"The member has had previous treatment, contraindication, or intolerance to","has had previous treatment, contraindication, or intolerance to: Pyridostigmine"
+h276,YES,SOME,YES,SOME,,,intolerance or contraindication following treatment with zoledronic acid,"disease progression, intolerance or contraindication following treatment with zoledronic acid"
+h277,NO,NONE,NO,NONE,,,diagnosis of neutropenia associated with myelodysplastic syndrome,must have a diagnosis of neutropenia associated with myelodysplastic syndrome
+h278,YES,ALL,YES,ALL,,,Alecensa (alectinib) OR Alunbrig (brigatinib) cannot be started or continued,Alecensa (alectinib) OR Alunbrig (brigatinib) cannot be started or continued

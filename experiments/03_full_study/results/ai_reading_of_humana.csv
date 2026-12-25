@@ -1,0 +1,21 @@
+﻿what,value
+test: rules,300
+test: right,296
+test: right in %,98.7
+test: same answer of the two AI readings in %,99.3
+test: kappa of the two AI readings,0.99
+test: right among rules people marked YES,143 of 147
+test: right among the other rules,153 of 153
+test: passed,yes
+AI answer YES in the test: share that people marked YES,100.0
+other AI answers in the test: share that people marked YES,2.5
+Humana: different texts read,278
+"Humana: texts YES, NO, NOT SURE","136, 117, 25"
+Humana: lists and people,"6 lists, 9402255 people"
+Humana: flag alone in %,0.85
+"Humana: with the rules, AI answers as given in %",12.2
+"Humana: with the rules, corrected in %","12.4 (12.2 to 12.7, from the test alone)"
+"all lists without Humana, corrected in %",12.4
+"all lists with Humana: lists, companies, people","49 lists, 27 companies, 39056521 people"
+all lists with Humana: flag alone in %,0.76
+"all lists with Humana, corrected in % (95% interval)",12.4 (11.7 to 13.0)

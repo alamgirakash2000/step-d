@@ -1,0 +1,234 @@
+no,mark,hits,list,rxcui,rule_id,drug,people_read_before
+1,no,1,00026010,197844,aetna-156,isotretinoin 20 MG Oral Capsule,False
+2,yes,1,00026002,2711694,unitedhealthcare-109,isotretinoin 30 MG Oral Capsule [Amnesteem],False
+3,yes,1,00026002,1946522,unitedhealthcare-142,4-Month 1.5 ML leuprolide acetate 20 MG/ML Prefilled Syringe [Lupron],True
+4,yes,1,00026195,1670322,wellcare_26195-136,tipiracil 6.14 MG / trifluridine 15 MG Oral Tablet [Lonsurf],False
+5,yes,3,00026187,1541890,wellcare_26187-225,sunitinib 37.5 MG Oral Capsule,False
+6,no,1,00026003,226552,unitedhealthcare_26003-191,72 HR scopolamine 0.0139 MG/HR Transdermal System,False
+7,yes,1,00026195,2637348,wellcare_26195-041,2 ML secukinumab 150 MG/ML Auto-Injector [Cosentyx],False
+8,yes,1,00026096,2373941,healthspring_26096-231,bedaquiline 20 MG Oral Tablet [Sirturo],False
+9,yes,1,00026195,2048566,wellcare_26195-271,tofacitinib 10 MG Oral Tablet,False
+10,yes,2,00026001,1721571,unitedhealthcare_26001-230,osimertinib 40 MG Oral Tablet [Tagrisso],True
+11,no,1,00026330,2045638,wellcare_26330-004,1 ML erenumab-aooe 70 MG/ML Auto-Injector [Aimovig],False
+12,yes,1,00026010,2669978,aetna-313,capivasertib 160 MG Oral Tablet [Truqap],False
+13,yes,1,00026002,403975,unitedhealthcare-008,alosetron 0.5 MG Oral Tablet,False
+14,yes,1,00026002,2739564,unitedhealthcare-136,"{9 (relacorilant 100 MG Oral Capsule [Lifyorli]) / 18 (relacorilant 25 MG Oral Capsule [Lifyorli]) } Pack [Lifyorli 150 MG, 9-Dose Supply]",False
+15,yes,1,00026089,1604384,healthspring-136,{30 (lenvatinib 10 MG Oral Capsule [Lenvima]) } Pack [Lenvima 10],False
+16,yes,1,00026008,313496,silverscript_26008-135,trimipramine 100 MG Oral Capsule,False
+17,yes,1,00026042,2170613,optimum_26042-061,1 ML galcanezumab-gnlm 100 MG/ML Prefilled Syringe [Emgality],False
+18,yes,1,00026127,198243,trinity_medigold_26127-305,temazepam 7.5 MG Oral Capsule,False
+19,yes,1,00026002,2697167,unitedhealthcare-174,aripiprazole 5 MG Oral Film [Opipza],False
+20,yes,1,00026195,1921228,wellcare_26195-010,brigatinib 30 MG Oral Tablet [Alunbrig],False
+21,yes,1,00026008,848750,silverscript_26008-095,iloperidone 8 MG Oral Tablet [Fanapt],False
+22,yes,1,00026010,2695437,aetna-157,inavolisib 9 MG Oral Tablet [Itovebi],False
+23,yes,1,00026002,2716408,unitedhealthcare-246,28 ACTUAT teriparatide 0.02 MG/ACTUAT Pen Injector [Bonsity],False
+24,yes,1,00026002,2058906,unitedhealthcare-072,cannabidiol 100 MG/ML Oral Solution [Epidiolex],False
+25,no,1,00026144,2567237,molina_26144-361,belzutifan 40 MG Oral Tablet [Welireg],False
+26,yes,1,00026195,1723763,wellcare_26195-157,ixazomib 2.3 MG Oral Capsule [Ninlaro],False
+27,yes,1,00026195,1363408,wellcare_26195-039,{84 (cabozantinib 20 MG Oral Capsule [Cometriq]) / 28 (cabozantinib 80 MG Oral Capsule [Cometriq]) } Pack [Cometriq 140 MG Daily Dose Carton],False
+28,yes,2,00026191,2705575,wellcare-244,1 ML ustekinumab-ttwe 90 MG/ML Prefilled Syringe,False
+29,yes,1,00026195,2173500,wellcare_26195-153,midazolam 50 MG/ML Nasal Spray [Nayzilam],False
+30,yes,1,00026010,2715473,aetna-291,nilotinib d-tartrate 200 MG Oral Capsule,False
+31,yes,1,00026096,2375329,healthspring_26096-067,2 ML dupilumab 150 MG/ML Auto-Injector [Dupixent],False
+32,no,1,00026449,1596780,bcbs_michigan-246,60 ACTUAT testosterone 12.5 MG/ACTUAT Topical Gel,False
+33,yes,1,00026191,2739562,wellcare-129,"{3 (relacorilant 100 MG Oral Capsule [Lifyorli]) / 6 (relacorilant 25 MG Oral Capsule [Lifyorli]) } Pack [Lifyorli 150 MG, 3-Dose Supply]",False
+34,yes,2,00026191,197591,wellcare-082,diazepam 5 MG Oral Tablet,False
+35,yes,1,00026002,1946844,unitedhealthcare-273,abemaciclib 150 MG Oral Tablet [Verzenio],False
+36,no,1,00026002,995624,unitedhealthcare-193,meclizine hydrochloride 12.5 MG Oral Tablet,False
+37,yes,1,00026000,2725094,unitedhealthcare_26000-226,0.5 ML ustekinumab-hmny 90 MG/ML Prefilled Syringe [Starjemza],False
+38,yes,1,00026195,2590054,wellcare_26195-205,24 HR upadacitinib 30 MG Extended Release Oral Tablet [Rinvoq],False
+39,yes,1,00026195,2629349,wellcare_26195-114,pirtobrutinib 100 MG Oral Tablet [Jaypirca],True
+40,yes,1,00026119,403975,devoted_26124-011,alosetron 0.5 MG Oral Tablet,False
+41,yes,1,00026003,2375329,unitedhealthcare_26003-062,2 ML dupilumab 150 MG/ML Auto-Injector [Dupixent],True
+42,no,1,00026002,309843,unitedhealthcare-025,diazepam 1 MG/ML Oral Solution,False
+43,yes,1,00026001,1425110,unitedhealthcare_26001-143,trametinib 0.5 MG Oral Tablet [Mekinist],False
+44,no,1,00026191,2690862,wellcare-164,{24 (tovorafenib 100 MG Oral Tablet [Ojemda]) } Pack [Ojemda 600 MG Once Weekly Carton],False
+45,no,1,00026094,2057205,healthspring_26094-158,0.5 ML filgrastim-aafi 0.6 MG/ML Prefilled Syringe [Nivestym],False
+46,yes,1,00026144,1000070,molina_26144-132,doxepin 25 MG Oral Capsule,False
+47,yes,1,00026007,2268231,silverscript_26007-308,ubrogepant 50 MG Oral Tablet [Ubrelvy],False
+48,no,1,00026195,259306,wellcare_26195-008,alosetron 1 MG Oral Tablet,False
+49,no,1,00026000,1607792,unitedhealthcare_26000-054,deferasirox 360 MG Oral Tablet,False
+50,no,1,00026002,1605172,unitedhealthcare-013,0.4 ML darbepoetin alfa 0.025 MG/ML Prefilled Syringe [Aranesp],False
+51,yes,1,00026195,1045406,wellcare_26195-221,dasatinib 80 MG Oral Tablet,False
+52,yes,1,00026195,1430449,wellcare_26195-076,afatinib 20 MG Oral Tablet [Gilotrif],False
+53,no,1,00026010,308725,aetna-030,bexarotene 75 MG Oral Capsule,False
+54,no,1,00026089,2047614,healthspring-071,1 ML epoetin alfa-epbx 4000 UNT/ML Injection [Retacrit],False
+55,no,1,00026002,1242998,unitedhealthcare-074,vismodegib 150 MG Oral Capsule [Erivedge],False
+56,yes,1,00026191,2640214,wellcare-271,niraparib 300 MG Oral Tablet [Zejula],False
+57,yes,1,00026191,2672328,wellcare-026,bosutinib 50 MG Oral Capsule [Bosulif],False
+58,no,1,00026008,1549456,silverscript_26008-277,pegvisomant 25 MG Injection [Somavert],False
+59,yes,1,00026007,835568,silverscript_26007-131,imipramine hydrochloride 50 MG Oral Tablet,False
+60,yes,1,00026007,2590054,silverscript_26007-253,24 HR upadacitinib 30 MG Extended Release Oral Tablet [Rinvoq],False
+61,yes,1,00026393,2268227,mmm_26393-250,ubrogepant 100 MG Oral Tablet [Ubrelvy],False
+62,yes,2,00026191,1942485,wellcare-136,olaparib 100 MG Oral Tablet [Lynparza],False
+63,no,1,00026096,1592752,healthspring_26096-179,nintedanib 150 MG Oral Capsule [Ofev],False
+64,yes,2,00026191,1242231,wellcare-126,lenalidomide 2.5 MG Oral Capsule,False
+65,yes,1,00026010,1601390,aetna-139,palbociclib 125 MG Oral Capsule [Ibrance],False
+66,no,1,00026195,1487361,wellcare_26195-077,1 ML glatiramer acetate 40 MG/ML Prefilled Syringe,False
+67,no,1,00026195,198086,wellcare_26195-088,phenobarbital 16.2 MG Oral Tablet,False
+68,no,1,00026001,312077,unitedhealthcare_26001-187,olanzapine 15 MG Oral Tablet,False
+69,no,1,00026002,856834,unitedhealthcare-193,amitriptyline hydrochloride 25 MG Oral Tablet,False
+70,yes,1,00026089,2564037,healthspring-204,belumosudil 200 MG Oral Tablet [Rezurock],False
+71,yes,1,00026002,997010,unitedhealthcare-201,quinine sulfate 324 MG Oral Capsule,False
+72,yes,1,00026191,2002717,wellcare-148,nilotinib 50 MG Oral Capsule,False
+73,yes,1,00026010,1430449,aetna-112,afatinib 20 MG Oral Tablet [Gilotrif],False
+74,yes,1,00026195,2559725,wellcare_26195-019,avapritinib 25 MG Oral Tablet [Ayvakit],False
+75,yes,1,00026191,1364358,wellcare-093,ponatinib 15 MG Oral Tablet [Iclusig],False
+76,yes,1,00026002,2686057,unitedhealthcare-262,0.9 ML tocilizumab-aazg 180 MG/ML Prefilled Syringe [Tyenne],False
+77,yes,2,00026000,2118741,unitedhealthcare_26000-252,1 ML guselkumab 100 MG/ML Auto-Injector [Tremfya],False
+78,yes,1,00026008,2686050,silverscript_26008-318,0.9 ML tocilizumab-aazg 180 MG/ML Auto-Injector [Tyenne],False
+79,yes,1,00026195,2640898,wellcare_26195-002,0.8 ML adalimumab-adbm 50 MG/ML Auto-Injector [Cyltezo],False
+80,yes,1,00026265,1790126,mcs_classicare_26265-089,perampanel 0.5 MG/ML Oral Suspension [FYCOMPA],False
+81,no,1,00026122,312242,devoted_26122-245,paroxetine hydrochloride 2 MG/ML Oral Suspension,False
+82,yes,1,00026002,2705597,unitedhealthcare-296,0.5 ML ustekinumab-kfce 90 MG/ML Prefilled Syringe [Yesintek],False
+83,yes,1,00026230,1245001,geisinger_26230-339,eltrombopag 12.5 MG Oral Tablet,False
+84,yes,1,00026188,891893,wellcare_26188-136,morphine sulfate 60 MG Extended Release Oral Tablet,True
+85,no,1,00026191,828320,wellcare-087,cyclobenzaprine hydrochloride 5 MG Oral Tablet,False
+86,no,2,00026000,1723763,unitedhealthcare_26000-156,ixazomib 2.3 MG Oral Capsule [Ninlaro],False
+87,yes,1,00026002,602910,unitedhealthcare-131,lenalidomide 10 MG Oral Capsule,False
+88,no,1,00026191,1373483,wellcare-049,dimethyl fumarate 120 MG Delayed Release Oral Capsule,False
+89,yes,3,00026001,2680743,unitedhealthcare_26001-003,0.4 ML adalimumab-adbm 100 MG/ML Prefilled Syringe,False
+90,yes,2,00026191,1245001,wellcare-184,eltrombopag 12.5 MG Oral Tablet,False
+91,yes,1,00026195,1366192,wellcare_26195-037,clobazam 2.5 MG/ML Oral Suspension,False
+92,yes,1,00026195,2663923,wellcare_26195-274,2 ML omalizumab 150 MG/ML Auto-Injector [Xolair],False
+93,yes,2,00026007,1308432,silverscript_26007-091,everolimus 5 MG Tablet for Oral Suspension,False
+94,yes,2,00026001,1442992,unitedhealthcare_26001-096,ibrutinib 140 MG Oral Capsule [Imbruvica],False
+95,no,1,00026010,1654630,aetna-113,1 ML glatiramer acetate 20 MG/ML Prefilled Syringe [Glatopa],False
+96,yes,1,00026089,1721583,healthspring-234,osimertinib 80 MG Oral Tablet [Tagrisso],False
+97,no,1,00026089,2623654,healthspring-203,olutasidenib 150 MG Oral Capsule [Rezlidhia],False
+98,no,1,00026191,849827,wellcare-230,Hyponatremia tolvaptan 15 MG Oral Tablet,False
+99,yes,1,00026002,1547561,unitedhealthcare-109,isotretinoin 25 MG Oral Capsule,False
+100,yes,1,00026195,1729047,wellcare_26195-251,selexipag 1.6 MG Oral Tablet [Uptravi],False
+101,yes,1,00026000,2705439,unitedhealthcare_26000-021,0.9 ML tocilizumab-anoh 180 MG/ML Auto-Injector [Avtozma],False
+102,no,1,00026195,2698345,wellcare_26195-201,revumenib 25 MG Oral Tablet [Revuforj],False
+103,yes,1,00026195,2054159,wellcare_26195-131,{90 (lenvatinib 4 MG Oral Capsule [Lenvima]) } Pack [Lenvima 12],False
+104,yes,1,00026088,995218,healthfirst_26088-132,hydroxyzine hydrochloride 10 MG Oral Tablet,False
+105,yes,1,00026187,2639659,wellcare_26187-002,0.4 ML adalimumab-aaty 100 MG/ML Prefilled Syringe,False
+106,yes,1,00026003,314152,unitedhealthcare_26003-165,octreotide 0.2 MG/ML Injectable Solution,False
+107,yes,1,00026191,2642353,wellcare-251,vigabatrin 500 MG Oral Tablet [Vigadrone],False
+108,yes,1,00026002,1492746,unitedhealthcare-182,apremilast 30 MG Oral Tablet [Otezla],False
+109,no,1,00026010,348719,aetna-302,tobramycin 60 MG/ML Inhalation Solution,False
+110,yes,2,00026195,2121061,wellcare_26195-286,ceritinib 150 MG Oral Tablet [Zykadia],False
+111,yes,1,00026007,1790175,silverscript_26007-040,cabozantinib 60 MG Oral Tablet [Cabometyx],False
+112,yes,1,00026195,2359340,wellcare_26195-181,pemigatinib 13.5 MG Oral Tablet [Pemazyre],False
+113,yes,1,00026195,1442992,wellcare_26195-099,ibrutinib 140 MG Oral Capsule [Imbruvica],False
+114,no,1,00026002,1604350,unitedhealthcare-132,{30 (lenvatinib 10 MG Oral Capsule [Lenvima]) / 30 (lenvatinib 4 MG Oral Capsule [Lenvima]) } Pack [Lenvima 14],False
+115,no,1,00026000,2670174,unitedhealthcare_26000-283,crizotinib 20 MG Oral Pellet [Xalkori],False
+116,yes,1,00026195,1747567,wellcare_26195-256,venetoclax 100 MG Oral Tablet [Venclexta],False
+117,no,1,00026002,213360,unitedhealthcare-249,thalidomide 50 MG Oral Capsule [Thalomid],False
+118,yes,2,00026000,1726639,unitedhealthcare_26000-095,ponatinib 30 MG Oral Tablet [Iclusig],False
+119,yes,1,00026002,1312408,unitedhealthcare-231,regorafenib 40 MG Oral Tablet [Stivarga],False
+120,no,1,00026000,991194,unitedhealthcare_26000-190,chlorpromazine hydrochloride 25 MG Oral Tablet,False
+121,yes,1,00026000,2586079,unitedhealthcare_26000-134,maribavir 200 MG Oral Tablet [Livtencity],False
+122,yes,1,00026195,864706,wellcare_26195-135,methadone hydrochloride 10 MG Oral Tablet,True
+123,no,1,00026008,603208,silverscript_26008-088,erlotinib 25 MG Oral Tablet,False
+124,yes,1,00026002,2282320,unitedhealthcare-164,rimegepant 75 MG Disintegrating Oral Tablet [Nurtec],False
+125,yes,1,00026010,1000076,aetna-130,doxepin 50 MG Oral Capsule,False
+126,yes,1,00026000,2169320,unitedhealthcare_26000-188,{28 (alpelisib 200 MG Oral Tablet [Piqray]) / 28 (alpelisib 50 MG Oral Tablet [Piqray]) } Pack [Piqray 250 MG Daily Dose],False
+127,yes,1,00026096,2739556,healthspring_26096-145,"{1 (relacorilant 100 MG Oral Capsule [Lifyorli]) / 2 (relacorilant 25 MG Oral Capsule [Lifyorli]) } Pack [Lifyorli 150 MG, 1-Dose Supply]",False
+128,yes,1,00026002,197634,unitedhealthcare-060,dronabinol 10 MG Oral Capsule,False
+129,no,1,00026195,2643060,wellcare_26195-255,quizartinib 17.7 MG Oral Tablet [Vanflyta],False
+130,yes,1,00026010,865212,aetna-078,24 HR selegiline 0.375 MG/HR Transdermal System [Emsam],False
+131,yes,1,00026002,2642350,unitedhealthcare-151,miglustat 100 MG Oral Capsule [Yargesa],False
+132,yes,1,00026195,197466,wellcare_26195-085,clorazepate dipotassium 7.5 MG Oral Tablet,False
+133,yes,1,00026089,1790167,healthspring-036,cabozantinib 20 MG Oral Tablet [Cabometyx],False
+134,yes,1,00026265,2724367,mcs_classicare_26265-191,{14 (24 HR apremilast 75 MG Extended Release Oral Tablet [Otezla]) / 4 (apremilast 10 MG Oral Tablet [Otezla]) / 4 (apremilast 20 MG Oral Tablet [Otezla]) / 19 (apremilast 30 MG Oral Tablet [Otezla]) } Pack [Otezla 28-Day 10/20/30/75 Starter Pack],False
+135,no,1,00026225,2283538,bcbs_arizona-323,"{14 (cenobamate 12.5 MG Oral Tablet [Xcopri]) / 14 (cenobamate 25 MG Oral Tablet [Xcopri]) } Pack [Xcopri Titration Pack - 12.5 MG (14), 25 MG (14) 28 Count]",False
+136,yes,1,00026008,1739774,silverscript_26008-036,brivaracetam 25 MG Oral Tablet [Briviact],False
+137,no,1,00026062,1233711,hap_26062-001,"alpha 1-proteinase inhibitor, human 1 MG Injection [Aralast]",False
+138,yes,3,00026191,2669982,wellcare-238,capivasertib 200 MG Oral Tablet [Truqap],False
+139,yes,2,00026082,483448,clover_26082-248,pregabalin 50 MG Oral Capsule,False
+140,yes,1,00026122,1242998,devoted_26122-087,vismodegib 150 MG Oral Capsule [Erivedge],False
+141,yes,1,00026000,2596445,unitedhealthcare_26000-158,0.4 ML mepolizumab 100 MG/ML Prefilled Syringe [Nucala],False
+142,no,1,00026003,1939299,unitedhealthcare_26003-024,1 ML belimumab 200 MG/ML Auto-Injector [Benlysta],False
+143,yes,1,00026010,2680280,aetna-267,asciminib 100 MG Oral Tablet [Scemblix],False
+144,yes,1,00026089,2283505,healthspring-276,cenobamate 100 MG Oral Tablet [Xcopri],False
+145,yes,1,00026195,213360,wellcare_26195-235,thalidomide 50 MG Oral Capsule [Thalomid],False
+146,yes,1,00026062,2395785,hap_26062-083,0.5 ML dulaglutide 9 MG/ML Auto-Injector [Trulicity],False
+147,yes,1,00026195,2678949,wellcare_26195-268,"{2 (sotatercept-csrk 45 MG Injection [Winrevair]) } Pack [Winrevair 45 MG, 2 Vial Kit]",False
+148,yes,1,00026002,2691841,unitedhealthcare-190,dasatinib 20 MG Oral Tablet [Phyrago],False
+149,yes,1,00026002,2636548,unitedhealthcare-283,"fecal microbiota spores, live-brpk 30000000 UNT Oral Capsule [Vowst]",False
+150,yes,1,00026328,2472789,priority_health_26328-193,relugolix 120 MG Oral Tablet [Orgovyx],False
+151,no,1,00026002,198045,unitedhealthcare-193,nortriptyline 10 MG Oral Capsule,False
+152,no,1,00026042,2683303,optimum_26042-016,24 HR deutetrabenazine 48 MG Extended Release Oral Tablet [Austedo],False
+153,yes,1,00026010,861668,aetna-068,dihydroergotamine mesylate 0.5 MG/ACTUAT Metered Dose Nasal Spray,False
+154,yes,1,00026002,1921589,unitedhealthcare-216,rucaparib 250 MG Oral Tablet [Rubraca],False
+155,yes,1,00026124,1739776,devoted_26124-040,brivaracetam 50 MG Oral Tablet,False
+156,yes,1,00026449,1723763,bcbs_michigan-159,ixazomib 2.3 MG Oral Capsule [Ninlaro],False
+157,yes,1,00026195,1659927,wellcare_26195-168,sonidegib 200 MG Oral Capsule [Odomzo],False
+158,yes,1,00026007,1942489,silverscript_26007-186,olaparib 150 MG Oral Tablet [Lynparza],False
+159,no,1,00026002,1608333,unitedhealthcare-049,isavuconazonium sulfate 186 MG Oral Capsule [Cresemba],False
+160,no,1,00026010,996603,aetna-197,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,False
+161,yes,1,00026195,1243014,wellcare_26195-105,axitinib 5 MG Oral Tablet [Inlyta],False
+162,yes,1,00026002,2694993,unitedhealthcare-043,{52 (trospium chloride 20 MG / xanomeline 100 MG Oral Capsule [Cobenfy]) / 4 (trospium chloride 20 MG / xanomeline 50 MG Oral Capsule [Cobenfy]) } Pack [Cobenfy 28-Day Starter Kit],False
+163,yes,1,00026094,1987732,healthspring_26094-031,bosutinib 400 MG Oral Tablet,False
+164,yes,1,00026162,2102460,bcbs_tennessee-114,50 ML immune globulin intravenous (human) - ifas 100 MG/ML Injection [Panzyga],False
+165,no,1,00026002,2197877,unitedhealthcare-215,entrectinib 200 MG Oral Capsule [Rozlytrek],False
+166,yes,2,00026187,1193337,wellcare_26187-114,ruxolitinib 10 MG Oral Tablet [Jakafi],False
+167,yes,1,00026452,2283236,tufts-122,bempedoic acid 180 MG / ezetimibe 10 MG Oral Tablet [Nexlizet],False
+168,no,1,00026308,2693193,upmc_26308-296,letermovir 120 MG Oral Pellet [Prevymis],False
+169,yes,1,00026195,2708339,wellcare_26195-276,{16 (selinexor 10 MG Oral Tablet [Xpovio]) } Pack [Xpovio 40 MG Once Weekly Carton-10 MG Tablet],False
+170,yes,2,00026002,2743016,unitedhealthcare-115,24 HR ruxolitinib 11 MG Extended Release Oral Tablet [Jakafi],False
+171,yes,1,00026002,2559725,unitedhealthcare-022,avapritinib 25 MG Oral Tablet [Ayvakit],True
+172,no,1,00026195,1607792,wellcare_26195-048,deferasirox 360 MG Oral Tablet,False
+173,yes,1,00026059,1946840,excellus-026,abemaciclib 100 MG Oral Tablet [Verzenio],False
+174,yes,2,00026002,2673761,unitedhealthcare-291,1 ML omalizumab 150 MG/ML Auto-Injector [Xolair],False
+175,yes,2,00026191,2679502,wellcare-065,0.5 ML benralizumab 20 MG/ML Prefilled Syringe [Fasenra],False
+176,yes,1,00026000,1490034,unitedhealthcare_26000-061,droxidopa 200 MG Oral Capsule,False
+177,yes,1,00026010,1542997,aetna-039,168 HR buprenorphine 0.0075 MG/HR Transdermal System,False
+178,yes,1,00026191,2668490,wellcare-002,"{3 (0.8 ML adalimumab-aaty 100 MG/ML Auto-Injector [Yuflyma]) } Pack [Yuflyma Auto-Injector 80 MG/0.8 ML Starter Package for Crohn's Disease, Ulcerative Colitis or Hidradenitis Suppurativa]",False
+179,yes,1,00026191,856666,wellcare-265,rifaximin 550 MG Oral Tablet [XIFAXAN],False
+180,yes,1,00026008,1738511,silverscript_26008-233,paroxetine hydrochloride 40 MG Oral Tablet,False
+181,no,1,00026002,1148141,unitedhealthcare-096,3 ML icatibant 10 MG/ML Prefilled Syringe,False
+182,yes,1,00026089,199690,healthspring-002,acitretin 25 MG Oral Capsule,False
+183,yes,1,00026308,2675286,upmc_26308-108,budesonide 0.2 MG/ML Oral Suspension [Eohilia],False
+184,no,1,00026187,2197877,wellcare_26187-209,entrectinib 200 MG Oral Capsule [Rozlytrek],False
+185,no,1,00026007,577033,silverscript_26007-265,sildenafil 20 MG Oral Tablet,False
+186,yes,1,00026002,1369730,unitedhealthcare-194,pomalidomide 3 MG Oral Capsule,False
+187,yes,1,00026002,1790171,unitedhealthcare-036,cabozantinib 40 MG Oral Tablet [Cabometyx],False
+188,yes,1,00026002,2693791,unitedhealthcare-063,2 ML lebrikizumab-lbkz 125 MG/ML Prefilled Syringe [Ebglyss],False
+189,no,1,00026088,1242231,healthfirst_26088-262,lenalidomide 2.5 MG Oral Capsule,False
+190,yes,2,00026191,1653225,wellcare-055,1 ML etanercept 50 MG/ML Auto-Injector [Enbrel],False
+191,no,1,00026010,2571846,aetna-248,atogepant 30 MG Oral Tablet [Qulipta],False
+192,yes,1,00026002,2716708,unitedhealthcare-117,deflazacort 36 MG Oral Tablet [Jaythari],False
+193,no,1,00026007,2719337,silverscript_26007-163,tolvaptan 30 MG Oral Tablet,False
+194,yes,1,00026094,867502,healthspring_26094-266,pazopanib 200 MG Oral Tablet,False
+195,yes,1,00026010,992441,aetna-123,promethazine hydrochloride 12.5 MG Rectal Suppository,False
+196,yes,1,00026191,857301,wellcare-037,clomipramine hydrochloride 50 MG Oral Capsule,False
+197,yes,1,00026002,404458,unitedhealthcare-225,pegvisomant 15 MG Injection [Somavert],False
+198,no,1,00026002,1747580,unitedhealthcare-270,{14 (venetoclax 10 MG Oral Tablet [Venclexta]) / 21 (venetoclax 100 MG Oral Tablet [Venclexta]) / 7 (venetoclax 50 MG Oral Tablet [Venclexta]) } Pack [Venclexta Starting Pack],False
+199,no,1,00026195,1592750,wellcare_26195-169,nintedanib 150 MG Oral Capsule,False
+200,yes,1,00026195,992447,wellcare_26195-087,promethazine hydrochloride 25 MG Oral Tablet,False
+201,no,1,00026195,1873993,wellcare_26195-121,{42 (ribociclib 200 MG Oral Tablet [Kisqali]) } Pack [Kisqali 400 MG Daily Dose Carton],False
+202,yes,1,00026089,403879,healthspring-103,imatinib 400 MG Oral Tablet,False
+203,yes,1,00026129,1369736,blue_medicarerx_26129-224,pomalidomide 4 MG Oral Capsule [Pomalyst],False
+204,yes,1,00026002,2725493,unitedhealthcare-065,deflazacort 18 MG Oral Tablet [Kymbee],False
+205,no,1,00026007,1939348,silverscript_26007-025,1 ML belimumab 200 MG/ML Prefilled Syringe [Benlysta],False
+206,yes,1,00026195,1369718,wellcare_26195-187,pomalidomide 1 MG Oral Capsule,False
+207,yes,1,00026094,2103179,healthspring_26094-138,lorlatinib 100 MG Oral Tablet [Lorbrena],False
+208,yes,1,00026010,2272126,aetna-021,avapritinib 300 MG Oral Tablet [Ayvakit],False
+209,yes,1,00026191,1492746,wellcare-170,apremilast 30 MG Oral Tablet [Otezla],False
+210,yes,1,00026010,198059,aetna-229,oxazepam 30 MG Oral Capsule,False
+211,no,1,00026195,2591521,wellcare_26195-230,talazoparib 0.75 MG Oral Capsule [Talzenna],False
+212,yes,1,00026089,2002717,healthspring-159,nilotinib 50 MG Oral Capsule,False
+213,yes,1,00026195,603208,wellcare_26195-063,erlotinib 25 MG Oral Tablet,False
+214,yes,1,00026010,245134,aetna-097,72 HR fentanyl 0.025 MG/HR Transdermal System,False
+215,yes,2,00026000,2695437,unitedhealthcare_26000-108,inavolisib 9 MG Oral Tablet [Itovebi],False
+216,yes,1,00026195,2721891,wellcare_26195-029,brensocatib 10 MG Oral Tablet [Brinsupri],False
+217,yes,1,00026010,2103175,aetna-187,lorlatinib 25 MG Oral Tablet [Lorbrena],False
+218,no,1,00026129,1100075,blue_medicarerx_26129-001,abiraterone acetate 250 MG Oral Tablet,False
+219,yes,1,00026089,1308430,healthspring-076,everolimus 3 MG Tablet for Oral Suspension,False
+220,yes,1,00026007,1364477,silverscript_26007-107,teduglutide 5 MG Injection [Gattex],False
+221,yes,1,00026010,483450,aetna-240,pregabalin 75 MG Oral Capsule,False
+222,yes,1,00026010,2478437,aetna-348,tofacitinib 1 MG/ML Oral Solution [Xeljanz],False
+223,yes,1,00026002,2671684,unitedhealthcare-303,roflumilast 3 MG/ML Topical Foam [Zoryve],False
+224,no,1,00026002,2736944,unitedhealthcare-185,semaglutide 1.5 MG Oral Tablet [Ozempic],False
+225,yes,1,00026002,2636832,unitedhealthcare-141,sodium oxybate 6000 MG Granules for Oral Suspension [Lumryz],False
+226,yes,1,00026191,2695437,wellcare-105,inavolisib 9 MG Oral Tablet [Itovebi],False
+227,yes,1,00026195,2284106,wellcare_26195-093,palbociclib 125 MG Oral Tablet [Ibrance],False
+228,yes,2,00026000,2048566,unitedhealthcare_26000-285,tofacitinib 10 MG Oral Tablet,False
+229,yes,2,00026191,2584330,wellcare-206,asciminib 40 MG Oral Tablet [Scemblix],False
+230,yes,1,00026002,2205634,unitedhealthcare-080,1 ML benralizumab 30 MG/ML Auto-Injector [Fasenra],False
+231,yes,1,00026195,1807894,wellcare_26195-147,Osmotic 24 HR metformin hydrochloride 1000 MG Extended Release Oral Tablet,False
+232,yes,1,00026003,616285,unitedhealthcare_26003-230,sunitinib 25 MG Oral Capsule,False
+233,yes,1,00026195,1946848,wellcare_26195-258,abemaciclib 200 MG Oral Tablet [Verzenio],False

@@ -1,0 +1,5 @@
+﻿part_b_or_d_drugs,matching_rules,lists,left_out,covered_codes,flag_alone,flag_or_insurer_rule,share_flag_or_insurer_rule
+counted,matching test,13,0,46132,416,5239,11.4
+counted,corrected,13,0,46132,416,5249,11.4
+left out,matching test,13,1315,44817,416,5239,11.7
+left out,corrected,13,1354,44778,416,5249,11.7

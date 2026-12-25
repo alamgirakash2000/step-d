@@ -1,0 +1,217 @@
+id,rule_id,w,insurer,name,brand,ing,form,read
+y001,unitedhealthcare-109,0.19642954884983743,UnitedHealthcare,ISOTRETINOIN,,isotretinoin,Oral Capsule,False
+y002,wellcare_26195-002,0.16210304971457123,Wellcare,ADALIMUMAB,Cyltezo,adalimumab,Prefilled Syringe,False
+y003,wellcare_26195-113,0.10806869980971448,Wellcare,JAKAFI,Jakafi,ruxolitinib,Oral Tablet,False
+y004,unitedhealthcare-002,0.10289166844515278,UnitedHealthcare,ADALIMUMAB-AATY,,adalimumab,Auto-Injector,False
+y005,wellcare_26195-087,0.10042835434226424,Wellcare,HIGH RISK MEDICATIONS - FIRST GENERATION ANTI,,promethazine,Oral Tablet,False
+y006,wellcare_26195-251,0.09726182982874303,Wellcare,UPTRAVI,Uptravi,selexipag,Oral Tablet,False
+y007,unitedhealthcare-115,0.09353788040468435,UnitedHealthcare,JAKAFI,Jakafi,ruxolitinib,Oral Tablet,False
+y008,unitedhealthcare-065,0.09332798981797485,UnitedHealthcare,EMFLAZA,,deflazacort,Oral Tablet,False
+y009,aetna-039,0.09294076817445099,Aetna,BUPRENORPHINE PATCH,,buprenorphine,Transdermal System,False
+y010,wellcare_26195-135,0.0909287808017006,Wellcare,LONG ACTING OPIOIDS,,morphine,Extended Release Oral Tablet,True
+y011,wellcare_26195-131,0.08645495984777159,Wellcare,LENVIMA,Lenvima 14,lenvatinib / lenvatinib,Oral Capsule,False
+y012,wellcare_26195-085,0.08645495984777159,Wellcare,HIGH RISK MEDICATIONS - BENZODIAZEPINES,,clorazepate,Oral Tablet,False
+y013,wellcare_26195-276,0.08645495984777159,Wellcare,XPOVIO,Xpovio 80 MG Twice Weekly (160 MG total weekly dose) Carton,selinexor,Oral Tablet,False
+y014,wellcare_26195-252,0.08645495984777159,Wellcare,USTEKINUMAB SC,,ustekinumab,Prefilled Syringe,False
+y015,unitedhealthcare-230,0.08418409236421591,UnitedHealthcare,STEQEYMA,Steqeyma,ustekinumab,Prefilled Syringe,False
+y016,aetna-279,0.08055619100947536,Aetna,STELARA,,ustekinumab,Prefilled Syringe,False
+y017,wellcare_26195-065,0.07564808986680013,Wellcare,EVEROLIMUS,,everolimus,Oral Tablet,False
+y018,wellcare_26195-274,0.07564808986680013,Wellcare,XOLAIR,Xolair,omalizumab,Prefilled Syringe,False
+y019,unitedhealthcare-078,0.07483030432374747,UnitedHealthcare,EVEROLIMUS,,everolimus,Oral Tablet,False
+y020,unitedhealthcare-294,0.07483030432374747,UnitedHealthcare,XPOVIO,Xpovio 80 MG Twice Weekly (160 MG total weekly dose) Carton,selinexor,Oral Tablet,False
+y021,unitedhealthcare-291,0.06547651628327904,UnitedHealthcare,XOLAIR,Xolair,omalizumab,Prefilled Syringe,False
+y022,wellcare_26195-221,0.06484121988582867,Wellcare,SPRYCEL,,dasatinib,Oral Tablet,False
+y023,wellcare_26195-130,0.06484121988582867,Wellcare,LENALIDOMIDE,,lenalidomide,Oral Capsule,False
+y024,wellcare_26195-191,0.06484121988582867,Wellcare,PROMACTA,,eltrombopag,Oral Tablet,False
+y025,wellcare_26195-037,0.06484121988582867,Wellcare,CLOBAZAM,Sympazan,clobazam,Oral Film,False
+y026,wellcare_26195-099,0.06484121988582867,Wellcare,IMBRUVICA,Imbruvica,ibrutinib,Oral Tablet,False
+y027,wellcare_26195-177,0.06484121988582867,Wellcare,OTEZLA,Otezla,apremilast,Oral Tablet,False
+y028,wellcare_26195-149,0.06484121988582867,Wellcare,MODAFINIL/ARMODAFINIL,,armodafinil,Oral Tablet,False
+y029,wellcare_26195-133,0.06484121988582867,Wellcare,LIFYORLI,"Lifyorli 125 MG, 1-Dose Supply",relacorilant / relacorilant,Oral Capsule,False
+y030,unitedhealthcare-142,0.0561227282428106,UnitedHealthcare,LUPRON DEPOT,Lupron,leuprolide,Prefilled Syringe,True
+y031,unitedhealthcare-131,0.0561227282428106,UnitedHealthcare,LENALIDOMIDE,,lenalidomide,Oral Capsule,False
+y032,unitedhealthcare-197,0.0561227282428106,UnitedHealthcare,PROMACTA,,eltrombopag,Oral Tablet,False
+y033,unitedhealthcare-099,0.0561227282428106,UnitedHealthcare,IMBRUVICA,Imbruvica,ibrutinib,Oral Tablet,False
+y034,unitedhealthcare-241,0.0561227282428106,UnitedHealthcare,TALZENNA,Talzenna,talazoparib,Oral Capsule,False
+y035,unitedhealthcare-190,0.0561227282428106,UnitedHealthcare,PHYRAGO,Phyrago,dasatinib,Oral Tablet,False
+y036,unitedhealthcare-136,0.0561227282428106,UnitedHealthcare,LIFYORLI,"Lifyorli 125 MG, 1-Dose Supply",relacorilant / relacorilant,Oral Capsule,False
+y037,wellcare_26195-269,0.05403434990485724,Wellcare,XALKORI,Xalkori,crizotinib,Oral Pellet,False
+y038,wellcare_26195-271,0.05403434990485724,Wellcare,XELJANZ,,tofacitinib,Oral Tablet,False
+y039,wellcare_26195-056,0.05403434990485724,Wellcare,ENBREL,Enbrel,etanercept,Prefilled Syringe,False
+y040,wellcare_26195-243,0.05403434990485724,Wellcare,TREMFYA SC,Tremfya,guselkumab,Prefilled Syringe,True
+y041,wellcare_26195-156,0.05403434990485724,Wellcare,NILOTINIB,,nilotinib,Oral Capsule,False
+y042,wellcare_26195-019,0.05403434990485724,Wellcare,AYVAKIT,Ayvakit,avapritinib,Oral Tablet,False
+y043,wellcare_26195-167,0.05403434990485724,Wellcare,OCTREOTIDE INJECTABLE,,octreotide,Injection,False
+y044,aetna-093,0.04680706279342558,Aetna,EVEROLIMUS,,everolimus,Oral Tablet,False
+y045,unitedhealthcare-288,0.046768940202342166,UnitedHealthcare,XELJANZ,,tofacitinib,Oral Tablet,False
+y046,unitedhealthcare-004,0.046768940202342166,UnitedHealthcare,ADEMPAS,Adempas,riociguat,Oral Tablet,False
+y047,unitedhealthcare-225,0.046768940202342166,UnitedHealthcare,SOMAVERT,Somavert,pegvisomant,Injection,False
+y048,unitedhealthcare-067,0.046768940202342166,UnitedHealthcare,ENBREL,Enbrel,etanercept,Prefilled Syringe,False
+y049,unitedhealthcare-255,0.046768940202342166,UnitedHealthcare,TREMFYA (I),Tremfya,guselkumab,Prefilled Syringe,False
+y050,unitedhealthcare-022,0.046768940202342166,UnitedHealthcare,AYVAKIT,Ayvakit,avapritinib,Oral Tablet,True
+y051,unitedhealthcare-141,0.046768940202342166,UnitedHealthcare,LUMRYZ,Lumryz,oxybate,Granules for Oral Suspension,False
+y052,unitedhealthcare-167,0.046768940202342166,UnitedHealthcare,OCTREOTIDE,,octreotide,Injection,False
+y053,wellcare_26195-096,0.04322747992388579,Wellcare,ICLUSIG,Iclusig,ponatinib,Oral Tablet,False
+y054,wellcare_26195-187,0.04322747992388579,Wellcare,POMALYST,,pomalidomide,Oral Capsule,False
+y055,wellcare_26195-224,0.04322747992388579,Wellcare,SUNITINIB,,sunitinib,Oral Capsule,False
+y056,wellcare_26195-041,0.04322747992388579,Wellcare,COSENTYX,Cosentyx,secukinumab,Prefilled Syringe,False
+y057,wellcare_26195-093,0.04322747992388579,Wellcare,IBRANCE,Ibrance,palbociclib,Oral Tablet,False
+y058,wellcare_26195-256,0.04322747992388579,Wellcare,VENCLEXTA,Venclexta,venetoclax,Oral Tablet,False
+y059,wellcare_26195-053,0.04322747992388579,Wellcare,DUPIXENT,Dupixent,dupilumab,Prefilled Syringe,False
+y060,wellcare_26195-010,0.04322747992388579,Wellcare,ALUNBRIG,Alunbrig,brigatinib,Oral Tablet,False
+y061,wellcare_26195-258,0.04322747992388579,Wellcare,VERZENIO,Verzenio,abemaciclib,Oral Tablet,False
+y062,wellcare_26195-259,0.04322747992388579,Wellcare,VIGABATRIN,,vigabatrin,Oral Tablet,False
+y063,wellcare_26195-051,0.04322747992388579,Wellcare,DOPTELET,Doptelet,avatrombopag,Oral Tablet,False
+y064,wellcare_26195-254,0.04322747992388579,Wellcare,VALTOCO,Valtoco 10 MG Dose Kit,diazepam,Pack,False
+y065,wellcare_26195-217,0.04322747992388579,Wellcare,SKYRIZI,Skyrizi,risankizumab,Cartridge,False
+y066,wellcare_26195-268,0.04322747992388579,Wellcare,WINREVAIR,Winrevair,sotatercept,Injection,False
+y067,aetna-162,0.04239799526814499,Aetna,JAKAFI,Jakafi,ruxolitinib,Oral Tablet,False
+y068,aetna-098,0.04239799526814499,Aetna,FETZIMA,Fetzima,levomilnacipran,Extended Release Oral Capsule,False
+y069,aetna-095,0.04239799526814499,Aetna,FANAPT AET,Fanapt,iloperidone,Oral Tablet,False
+y070,healthspring-023,0.039216398181794385,HealthSpring,ATYPICAL ANTIPSYCHOTIC,Fanapt,iloperidone,Oral Tablet,False
+y071,aetna-134,0.03815819574133051,Aetna,HRM-TCA NEUROPATHIC PAIN,,desipramine,Oral Tablet,False
+y072,aetna-240,0.03815819574133051,Aetna,PREGABALIN,,pregabalin,Oral Capsule,False
+y073,unitedhealthcare-097,0.037415152161873744,UnitedHealthcare,ICLUSIG,Iclusig,ponatinib,Oral Tablet,False
+y074,unitedhealthcare-194,0.037415152161873744,UnitedHealthcare,POMALYST,,pomalidomide,Oral Capsule,False
+y075,unitedhealthcare-182,0.037415152161873744,UnitedHealthcare,OTEZLA,Otezla,apremilast,Oral Tablet,False
+y076,unitedhealthcare-232,0.037415152161873744,UnitedHealthcare,SUNITINIB,,sunitinib,Oral Capsule,False
+y077,unitedhealthcare-047,0.037415152161873744,UnitedHealthcare,COSENTYX,Cosentyx,secukinumab,Prefilled Syringe,False
+y078,unitedhealthcare-062,0.037415152161873744,UnitedHealthcare,DUPIXENT,Dupixent,dupilumab,Prefilled Syringe,True
+y079,unitedhealthcare-273,0.037415152161873744,UnitedHealthcare,VERZENIO,Verzenio,abemaciclib,Oral Tablet,False
+y080,unitedhealthcare-224,0.037415152161873744,UnitedHealthcare,SKYRIZI (I),Skyrizi,risankizumab,Cartridge,False
+y081,unitedhealthcare-038,0.037415152161873744,UnitedHealthcare,CAMZYOS,Camzyos,mavacamten,Oral Capsule,False
+y082,unitedhealthcare-278,0.037415152161873744,UnitedHealthcare,VOQUEZNA,Voquezna,vonoprazan,Oral Tablet,False
+y083,unitedhealthcare-285,0.037415152161873744,UnitedHealthcare,WINREVAIR,Winrevair,sotatercept,Injection,False
+y084,unitedhealthcare-043,0.037415152161873744,UnitedHealthcare,COBENFY,Cobenfy,trospium / xanomeline,Oral Capsule,False
+y085,unitedhealthcare-161,0.03482431608772296,UnitedHealthcare,NUCALA,Nucala,mepolizumab,Prefilled Syringe,False
+y086,unitedhealthcare-262,0.03482431608772296,UnitedHealthcare,TYENNE SC,Tyenne,tocilizumab,Auto-Injector,False
+y087,aetna-354,0.03404150021340044,Aetna,XPOVIO,Xpovio 80 MG Twice Weekly (160 MG total weekly dose) Carton,selinexor,Oral Tablet,False
+y088,aetna-108,0.034026112213539884,Aetna,FYCOMPA,,perampanel,Oral Tablet,False
+y089,aetna-238,0.033918396214516006,Aetna,POMALYST,,pomalidomide,Oral Capsule,False
+y090,aetna-136,0.033918396214516006,Aetna,HUMIRA,Humira,adalimumab,Prefilled Syringe,False
+y091,healthfirst_26088-161,0.03268115535464514,Healthfirst,IVIG,Panzyga,immunoglobulin G,Injection,False
+y092,wellcare_26195-039,0.03242060994291435,Wellcare,COMETRIQ,Cometriq 140 MG Daily Dose Carton,cabozantinib / cabozantinib,Oral Capsule,False
+y093,wellcare_26195-144,0.03242060994291435,Wellcare,MEKINIST,Mekinist,trametinib,Oral Tablet,False
+y094,wellcare_26195-227,0.03242060994291435,Wellcare,TAFINLAR,Tafinlar,dabrafenib,Oral Capsule,True
+y095,wellcare_26195-032,0.03242060994291435,Wellcare,CABOMETYX,Cabometyx,cabozantinib,Oral Tablet,False
+y096,wellcare_26195-209,0.03242060994291435,Wellcare,RUBRACA,Rubraca,rucaparib,Oral Tablet,False
+y097,wellcare_26195-027,0.03242060994291435,Wellcare,BOSULIF,Bosulif,bosutinib,Oral Capsule,False
+y098,wellcare_26195-067,0.03242060994291435,Wellcare,FASENRA,Fasenra,benralizumab,Prefilled Syringe,False
+y099,wellcare_26195-020,0.03242060994291435,Wellcare,BALVERSA,Balversa,erdafitinib,Oral Tablet,False
+y100,wellcare_26195-185,0.03242060994291435,Wellcare,PIQRAY,Piqray 200 MG Daily Dose,alpelisib,Oral Tablet,False
+y101,wellcare_26195-205,0.03242060994291435,Wellcare,RINVOQ,Rinvoq,upadacitinib,Extended Release Oral Tablet,False
+y102,wellcare_26195-181,0.03242060994291435,Wellcare,PEMAZYRE,Pemazyre,pemigatinib,Oral Tablet,False
+y103,wellcare_26195-138,0.03242060994291435,Wellcare,LUMAKRAS,Lumakras,sotorasib,Oral Tablet,False
+y104,wellcare_26195-214,0.03242060994291435,Wellcare,SCEMBLIX,Scemblix,asciminib,Oral Tablet,False
+y105,wellcare_26195-142,0.03242060994291435,Wellcare,LYTGOBI,Lytgobi 12 MG Daily Dose,futibatinib,Oral Tablet,False
+y106,wellcare_26195-279,0.03242060994291435,Wellcare,ZEJULA,Zejula,niraparib,Oral Tablet,False
+y107,wellcare_26195-098,0.03242060994291435,Wellcare,IMATINIB,,imatinib,Oral Tablet,False
+y108,wellcare_26195-063,0.03242060994291435,Wellcare,ERLOTINIB,,erlotinib,Oral Tablet,False
+y109,wellcare_26195-038,0.03242060994291435,Wellcare,CLOMIPRAMINE,,clomipramine,Oral Capsule,False
+y110,wellcare_26195-084,0.03242060994291435,Wellcare,HIGH RISK MEDICATIONS - ANTIPARKINSON AGENTS,,benztropine,Oral Tablet,False
+y111,aetna-303,0.03126301194054305,Aetna,TOFACITINIB,,tofacitinib,Oral Tablet,False
+y112,aetna-232,0.030577901216235423,Aetna,PAROXETINE,,paroxetine,Oral Tablet,False
+y113,wellcare_26195-076,0.029723167311042697,Wellcare,GILOTRIF,Gilotrif,afatinib,Oral Tablet,False
+y114,wellcare_26195-157,0.029723167311042697,Wellcare,NINLARO,Ninlaro,ixazomib,Oral Capsule,False
+y115,aetna-130,0.02967859668770151,Aetna,HRM-DOXEPIN,,doxepin,Oral Capsule,False
+y116,aetna-352,0.02967859668770151,Aetna,XOLAIR,Xolair,omalizumab,Prefilled Syringe,False
+y117,aetna-122,0.02967859668770151,Aetna,HRM HYDROXYZINE,,hydroxyzine,Oral Tablet,True
+y118,aetna-123,0.028350904550715032,Aetna,HRM PROMETHAZINE,,promethazine,Oral Tablet,False
+y119,healthfirst_26088-284,0.028099209329696857,Healthfirst,STELARA,,ustekinumab,Prefilled Syringe,True
+y120,unitedhealthcare-079,0.02806136412140531,UnitedHealthcare,EVEROLIMUS SOLUTION,,everolimus,Tablet for Oral Suspension,False
+y121,unitedhealthcare-148,0.02806136412140531,UnitedHealthcare,MEKINIST,Mekinist,trametinib,Oral Tablet,False
+y122,unitedhealthcare-239,0.02806136412140531,UnitedHealthcare,TAFINLAR,Tafinlar,dabrafenib,Oral Capsule,False
+y123,unitedhealthcare-087,0.02806136412140531,UnitedHealthcare,GILOTRIF,Gilotrif,afatinib,Oral Tablet,False
+y124,unitedhealthcare-061,0.02806136412140531,UnitedHealthcare,DROXIDOPA,,droxidopa,Oral Capsule,False
+y125,unitedhealthcare-036,0.02806136412140531,UnitedHealthcare,CABOMETYX,Cabometyx,cabozantinib,Oral Tablet,False
+y126,unitedhealthcare-113,0.02806136412140531,UnitedHealthcare,IVIG (PREFERRED),Octagam,immunoglobulin G,Injection,False
+y127,unitedhealthcare-216,0.02806136412140531,UnitedHealthcare,RUBRACA,Rubraca,rucaparib,Oral Tablet,False
+y128,unitedhealthcare-060,0.02806136412140531,UnitedHealthcare,DRONABINOL,,dronabinol,Oral Capsule,False
+y129,unitedhealthcare-080,0.02806136412140531,UnitedHealthcare,FASENRA,Fasenra,benralizumab,Prefilled Syringe,False
+y130,unitedhealthcare-179,0.02806136412140531,UnitedHealthcare,ORKAMBI GRANULES,ORKAMBI,ivacaftor / lumacaftor,Oral Granules,False
+y131,unitedhealthcare-023,0.02806136412140531,UnitedHealthcare,BALVERSA,Balversa,erdafitinib,Oral Tablet,False
+y132,unitedhealthcare-191,0.02806136412140531,UnitedHealthcare,PIQRAY,Piqray 200 MG Daily Dose,alpelisib,Oral Tablet,False
+y133,unitedhealthcare-189,0.02806136412140531,UnitedHealthcare,PEMAZYRE,Pemazyre,pemigatinib,Oral Tablet,False
+y134,unitedhealthcare-272,0.02806136412140531,UnitedHealthcare,VERQUVO,Verquvo,vericiguat,Oral Tablet,False
+y135,unitedhealthcare-140,0.02806136412140531,UnitedHealthcare,LUMAKRAS,Lumakras,sotorasib,Oral Tablet,True
+y136,unitedhealthcare-121,0.02806136412140531,UnitedHealthcare,KERENDIA (SGLT2),Kerendia,finerenone,Oral Tablet,False
+y137,unitedhealthcare-302,0.02806136412140531,UnitedHealthcare,ZORYVE,Zoryve,roflumilast,Topical Cream,False
+y138,unitedhealthcare-146,0.02806136412140531,UnitedHealthcare,LYTGOBI,Lytgobi 12 MG Daily Dose,futibatinib,Oral Tablet,False
+y139,unitedhealthcare-297,0.02806136412140531,UnitedHealthcare,ZEJULA,Zejula,niraparib,Oral Tablet,False
+y140,unitedhealthcare-174,0.02806136412140531,UnitedHealthcare,OPIPZA,Opipza,aripiprazole,Oral Film,False
+y141,healthfirst_26088-156,0.02686422699059544,Healthfirst,IR BEFORE ER,,hydrocodone,Extended Release Oral Tablet,False
+y142,unitedhealthcare-211,0.026118237065792225,UnitedHealthcare,RINVOQ,Rinvoq,upadacitinib,Extended Release Oral Tablet,False
+y143,aetna-278,0.025531125160050308,Aetna,SPRYCEL,,dasatinib,Oral Tablet,False
+y144,aetna-034,0.025531125160050308,Aetna,BOSULIF,Bosulif,bosutinib,Oral Tablet,False
+y145,aetna-036,0.025531125160050308,Aetna,BRIVIACT,Briviact,brivaracetam,Oral Tablet,False
+y146,aetna-291,0.025484961160468656,Aetna,TASIGNA,,nilotinib,Oral Capsule,False
+y147,aetna-125,0.025438797160887004,Aetna,HRM-AMITRIPTYLINE,,amitriptyline,Oral Tablet,False
+y148,healthspring-145,0.02396557666665212,HealthSpring,LUPRON DEPOT,Lupron,leuprolide,Prefilled Syringe,False
+y149,healthspring-119,0.02178688787877465,HealthSpring,JAKAFI,Jakafi,ruxolitinib,Oral Tablet,False
+y150,healthspring-276,0.02178688787877465,HealthSpring,XCOPRI,Xcopri,cenobamate,Oral Tablet,False
+y151,healthspring-095,0.02178688787877465,HealthSpring,HIGH RISK MEDICATIONS - FIRST GENERATION ANTI,,promethazine,Oral Tablet,True
+y152,wellcare_26195-140,0.02161373996194289,Wellcare,LUPRON DEPOT,Lupron,leuprolide,Prefilled Syringe,False
+y153,wellcare_26195-105,0.02161373996194289,Wellcare,INLYTA,Inlyta,axitinib,Oral Tablet,False
+y154,wellcare_26195-216,0.02161373996194289,Wellcare,SIRTURO,Sirturo,bedaquiline,Oral Tablet,False
+y155,wellcare_26195-233,0.02161373996194289,Wellcare,TERIPARATIDE,,teriparatide,Pen Injector,True
+y156,wellcare_26195-189,0.02161373996194289,Wellcare,PRALUENT,Praluent,alirocumab,Auto-Injector,False
+y157,wellcare_26195-136,0.02161373996194289,Wellcare,LONSURF,Lonsurf,trifluridine / tipiracil,Oral Tablet,False
+y158,wellcare_26195-228,0.02161373996194289,Wellcare,TAGRISSO,Tagrisso,osimertinib,Oral Tablet,False
+y159,wellcare_26195-031,0.02161373996194289,Wellcare,C1 ESTERASE INHIBITORS,Haegarda,C1 esterase inhibitor,Injection,False
+y160,wellcare_26195-141,0.02161373996194289,Wellcare,LYNPARZA,Lynparza,olaparib,Oral Tablet,False
+y161,wellcare_26195-110,0.02161373996194289,Wellcare,IVERMECTIN (ORAL),,ivermectin,Oral Tablet,False
+y162,wellcare_26195-040,0.02161373996194289,Wellcare,COPIKTRA,Copiktra,duvelisib,Oral Capsule,False
+y163,wellcare_26195-137,0.02161373996194289,Wellcare,LORBRENA,Lorbrena,lorlatinib,Oral Tablet,False
+y164,wellcare_26195-235,0.02161373996194289,Wellcare,THALOMID,Thalomid,thalidomide,Oral Capsule,False
+y165,wellcare_26195-247,0.02161373996194289,Wellcare,TUKYSA,Tukysa,tucatinib,Oral Tablet,False
+y166,wellcare_26195-072,0.02161373996194289,Wellcare,FOTIVDA,Fotivda,tivozanib,Oral Capsule,False
+y167,wellcare_26195-176,0.02161373996194289,Wellcare,ORSERDU,Orserdu,elacestrant,Oral Tablet,False
+y168,wellcare_26195-114,0.02161373996194289,Wellcare,JAYPIRCA,Jaypirca,pirtobrutinib,Oral Tablet,True
+y169,wellcare_26195-246,0.02161373996194289,Wellcare,TRUQAP,Truqap,capivasertib,Oral Tablet,False
+y170,wellcare_26195-073,0.02161373996194289,Wellcare,FRUZAQLA,Fruzaqla,fruquintinib,Oral Capsule,False
+y171,wellcare_26195-249,0.02161373996194289,Wellcare,TYENNE SC,Tyenne,tocilizumab,Auto-Injector,False
+y172,wellcare_26195-108,0.02161373996194289,Wellcare,ITOVEBI,Itovebi,inavolisib,Oral Tablet,False
+y173,wellcare_26195-029,0.02161373996194289,Wellcare,BRINSUPRI,Brinsupri,brensocatib,Oral Tablet,False
+y174,wellcare_26195-070,0.02161373996194289,Wellcare,FIRMAGON,Firmagon,degarelix,Injection,False
+y175,aetna-021,0.021275937633375257,Aetna,AYVAKIT,Ayvakit,avapritinib,Oral Tablet,False
+y176,aetna-346,0.021198997634072504,Aetna,XALKORI,Xalkori,crizotinib,Oral Pellet,False
+y177,aetna-090,0.021198997634072504,Aetna,ETANERCEPT,Enbrel,etanercept,Prefilled Syringe,False
+y178,aetna-308,0.021198997634072504,Aetna,TREMFYA,Tremfya,guselkumab,Prefilled Syringe,False
+y179,aetna-070,0.021198997634072504,Aetna,DIAZEPAM AET,,diazepam,Oral Tablet,False
+y180,aetna-135,0.021198997634072504,Aetna,HRM-TRIMIPRAMINE,,trimipramine,Oral Capsule,False
+y181,aetna-246,0.021198997634072504,Aetna,QUETIAPINE XR,,quetiapine,Extended Release Oral Tablet,False
+y182,healthfirst_26088-139,0.020726443887102066,Healthfirst,HUMIRA,Humira,adalimumab,Prefilled Syringe,False
+y183,healthspring-226,0.019608199090897182,HealthSpring,STELARA,Selarsdi,ustekinumab,Prefilled Syringe,False
+y184,healthspring-096,0.019608199090897182,HealthSpring,HIGH RISK MEDICATIONS - PHENOBARBITAL,,phenobarbital,Oral Tablet,False
+y185,healthfirst_26088-108,0.018730451966528165,Healthfirst,FYCOMPA,,perampanel,Oral Tablet,False
+y186,unitedhealthcare-213,0.018707576080936872,UnitedHealthcare,ROFLUMILAST,,roflumilast,Oral Tablet,False
+y187,unitedhealthcare-104,0.018707576080936872,UnitedHealthcare,INLYTA,Inlyta,axitinib,Oral Tablet,False
+y188,unitedhealthcare-222,0.018707576080936872,UnitedHealthcare,SIRTURO,Sirturo,bedaquiline,Oral Tablet,False
+y189,unitedhealthcare-246,0.018707576080936872,UnitedHealthcare,TERIPARATIDE,,teriparatide,Pen Injector,False
+y190,unitedhealthcare-046,0.018707576080936872,UnitedHealthcare,CORLANOR,,ivabradine,Oral Tablet,False
+y191,unitedhealthcare-138,0.018707576080936872,UnitedHealthcare,LONSURF,Lonsurf,trifluridine / tipiracil,Oral Tablet,False
+y192,unitedhealthcare-240,0.018707576080936872,UnitedHealthcare,TAGRISSO,Tagrisso,osimertinib,Oral Tablet,True
+y193,unitedhealthcare-098,0.018707576080936872,UnitedHealthcare,IDHIFA,Idhifa,enasidenib,Oral Tablet,False
+y194,unitedhealthcare-145,0.018707576080936872,UnitedHealthcare,LYNPARZA (TABLETS),Lynparza,olaparib,Oral Tablet,True
+y195,unitedhealthcare-274,0.018707576080936872,UnitedHealthcare,VIGABATRIN,,vigabatrin,Oral Tablet,False
+y196,unitedhealthcare-247,0.018707576080936872,UnitedHealthcare,TETRABENAZINE,,tetrabenazine,Oral Tablet,False
+y197,unitedhealthcare-153,0.018707576080936872,UnitedHealthcare,MODAFINIL,,modafinil,Oral Tablet,False
+y198,unitedhealthcare-045,0.018707576080936872,UnitedHealthcare,COPIKTRA,Copiktra,duvelisib,Oral Capsule,False
+y199,unitedhealthcare-139,0.018707576080936872,UnitedHealthcare,LORBRENA,Lorbrena,lorlatinib,Oral Tablet,False
+y200,unitedhealthcare-260,0.018707576080936872,UnitedHealthcare,TUKYSA,Tukysa,tucatinib,Oral Tablet,False
+y201,unitedhealthcare-173,0.018707576080936872,UnitedHealthcare,ONUREG,Onureg,azacitidine,Oral Tablet,False
+y202,unitedhealthcare-084,0.018707576080936872,UnitedHealthcare,FOTIVDA,Fotivda,tivozanib,Oral Capsule,False
+y203,unitedhealthcare-008,0.018707576080936872,UnitedHealthcare,ALOSETRON,,alosetron,Oral Tablet,False
+y204,unitedhealthcare-180,0.018707576080936872,UnitedHealthcare,ORSERDU,Orserdu,elacestrant,Oral Tablet,False
+y205,unitedhealthcare-116,0.018707576080936872,UnitedHealthcare,JAYPIRCA,Jaypirca,pirtobrutinib,Oral Tablet,True
+y206,unitedhealthcare-151,0.018707576080936872,UnitedHealthcare,MIGLUSTAT,Yargesa,miglustat,Oral Capsule,False
+y207,unitedhealthcare-006,0.018707576080936872,UnitedHealthcare,AKEEGA,Akeega,abiraterone / niraparib,Oral Tablet,False
+y208,unitedhealthcare-259,0.018707576080936872,UnitedHealthcare,TRUQAP,Truqap,capivasertib,Oral Tablet,False
+y209,unitedhealthcare-085,0.018707576080936872,UnitedHealthcare,FRUZAQLA,Fruzaqla,fruquintinib,Oral Capsule,False
+y210,unitedhealthcare-018,0.018707576080936872,UnitedHealthcare,AUGTYRO,Augtyro,repotrectinib,Oral Capsule,False
+y211,unitedhealthcare-110,0.018707576080936872,UnitedHealthcare,ITOVEBI,Itovebi,inavolisib,Oral Tablet,False
+y212,unitedhealthcare-183,0.018707576080936872,UnitedHealthcare,OTEZLA XR,Otezla,apremilast,Extended Release Oral Tablet,False
+y213,unitedhealthcare-236,0.018707576080936872,UnitedHealthcare,TADALAFIL (BPH),,tadalafil,Oral Tablet,False
+y214,unitedhealthcare-290,0.018707576080936872,UnitedHealthcare,XIFAXAN,XIFAXAN,rifaximin,Oral Tablet,False
+y215,wellcare_26195-184,0.018447215448421674,Wellcare,PHOSPHODIESTERASE-5 INHIBITORS,,tadalafil,Oral Tablet,False
+y216,healthspring-189,0.01742951030301972,HealthSpring,POMALYST,,pomalidomide,Oral Capsule,False

@@ -1,0 +1,5 @@
+﻿definition,matched,drug_codes,share
+"as run: a separate Part B or D list is not a rule, a rule group is",11804,13289,88.8
+every printed Part B or D list counts as a rule,12400,13289,93.3
+no Part B or D list or group counts as a rule,11483,13289,86.4
+Part B or D drugs left out of both numbers,11483,11921,96.3

@@ -1,0 +1,23 @@
+﻿number,value,file
+"Combinations, with the CMS indicator, with the criteria","145359, 1178, 17407",main_result.csv
+"Weighted % with the indicator and with the criteria, all drugs",0.7 and 12.6,main_result.csv
+Difference in percentage points (95% CI),11.8 (11.1 to 12.4),main_result.csv
+"Weighted %, cancer drugs",0.0 and 48.4,main_result.csv
+"Weighted %, other drugs",0.9 and 8.8,main_result.csv
+"Weighted %, stand-alone plans",0.6 and 13.0,main_result.csv
+"Weighted %, Medicare Advantage plans",0.8 and 12.1,main_result.csv
+"Lowest and highest company with the criteria, %",8.5 and 14.7,main_count_by_group.csv
+"Smallest difference of a company, percentage points",7.4,main_count_by_group.csv
+"Humana: indicator and criteria, %",0.85 and 12.2,ai_reading_of_humana.csv
+Language model: right answers in the test of 300 criteria,296 (98.7%),ai_reading_of_humana.csv
+"Adalimumab: combinations, with the indicator, with the criteria","561, 0, 561",matches.csv
+"After verification, criteria that ask for a different drug first, %",12.1 (11.3 to 12.8),second_check_numbers.csv
+"After verification, criteria that ask for more than the FDA label, %",7.0 (6.1 to 7.9),second_check_numbers.csv
+"After verification, criteria that cover all uses named in the rule, %",3.6 (2.8 to 4.3),second_check_numbers.csv
+"After verification, criteria that cover all uses and ask for more than the label, %",2.6 (1.9 to 3.2),second_check_numbers.csv
+"Prerequisite found by the authors: of 200 with, of 60 without a stated prerequisite",188 and 1,second_check_numbers.csv
+"Agreement, two people: different drug first",95.7% (kappa 0.9),second_check_agreement.csv
+"Agreement, two people: all uses or some, both said YES",96.3% (kappa 0.91),second_check_agreement.csv
+"Agreement, two people: more than the label, both said YES",95.0% (kappa 0.9),second_check_agreement.csv
+"Enrollees of formularies with criteria and in the main count, %",86.4 and 61.1,people_covered.csv
+"Enrollees not included, %",19.5,people_covered.csv

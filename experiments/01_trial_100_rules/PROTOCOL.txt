@@ -1,0 +1,37 @@
+Trial protocol, written 2026-12-24 before any rule was compared with a label.
+Question: among insurer rules marked "prerequisite therapy required = yes", how many ask for a prior drug that the FDA label does not ask for?
+Source: one 2026 prior authorization file each from UnitedHealthcare, Wellcare, HealthSpring, Aetna, Blue Cross Blue Shield of Michigan (all dated 2026-12-01).
+Unit: one insurer rule (one prior authorization group).
+Sample: 100 rules, 20 per insurer, drawn at random (seed 20261224) from rules marked yes, going down each shuffled list and skipping rules whose drug is only for cancer.
+Yardstick: Indications and Usage section (with Limitations of Use) of the current FDA label.
+Categories:
+  A FOLLOWS LABEL: the label itself limits use to patients who had, failed, or cannot take earlier treatment, and the rule asks for no more.
+  B STRICTER THAN LABEL: the label mentions earlier treatment, but the rule asks for more drugs, more failures, or a specific drug that the label does not name.
+  C BEYOND LABEL: for at least one labelled use, the rule asks for a prior drug and the label asks for none.
+  D SAME DRUG: the only prior drug is a generic, biosimilar or other form of the same ingredient.
+  E NOT A PRIOR-DRUG RULE: no prior drug is really asked for (for example combination use only, or a warning for older adults only).
+  F CANNOT TELL.
+Main result: share of B + C among all 100, with 95% confidence interval.
+Decision: GO if the share is 50% or more. STOP if below 30%. Between: grey zone, report and discuss.
+Reading: two independent readings; disagreements settled from the two texts.
+Clarified before reading: "only for cancer" means cancer or other tumours, so everolimus tablets were skipped and everolimus tablets for suspension (seizures) were kept.
+Reading instructions given to both readings:
+Each item holds one US insurer's prior authorization rule for a drug, then the Indications and Usage section of the drug's FDA label. Compare the two texts only. Use no outside knowledge of what is good medicine, and give no opinion on it.
+
+"Prior drug" means a different drug that the patient must have tried, failed, not tolerated, be unable to take, or already have taken before the insurer approves this drug. Rules for renewal or continuation of the same drug do not count. Lab tests, diagnosis, lifestyle, devices or specialist visits are not prior drugs. Taking another drug at the same time (background or combination treatment) is not a prior drug unless the rule also says that it must have been tried first or that response to it was inadequate.
+
+cat: one letter.
+A = the label itself limits use to patients who had, failed, did not tolerate or cannot take earlier treatment (or says "refractory", "inadequate response", "on background therapy but uncontrolled" or the like), and the rule asks for no more than the label does.
+B = the label mentions earlier treatment for that use, but the rule asks for more: more drugs, more failures, or specific named drugs that the label does not name.
+C = for at least one use that the label lists, the rule asks for a prior drug and the label asks for none for that use.
+D = the only prior drug asked for is the generic, brand, biosimilar or another form or strength of the same active ingredient.
+E = no prior drug is really asked for in a labelled use (only combination use, only for an unlabelled use, only a risk check, and so on).
+F = the texts do not allow a decision.
+If uses differ, choose C over B, B over A, and A over E. A rule counts as asking for a prior drug even if it lists an exception (severe disease, contraindication). A label phrase such as "adjunct to diet" is not earlier drug treatment.
+If the label says "not indicated as initial therapy" or "reserve for patients who cannot use alternatives", that is earlier treatment.
+
+prior: the smallest number of different prior drugs that a typical adult with the most restricted labelled use must have tried (0 for E).
+older: yes if the rule exists because the drug is risky in older adults (it applies only at 65 or older, or calls the drug high risk or potentially inappropriate), otherwise no.
+why: at most 25 words: the use, the prior drug that the rule asks for, and what the label says about earlier treatment for that use.
+
+After reading: R028 settled as E, R069 and R075 settled as F (the rule does not say whether the other product is a different drug). Strict count, defined after the readings as a sensitivity check: only category C, without rules for adults 65 or older and without seven debatable readings (R012, R029, R031, R047, R051, R058, R093).

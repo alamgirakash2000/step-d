@@ -1,0 +1,18 @@
+﻿slug,insurer,formulary_id,document_date,document_version,plan_file_date,plan_file_version,enrollment_month,plans,plans_without_enrollment_number,enrollment,codes_on_list,codes_with_pa,wrote_rules,tie_from
+unitedhealthcare,UnitedHealthcare,00026002,2026-12-01,,20260916,23,2026-12,634,0,6479811,3618,996,no,formulary ID printed in the document
+wellcare,Wellcare,00026191,2026-12-01,,20260916,18,2026-12,34,0,2738152,2992,766,no,formulary ID in the title stored in the PDF (2026 5T Basic PDP 26191)
+healthspring,HealthSpring,00026089,2026-12-01,,20260916,22,2026-12,33,0,1216678,3287,906,yes,plan name Assurance PDP is the only plan of that name (HealthSpring Assurance Rx)
+aetna,Aetna,00026010,2026-12-01,20,20260916,17,2026-12,568,9,2673780,3748,1123,yes,formulary ID printed in the document
+bcbs_michigan,Blue Cross Blue Shield of Michigan,00026449,2026-12-01,23,20260916,20,2026-12,18,0,187470,3085,857,yes,formulary ID printed in the document
+humana,Humana,00026399,2026-12-01,21,20260916,19,2026-12,34,0,1335371,3052,840,no,formulary ID printed in the document
+sanford,Sanford Health Plan,00026213,2026-12-01,19,20260916,16,2026-12,15,1,13506,3511,880,no,formulary ID printed in the document
+bcbs_arizona,Blue Cross Blue Shield of Arizona,00026225,2026-12-01,19,20260916,16,2026-12,3,0,38522,3511,880,no,formulary ID printed in the document
+quartz,Quartz,00026450,2026-12-01,,20260916,14,2026-12,14,0,19202,3497,846,no,all Quartz Medicare Advantage plans (contracts H5262 and H9834) use this one list
+martins_point,Martin's Point,00026110,2026-12-01,,20260916,15,2026-12,2,0,3603,3381,1149,no,plan name Select is the only plan of that name (Generations Advantage Select)
+bcbs_tennessee,BlueCross BlueShield of Tennessee,00026162,2026-12-01,,20260916,20,2026-12,3,0,31750,3403,981,no,all BlueCare Plus plans (contract H3259) use this one list
+tufts,Tufts Medicare Preferred,00026452,2026-12-01,,20260916,15,2026-12,11,0,116063,3564,731,no,all plans named Tufts Medicare Preferred use this one list
+mass_general_brigham,Mass General Brigham Health Plan,00026445,2026-12-01,,20260916,15,2026-12,3,0,18376,4157,1135,no,"four plan names on the first page: three PPO plans use 00026445 and one HMO-POS plan uses 00026444, and the two lists have the same codes, tiers and flags"
+contra_costa,Contra Costa Health Plan,00026315,2026-12-01,,20260916,15,2026-12,1,0,874,3806,1242,no,formulary ID printed in the document
+excellus,Excellus BlueCross BlueShield,00026059,2026-12-01,,20260916,26,2026-12,16,0,235714,4083,915,no,formulary ID in the title stored in the PDF (2026 DP MAPD FID 26059)
+bcbs_north_carolina,Blue Cross NC,00026205,2026-11-01,,20260916,18,2026-12,7,0,174620,3536,1063,no,all Medicare Advantage plans of this insurer use this one list
+community_first,Community First Health Plans,00026173,2026-12-01,,20260916,16,2026-12,2,0,974,3326,865,no,both plans of this insurer use this one list

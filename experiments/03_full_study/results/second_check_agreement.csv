@@ -1,0 +1,7 @@
+﻿what,rules,same,percent,kappa
+two people: different drug first,233,223,95.7,0.9
+"two people: all uses or some, both said YES",161,155,96.3,0.91
+"two people: more than the label, both said YES",161,153,95.0,0.9
+AI and people: different drug first,137,137,100.0,1.0
+AI and people: more than the label,137,133,97.1,0.94
+AI and people: all uses,137,132,96.4,0.89

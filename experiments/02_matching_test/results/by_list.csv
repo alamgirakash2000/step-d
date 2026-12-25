@@ -1,0 +1,18 @@
+﻿insurer,formulary_id,document_date,plan_file_date,document_version,plan_file_version,enrollment,enrollment_month,drug_codes,matched_to_one_rule,share_matched_to_one_rule,part_b_or_d_codes,share_without_part_b_or_d_codes,products,products_matched,share_of_products_matched,matched_codes_with_a_mark,marked_yes,share_marked_yes,codes_with_step_therapy_flag,share_with_step_therapy_flag,marked_yes_without_flag,share_marked_yes_without_flag,used_to_write_rules,tie_from
+UnitedHealthcare,00026002,2026-12-01,20260916,,23,6479811,2026-12,996,875,87.9,106,98.3,422,407,96.4,875,388,44.3,0,0.0,388,100.0,no,formulary ID printed in the document
+Wellcare,00026191,2026-12-01,20260916,,18,2738152,2026-12,766,689,89.9,71,99.1,365,325,89.0,689,394,57.2,0,0.0,394,100.0,no,formulary ID in the title stored in the PDF (2026 5T Basic PDP 26191)
+HealthSpring,00026089,2026-12-01,20260916,,22,1216678,2026-12,906,815,90.0,90,99.9,569,394,69.2,815,408,50.1,0,0.0,408,100.0,yes,plan name Assurance PDP is the only plan of that name (HealthSpring Assurance Rx)
+Aetna,00026010,2026-12-01,20260916,20,17,2673780,2026-12,1123,1012,90.1,109,99.8,536,481,89.7,1012,440,43.5,0,0.0,440,100.0,yes,formulary ID printed in the document
+Blue Cross Blue Shield of Michigan,00026449,2026-12-01,20260916,23,20,187470,2026-12,857,778,90.8,77,99.7,417,375,89.9,778,382,49.1,0,0.0,382,100.0,yes,formulary ID printed in the document
+Humana,00026399,2026-12-01,20260916,21,19,1335371,2026-12,840,606,72.1,87,80.5,348,294,84.5,0,0,,0,0.0,0,,no,formulary ID printed in the document
+Sanford Health Plan,00026213,2026-12-01,20260916,19,16,13506,2026-12,880,784,89.1,81,98.1,442,391,88.5,784,322,41.1,0,0.0,322,100.0,no,formulary ID printed in the document
+Blue Cross Blue Shield of Arizona,00026225,2026-12-01,20260916,19,16,38522,2026-12,880,784,89.1,81,98.1,442,391,88.5,784,322,41.1,0,0.0,322,100.0,no,formulary ID printed in the document
+Quartz,00026450,2026-12-01,20260916,,14,19202,2026-12,846,754,89.1,78,98.2,410,369,90.0,754,307,40.7,0,0.0,307,100.0,no,all Quartz Medicare Advantage plans (contracts H5262 and H9834) use this one list
+Martin's Point,00026110,2026-12-01,20260916,,15,3603,2026-12,1149,1092,95.0,128,94.8,629,517,82.2,1092,414,37.9,0,0.0,414,100.0,no,plan name Select is the only plan of that name (Generations Advantage Select)
+BlueCross BlueShield of Tennessee,00026162,2026-12-01,20260916,,20,31750,2026-12,981,924,94.2,134,93.6,502,449,89.4,924,285,30.8,0,0.0,285,100.0,no,all BlueCare Plus plans (contract H3259) use this one list
+Tufts Medicare Preferred,00026452,2026-12-01,20260916,,15,116063,2026-12,731,630,86.2,101,100.0,330,311,94.2,630,314,49.8,0,0.0,314,100.0,no,all plans named Tufts Medicare Preferred use this one list
+Mass General Brigham Health Plan,00026445,2026-12-01,20260916,,15,18376,2026-12,1135,1006,88.6,124,99.5,571,490,85.8,1004,374,37.3,0,0.0,374,100.0,no,"four plan names on the first page: three PPO plans use 00026445 and one HMO-POS plan uses 00026444, and the two lists have the same codes, tiers and flags"
+Contra Costa Health Plan,00026315,2026-12-01,20260916,,15,874,2026-12,1242,1115,89.8,110,98.5,609,567,93.1,1115,471,42.2,0,0.0,471,100.0,no,formulary ID printed in the document
+Excellus BlueCross BlueShield,00026059,2026-12-01,20260916,,26,235714,2026-12,915,779,85.1,106,96.3,427,382,89.5,779,324,41.6,0,0.0,324,100.0,no,formulary ID in the title stored in the PDF (2026 DP MAPD FID 26059)
+Blue Cross NC,00026205,2026-11-01,20260916,,18,174620,2026-12,1063,958,90.1,64,95.9,444,394,88.7,0,0,,0,0.0,0,,no,all Medicare Advantage plans of this insurer use this one list
+Community First Health Plans,00026173,2026-12-01,20260916,,16,974,2026-12,865,808,93.4,97,96.6,837,781,93.3,0,0,,0,0.0,0,,no,both plans of this insurer use this one list

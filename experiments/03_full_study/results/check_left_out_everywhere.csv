@@ -1,0 +1,4 @@
+﻿part_b_or_d_drugs,lists,left_out,covered_codes,flag_alone,flag_or_insurer_rule,share_flag_alone,share_flag_or_insurer_rule
+nothing left out,43,0,150053,1179,17408,0.8,11.6
+main count,43,4694,145359,1178,17407,0.8,12.0
+left out on every list if any document names it,43,8778,141275,1164,16858,0.8,11.9

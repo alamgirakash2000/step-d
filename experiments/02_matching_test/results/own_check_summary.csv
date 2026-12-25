@@ -1,0 +1,7 @@
+﻿check,number,of
+random matches that are right,20,20
+random codes without a match with the right reason,20,20
+wrong matches found on lists not used to write the rules,71,11804
+wrong matches found on lists used to write the rules,7,2605
+wrong matches found that the insurer marks yes,18,78
+wrong matches found where the right rule has another mark,8,78

@@ -1,0 +1,58 @@
+insurer,slug,note,url
+UnitedHealthcare,unitedhealthcare,Medicare Advantage 2026,https://www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCORE_2026.pdf
+Wellcare,wellcare,Basic PDP 2026,https://fm.formularynavigator.com/FBO/67/2026_PA_5T_Basic_PDP.pdf
+HealthSpring,healthspring,Assurance PDP 2026,https://www.healthspring.com/static/docs/medicare/plans/2026/prior-authorization-assurance.pdf
+Aetna,aetna,formulary 26010,https://es.aetna.com/content/dam/aetna/medicaid/pdfs/formulary-updates/2026/PA_2026_26010_MIHIDE.pdf
+Blue Cross Blue Shield of Michigan,bcbs_michigan,formulary 26449,https://www.bcbsm.com/amslibs/content/dam/microsites/medicare/documents/2026/pharmacy/prior-auth-pdp.pdf
+Humana,humana,Basic PDP 2026; no yes/no field,https://assets.humana.com/is/content/humana/2026%20Basic%20PDP-Prior%20Authorizationpdf
+Sanford Health Plan,sanford,formulary 26213,https://www.sanfordhealthplan.com/-/media/files/agent-portal/2026/medicare/2026_drug_prior_authorization_criteria.pdf
+Blue Cross Blue Shield of Arizona,bcbs_arizona,formulary 26225,https://assets.azblue.com/m/64db6ce297980743/original/MA-Prior-Authorization-Criteria-202601.pdf
+Quartz,quartz,Medicare Advantage 2026,https://quartzbenefits.com/2026MAPAcriteria/
+Martin's Point,martins_point,Select 2026,https://martinspoint.org/-/media/Files/ga/2026/pac/part_d_prior_auth_criteria_select.pdf
+BlueCross BlueShield of Tennessee,bcbs_tennessee,BlueCare Plus 2026,https://content.bcbst.com/api/public/content/prov-bcp-2026-partd-prior-auth-criteria.pdf
+Tufts Medicare Preferred,tufts,Medicare Advantage 2026,https://www.tuftsmedicarepreferred.org/2026-thp-prior-auth
+Mass General Brigham Health Plan,mass_general_brigham,Medicare Advantage 2026,https://resources.massgeneralbrighamhealthplan.org/members/medicareadvantage/DOC_2026_Rx%20Prior%20Auth%20Medical%20Necessity%20Guidelines.pdf
+Contra Costa Health Plan,contra_costa,formulary 26315,https://www.cchealth.org/home/showpublisheddocument/32547/638962048770600000
+Excellus BlueCross BlueShield,excellus,Medicare Part D 2026,https://medicare.excellusbcbs.com/documents/d/global/glo-mdm-prv-smp-medicare-d-even-prior-authorization-policy
+Blue Cross NC,bcbs_north_carolina,MAPD Classic 2026,https://www.bcbsnc.com/content/dam/bcbsnc/pdf/members/medicare/forms-library/prior-authorization-criteria/pa-mapd-classic-26.pdf
+Community First Health Plans,community_first,Medicare Advantage 2026,https://medicare.communityfirsthealthplans.com/wp-content/uploads/sites/3/2026/11/Plan-Year-2026-Medicare-PA-Criteria.pdf
+Wellcare,wellcare_26195,"full study, formulary 26195",https://fm.formularynavigator.com/FBO/67/2026_PA_6T_Enhanced_PDP.pdf
+Humana,humana_26408,"full study, formulary 26408",https://assets.humana.com/is/content/humana/2026%20Super%20National%205%20MAPD-Prior%20Authorizationpdf
+Humana,humana_26400,"full study, formulary 26400",https://assets.humana.com/is/content/humana/2026%20Lean%20Enhanced-1%20PDP-Prior%20Authorizationpdf
+Humana,humana_26411,"full study, formulary 26411",https://assets.humana.com/is/content/humana/2026%20Plus-5%201-Prior%20Authorizationpdf
+Humana,humana_26402,"full study, formulary 26402",https://assets.humana.com/is/content/humana/2026%20Enhanced-2%20PDP-Prior%20Authorizationpdf
+Wellcare,wellcare_26187,"full study, formulary 26187",https://fm.formularynavigator.com/FBO/67/2026_PA_6T_Enhanced_Plus_MAPD.pdf
+Wellcare,wellcare_26329,"full study, formulary 26329",https://fm.formularynavigator.com/FBO/67/2026_PA_6T_Basic_MAPD.pdf
+Humana,humana_26412,"full study, formulary 26412",https://assets.humana.com/is/content/humana/2026%20Plus-6%20MAPD%20CSNP%201-Prior%20Authorizationpdf
+Wellcare,wellcare_26330,"full study, formulary 26330",https://fm.formularynavigator.com/FBO/67/2026_PA_6T_Basic_Select_MAPD.pdf
+Wellcare,wellcare_26188,"full study, formulary 26188",https://fm.formularynavigator.com/FBO/67/2026_PA_6T_Enhanced_Plus_Select_MAPD.pdf
+UnitedHealthcare,unitedhealthcare_26000,"full study, formulary 26000",https://www.uhc.com/medicare/online_documents/ovation/pdf/pdp/en/2026/Prior_Auth_PPREF_2026.pdf
+SilverScript,silverscript_26007,"full study, formulary 26007",https://www.aetna.com/medicare/documents/individual/2026/formularies/PA_2026_26007.pdf
+UnitedHealthcare,unitedhealthcare_26003,"full study, formulary 26003",https://www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCSNP_2026.pdf
+SilverScript,silverscript_26008,"full study, formulary 26008",https://www.aetna.com/medicare/documents/individual/2026/formularies/PA_2026_26008.pdf
+UnitedHealthcare,unitedhealthcare_26001,"full study, formulary 26001",https://www.uhc.com/medicare/online_documents/ovation/pdf/pdp/en/2026/Prior_Auth_PSAVE_2026.pdf
+Kaiser Permanente,kaiser_26405,"full study, formulary 26405",https://healthy.kaiserpermanente.org/content/dam/kporg/final/documents/formularies/medicare/2026/prior-authorization-ca.pdf
+HealthSpring,healthspring_26096,"full study, formulary 26096",https://www.healthspring.com/static/docs/medicare/plans/2026/prior-authorization-mapd.pdf
+HealthSpring,healthspring_26094,"full study, formulary 26094",https://www.healthspring.com/static/docs/medicare/plans/2026/prior-authorization-crosswalked.pdf
+Blue MedicareRx,blue_medicarerx_26129,"full study, formulary 26129",https://www.rxmedicareplans.com/pdf/PY/PA_MM_Select.pdf
+MMM,mmm_26393,"full study, formulary 26393",https://mmm-pr.com/docs/formularios/pa/PA-Criteria-ENG-12.01.2026.pdf
+HealthSun and Simply,healthsun_26045,"full study, formulary 26045",https://healthsun.com/wp-content/uploads/2024/09/2026_HealthSun_Prior_Authorization_11.pdf
+Optimum and Freedom,optimum_26042,"full study, formulary 26042",https://www.youroptimumhealthcare.com/dlsecure/?_id=1598028&yeardoc=2026
+SCAN,scan_26456,"full study, formulary 26456",https://scan-q-002.sitecorecontenthub.cloud/api/public/content/2026_scan__prior_authorization_criteria_1025?v=d2edc1a1
+MCS Classicare,mcs_classicare_26265,"full study, formulary 26265",https://mcsclassicare.com/Documents/EN/formulary2-pa-2026-en.pdf
+Alignment Health,alignment_26232,"full study, formulary 26232",https://www.myprime.com/content/dam/prime/memberportal/WebDocs/2026/UMCriteria/PA_Criteria_Alignment.pdf
+Priority Health,priority_health_26328,"full study, formulary 26328",https://fm.formularynavigator.com/FBO/208/2026_Medicare_PA_Criteria.pdf
+Healthfirst,healthfirst_26088,"full study, formulary 26088",https://assets.healthfirst.org/pdf_LGBpQ2wBO14E/2026-lip-cnx-list-of-drugs-requiring-prior-authorization-english
+Devoted Health,devoted_26124,"full study, formulary 26124 and 26119",https://assets.devoted.com/formulary/2026/PY%202026%20GS%20Basic%20(CRIT_IND)%20Prior%20Auth%20Criteria.pdf
+Molina,molina_26144,"full study, formulary 26144",https://www.molinahealthcare.com/-/media/Project/PWS/Healthcare/PDF/PDF/Medicare/Common/Prior-Authorization.pdf
+BlueCross BlueShield of Tennessee,bcbs_tennessee_26163,"full study, formulary 26163",https://content.bcbst.com/api/public/content/prov-medc-2026-partd-prior-authorization-criteria-ma.pdf?v=c911b2fc
+Blue Cross Minnesota,bcbs_minnesota_26291,"full study, formulary 26291 and 26219",https://www.myprime.com/content/dam/prime/memberportal/WebDocs/2026/UMCriteria/PA_Criteria_MAPD_Classic.pdf
+Devoted Health,devoted_26122,"full study, formulary 26122",https://assets.devoted.com/formulary/2026/PY%202026%20COR%20/%20GS%20COR%20(CRIT_IND)%20Prior%20Auth%20Criteria.pdf
+Clover Health,clover_26082,"full study, formulary 26082",https://www.cloverhealth.com/filer/file/1760124258/6975/
+Blue Cross Blue Shield of Kansas,bcbs_kansas_26285,"full study, formulary 26285",https://www.myprime.com/content/dam/prime/memberportal/WebDocs/2026/UMCriteria/PA_Criteria_Enhanced.pdf
+HAP,hap_26062,"full study, formulary 26062",https://edge.sitecorecloud.io/henryfordhe8435-hap1bde-prodac6d-83ac/media/project/hap/hap/files/hap/medicare/2026/pharmacy/2026---mapd-prior-authorization.pdf
+Trinity Health,trinity_medigold_26127,"full study, formulary 26127",https://www.thpmedicare.org/sites/default/files/Plan-Documents/Part-D/PY2026_PA-Criteria_ALL_12012026_v508.pdf
+Geisinger,geisinger_26230,"full study, formulary 26230",https://www.geisinger.org/-/media/OneGeisinger/Files/PDFs/Geisinger-Gold/Monthly-Pharmacy-Updates/GHP-803-Medicare-Prior-Authorization-Criteria-Marketing-2026.pdf
+Blue Cross Minnesota,bcbs_minnesota_26288,"full study, formulary 26288",https://www.myprime.com/content/dam/prime/memberportal/WebDocs/2026/UMCriteria/PA_Criteria_MAPD_Value.pdf
+Independence Blue Cross,independence_26201,"full study, formulary 26201",https://fm.formularynavigator.com/FBO/197/2026_Indv_PA.pdf
+UPMC,upmc_26308,"full study, formulary 26308",https://upmc.widen.net/content/7if7v8zmqt/original/2026-SNP-PA.pdf?u=ogmehe&download=true

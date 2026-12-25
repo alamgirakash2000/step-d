@@ -1,0 +1,87 @@
+﻿slug,used_to_write_rules,cause,drug_codes,share
+unitedhealthcare,no,one rule,875,87.9
+unitedhealthcare,no,"Part B or D drug, printed as such in this document",106,10.6
+unitedhealthcare,no,several rules,13,1.3
+unitedhealthcare,no,drug name is not in the document,2,0.2
+wellcare,no,one rule,689,89.9
+wellcare,no,Part B or D drug in another insurer's document,71,9.3
+wellcare,no,"drug is in the document, but not in this dose form",3,0.4
+wellcare,no,drug name is not in the document,3,0.4
+healthspring,yes,one rule,815,90.0
+healthspring,yes,"Part B or D drug, printed as such in this document",83,9.2
+healthspring,yes,Part B or D drug in another insurer's document,7,0.8
+healthspring,yes,drug name is not in the document,1,0.1
+aetna,yes,one rule,1012,90.1
+aetna,yes,"Part B or D drug, printed as such in this document",109,9.7
+aetna,yes,drug name is not in the document,2,0.2
+bcbs_michigan,yes,one rule,778,90.8
+bcbs_michigan,yes,"Part B or D drug, printed as such in this document",77,9.0
+bcbs_michigan,yes,"drug is in the document, but not in this dose form",2,0.2
+humana,no,one rule,606,72.1
+humana,no,Part B or D drug in another insurer's document,87,10.4
+humana,no,several rules,67,8.0
+humana,no,"drug is in the document, but not in this dose form",57,6.8
+humana,no,drug name is not in the document,23,2.7
+sanford,no,one rule,784,89.1
+sanford,no,"Part B or D drug, printed as such in this document",81,9.2
+sanford,no,several rules,14,1.6
+sanford,no,"drug is in the document, but not in this strength",1,0.1
+bcbs_arizona,no,one rule,784,89.1
+bcbs_arizona,no,"Part B or D drug, printed as such in this document",81,9.2
+bcbs_arizona,no,several rules,14,1.6
+bcbs_arizona,no,"drug is in the document, but not in this strength",1,0.1
+quartz,no,one rule,754,89.1
+quartz,no,Part B or D drug in another insurer's document,78,9.2
+quartz,no,several rules,11,1.3
+quartz,no,"drug is in the document, but not in this dose form",2,0.2
+quartz,no,"drug is in the document, but not in this strength",1,0.1
+martins_point,no,one rule,968,84.2
+martins_point,no,"Part B or D drug, matched to a rule group for such drugs",124,10.8
+martins_point,no,several rules,37,3.2
+martins_point,no,drug name is not in the document,15,1.3
+martins_point,no,Part B or D drug in another insurer's document,4,0.3
+martins_point,no,"drug is in the document, but not in this strength",1,0.1
+bcbs_tennessee,no,one rule,793,80.8
+bcbs_tennessee,no,"Part B or D drug, matched to a rule group for such drugs",131,13.4
+bcbs_tennessee,no,several rules,40,4.1
+bcbs_tennessee,no,drug name is not in the document,13,1.3
+bcbs_tennessee,no,Part B or D drug in another insurer's document,3,0.3
+bcbs_tennessee,no,"drug is in the document, but not in this strength",1,0.1
+tufts,no,one rule,630,86.2
+tufts,no,"Part B or D drug, printed as such in this document",101,13.8
+mass_general_brigham,no,one rule,1006,88.6
+mass_general_brigham,no,"Part B or D drug, printed as such in this document",122,10.7
+mass_general_brigham,no,several rules,3,0.3
+mass_general_brigham,no,Part B or D drug in another insurer's document,2,0.2
+mass_general_brigham,no,"drug is in the document, but not in this strength",1,0.1
+mass_general_brigham,no,drug name is not in the document,1,0.1
+contra_costa,no,one rule,1115,89.8
+contra_costa,no,"Part B or D drug, printed as such in this document",105,8.5
+contra_costa,no,"drug is in the document, but not in this dose form",9,0.7
+contra_costa,no,Part B or D drug in another insurer's document,5,0.4
+contra_costa,no,drug name is not in the document,5,0.4
+contra_costa,no,"drug is in the document, but not in this strength",2,0.2
+contra_costa,no,several rules,1,0.1
+excellus,no,one rule,779,85.1
+excellus,no,Part B or D drug in another insurer's document,106,11.6
+excellus,no,drug name is not in the document,18,2.0
+excellus,no,"drug is in the document, but not in this dose form",12,1.3
+bcbs_north_carolina,no,one rule,958,90.1
+bcbs_north_carolina,no,Part B or D drug in another insurer's document,64,6.0
+bcbs_north_carolina,no,several rules,23,2.2
+bcbs_north_carolina,no,drug name is not in the document,15,1.4
+bcbs_north_carolina,no,"drug is in the document, but not in this dose form",3,0.3
+community_first,no,one rule,742,85.8
+community_first,no,"Part B or D drug, matched to a rule group for such drugs",66,7.6
+community_first,no,Part B or D drug in another insurer's document,31,3.6
+community_first,no,"drug is in the document, but not in this dose form",19,2.2
+community_first,no,drug name is not in the document,5,0.6
+community_first,no,"drug is in the document, but not in this strength",2,0.2
+all lists not used to write the rules,no,one rule,11483,86.4
+all lists not used to write the rules,no,"Part B or D drug, printed as such in this document",596,4.5
+all lists not used to write the rules,no,Part B or D drug in another insurer's document,451,3.4
+all lists not used to write the rules,no,"Part B or D drug, matched to a rule group for such drugs",321,2.4
+all lists not used to write the rules,no,several rules,223,1.7
+all lists not used to write the rules,no,"drug is in the document, but not in this dose form",105,0.8
+all lists not used to write the rules,no,drug name is not in the document,100,0.8
+all lists not used to write the rules,no,"drug is in the document, but not in this strength",10,0.1

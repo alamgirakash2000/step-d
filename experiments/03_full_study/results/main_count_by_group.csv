@@ -1,0 +1,35 @@
+﻿group,value,lists,enrollment,left_out,covered_codes,flag_alone,flag_or_insurer_rule,share_flag_alone,share_flag_or_insurer_rule,weighted_flag_alone,weighted_flag_or_insurer_rule
+all,all lists with a mark,43,29654266,4694,145359,1178,17407,0.8,12.0,0.7,12.6
+drug,cancer drugs,43,29654266,270,15137,4,5307,0.0,35.1,0.0,48.4
+drug,other drugs,43,29654266,4424,123811,1166,12092,0.9,9.8,0.9,8.8
+drug,not decided,43,29654266,0,6411,8,8,0.1,0.1,0.1,0.1
+plan,stand-alone,9,14952078,899,29159,190,3775,0.7,12.9,0.6,13.0
+plan,Medicare Advantage,33,14514718,3715,113195,929,13191,0.8,11.7,0.8,12.1
+plan,both,1,187470,80,3005,59,441,2.0,14.7,2.0,14.7
+insurer,Centene Corporation,6,9972811,490,19164,102,2462,0.5,12.8,0.5,13.2
+insurer,"UnitedHealth Group, Inc.",4,9638877,416,13544,150,1665,1.1,12.3,1.1,12.2
+insurer,CVS Health Corporation,3,4461860,326,10574,10,1283,0.1,12.1,0.1,12.1
+insurer,Health Care Service Corporation,3,2128286,310,10030,94,1322,0.9,13.2,0.9,13.3
+insurer,"Devoted Health, Inc.",3,477783,405,9948,108,1362,1.1,13.7,1.1,13.7
+insurer,"Elevance Health, Inc.",3,348567,374,10308,38,893,0.4,8.7,0.4,8.9
+insurer,"MHH Healthcare, L.P.",1,325026,137,3214,22,472,0.7,14.7,0.7,14.7
+insurer,Corewell Health,1,257838,90,3231,26,295,0.8,9.1,0.8,9.1
+insurer,"Lifetime Healthcare, Inc.",1,235714,117,3966,21,339,0.5,8.5,0.5,8.5
+insurer,"Healthfirst, Inc.",1,225667,132,3247,24,444,0.7,13.7,0.7,13.7
+insurer,BlueCross BlueShield of Tennessee,2,215782,276,6611,0,574,0.0,8.7,0.0,8.6
+insurer,"Molina Healthcare, Inc.",1,206181,141,3415,48,494,1.4,14.5,1.4,14.5
+insurer,Blue Cross Blue Shield of Michigan Mutual Ins. Co.,1,187470,80,3005,59,441,2.0,14.7,2.0,14.7
+insurer,"Elevance Health, Inc. & BCBSMA & BCBSRI & BCBSVT",1,166142,129,3123,15,429,0.5,13.7,0.5,13.7
+insurer,"Clover Health Holdings, Inc.",1,133816,141,3414,48,483,1.4,14.1,1.4,14.1
+insurer,"Point32Health, Inc.",1,116063,101,3463,38,352,1.1,10.2,1.1,10.2
+insurer,Henry Ford Health System,1,102923,92,3406,2,320,0.1,9.4,0.1,9.4
+insurer,Trinity Health Corporation,1,99019,141,3400,48,482,1.4,14.2,1.4,14.2
+insurer,"Risant Health, Inc.",1,93857,91,3582,10,427,0.3,11.9,0.3,11.9
+insurer,"Independence Health Group, Inc.",1,93454,67,3375,60,312,1.8,9.2,1.8,9.2
+insurer,UPMC Health System,1,86553,106,3519,46,441,1.3,12.5,1.3,12.5
+insurer,Blue Cross Blue Shield of Arizona,1,38522,81,3430,42,370,1.2,10.8,1.2,10.8
+insurer,University of Wisconsin Hospitals and Clincs Autho,1,19202,78,3419,42,355,1.2,10.4,1.2,10.4
+insurer,Mass General Brigham Incorporated,1,18376,130,4027,44,418,1.1,10.4,1.1,10.4
+insurer,"Martin's Point Health Care, Inc.",1,3603,132,3249,24,444,0.7,13.7,0.7,13.7
+insurer,Contra Costa Health Services,1,874,111,3695,57,528,1.5,14.3,1.5,14.3
+smaller insurers,16 other companies,17,1581837,1897,58133,583,6870,1.0,11.8,1.0,12.2

@@ -1,0 +1,17 @@
+﻿insurer,parent_company,formulary_id,plan_kind,enrollment,why,covered_codes,flag_alone,share_flag_alone
+Humana,Humana Inc.,00026408,Medicare Advantage,5019086,the document has no yes or no mark,3276,32,1.0
+Humana,Humana Inc.,00026400,stand-alone,1654744,the document has no yes or no mark,2994,19,0.6
+Kaiser Permanente,"Kaiser Foundation Health Plan, Inc.",00026405,Medicare Advantage,1404743,the document has no yes or no mark,3292,0,0.0
+Humana,Humana Inc.,00026399,stand-alone,1335371,the document has no yes or no mark,2957,19,0.6
+Humana,Humana Inc.,00026411,Medicare Advantage,629086,the document has no yes or no mark,3276,32,1.0
+Humana,Humana Inc.,00026402,stand-alone,572697,the document has no yes or no mark,3058,19,0.6
+SCAN,SCAN Group,00026456,Medicare Advantage,467084,the document has no yes or no mark,3476,0,0.0
+Alignment Health,"Alignment Healthcare USA, LLC",00026232,Medicare Advantage,305011,the document has no yes or no mark,3490,0,0.0
+Humana,Humana Inc.,00026412,Medicare Advantage,191271,the document has no yes or no mark,3276,32,1.0
+Blue Cross NC,CuraCor Solutions Corp.,00026205,Medicare Advantage,174620,the document has no yes or no mark,3455,0,0.0
+Blue Cross Minnesota,"Aware Integrated, Inc.",00026291,Medicare Advantage,171699,the document has no yes or no mark,3461,0,0.0
+Blue Cross Blue Shield of Kansas,Blue Cross Blue Shield of Kansas,00026285,stand-alone,124459,the document has no yes or no mark,3174,0,0.0
+Blue Cross Blue Shield of Alabama,BlueCross BlueShield of Alabama,00026219,Medicare Advantage,106900,the document has no yes or no mark,3461,0,0.0
+Blue Cross Minnesota,"Aware Integrated, Inc.",00026288,Medicare Advantage,93797,the document has no yes or no mark,3169,0,0.0
+Sanford Health Plan,Sanford Health,00026213,Medicare Advantage,13506,same drug list as bcbs_arizona,3430,42,1.2
+Community First Health Plans,Bexar County Hospital District,00026173,Medicare Advantage,974,the document has no yes or no mark,3221,7,0.2

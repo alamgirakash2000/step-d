@@ -1,0 +1,61 @@
+rank,formulary_id,people,plans,parent_company,largest_plan,contract,plan_id,document_already_saved,people_covered_so_far_percent
+1,00026002,6479811,634,"UnitedHealth Group, Inc.",UHC Dual Complete NY-S002 (HMO-POS D-SNP),H3387,014,True,13.4
+2,00026195,6364984,34,Centene Corporation,Wellcare Value Script (PDP),S4802,146,False,26.5
+3,00026408,5019086,620,Humana Inc.,Humana Full Access Giveback H5216-393 (PPO),H5216,393,False,36.8
+4,00026191,2738152,34,Centene Corporation,Wellcare Classic (PDP),S4802,094,True,42.5
+5,00026010,2673780,568,CVS Health Corporation,Aetna Medicare Elite (PPO),H5521,120,True,48.0
+6,00026000,1729970,39,"UnitedHealth Group, Inc.",AARP Medicare Rx Preferred from UHC (PDP),S5921,383,False,51.5
+7,00026400,1654744,34,Humana Inc.,Humana Value Rx Plan (PDP),S5884,196,False,54.9
+8,00026405,1404743,99,"Kaiser Foundation Health Plan, Inc.","Kaiser Permanente Senior Advantage LA, Orange Co. (HMO)",H0524,003,False,57.8
+9,00026399,1335371,34,Humana Inc.,Humana Basic Rx Plan (PDP),S5884,145,True,60.6
+10,00026089,1216678,33,Health Care Service Corporation,HealthSpring Assurance Rx (PDP),S5617,158,True,63.1
+11,00026007,1089329,25,CVS Health Corporation,SilverScript Choice (PDP),S5601,064,False,65.3
+12,00026003,845193,96,"UnitedHealth Group, Inc.",UHC Complete Care TX-3P (HMO-POS C-SNP),H0609,062,False,67.1
+13,00026036,763982,110,"Elevance Health, Inc.",Anthem Medicare Advantage (HMO-POS),H3655,045,False,68.7
+14,00026008,698751,8,CVS Health Corporation,SilverScript Choice (PDP),S5601,012,False,70.1
+15,00026411,629086,60,Humana Inc.,Humana Gold Plus SNP-DE H1036-314 (HMO D-SNP),H1036,314,False,71.4
+16,00026001,583903,34,"UnitedHealth Group, Inc.",AARP Medicare Rx Saver from UHC (PDP),S5921,370,False,72.6
+17,00026402,572697,34,Humana Inc.,Humana Premier Rx Plan (PDP),S5884,168,False,73.8
+18,00026096,547439,109,Health Care Service Corporation,HealthSpring Preferred (HMO),H4513,061,False,74.9
+19,00026456,467084,74,SCAN Group,SCAN Classic (HMO),H5425,006,False,75.9
+20,00026187,389809,98,Centene Corporation,Wellcare TexanPlus Classic Simple (HMO-POS),H4506,003,False,76.7
+21,00026094,364169,27,Health Care Service Corporation,HealthSpring Extra Rx (PDP),S5617,382,False,77.4
+22,00026265,325026,15,"MHH Healthcare, L.P.",MCS Classicare Platino Ideal (HMO D-SNP),H5577,002,False,78.1
+23,00026232,305011,68,"Alignment Healthcare USA, LLC",Alignment Health Heart & Diabetes CalPlus (HMO C-SNP),H3815,039,False,78.7
+24,00026328,257838,12,Corewell Health,PriorityMedicare Key (HMO-POS),H2320,022,False,79.3
+25,00026018,242965,37,Highmark Health,Complete Blue PPO Distinct (PPO),H3916,035,False,79.8
+26,00026059,235714,16,"Lifetime Healthcare, Inc.",Medicare Blue Choice Core (HMO),H3351,022,True,80.2
+27,00026088,225667,2,"Healthfirst, Inc.",Healthfirst Life Improvement Plan (HMO D-SNP),H3359,021,False,80.7
+28,00026409,218154,40,Humana Inc.,Humana Gold Plus - Diabetes and Heart (HMO C-SNP),H5619,161,False,81.2
+29,00026124,216920,141,"Devoted Health, Inc.",DEVOTED CHOICE GIVEBACK 002 GA (PPO),H5453,002,False,81.6
+30,00026144,206181,57,"Molina Healthcare, Inc.",Molina Medicare Complete Care Plus (HMO D-SNP),H3038,004,False,82.0
+31,00026329,202928,54,Centene Corporation,Wellcare Fidelis Dual Liberty Sync (HMO D-SNP),H5599,013,False,82.4
+32,00026412,191271,33,Humana Inc.,Humana Gold Plus - Diabetes and Heart (HMO C-SNP),H1036,299,False,82.8
+33,00026449,187470,18,Blue Cross Blue Shield of Michigan Mutual Ins. Co.,Medicare Plus Blue Secure (PPO),H9572,009,True,83.2
+34,00026163,184032,17,BlueCross BlueShield of Tennessee,BlueAdvantage Sapphire (PPO),H7917,030,False,83.6
+35,00026330,183652,74,Centene Corporation,Wellcare Health Net Dual Align (HMO D-SNP),H3561,008,False,84.0
+36,00026037,178640,24,"Elevance Health, Inc.",Anthem Full Dual Advantage Aligned (HMO D-SNP),H4471,010,False,84.4
+37,00026205,174620,7,CuraCor Solutions Corp.,Blue Medicare Essential Plus (HMO-POS),H3449,023,True,84.7
+38,00026291,171699,6,"Aware Integrated, Inc.",Blue Cross Medicare Advantage Choice (PPO),H5959,014,False,85.1
+39,00026129,166142,1,"Elevance Health, Inc. & BCBSMA & BCBSRI & BCBSVT",Blue MedicareRx Value Plus (PDP),S2893,001,False,85.4
+40,00026393,162642,16,"Elevance Health, Inc.",MMM Relax Platino (HMO D-SNP),H4004,072,False,85.7
+41,00026122,150878,62,"Devoted Health, Inc.",DEVOTED CHOICE GIVEBACK 002 SC (PPO),H7028,002,False,86.1
+42,00026082,133816,7,"Clover Health Holdings, Inc.",Clover Health Choice (PPO),H5141,004,False,86.3
+43,00026128,128055,8,"Network Health, Inc.",Network Health Select (PPO),H5215,008,False,86.6
+44,00026307,124785,8,UPMC Health System,UPMC for Life HMO Rx Choice (HMO),H3907,057,False,86.9
+45,00026420,124769,23,Medica Holding Company,Medica Advantage Solution H8889-001 (PPO),H8889,001,False,87.1
+46,00026285,124459,1,Blue Cross Blue Shield of Kansas,Blue MedicareRx Essentials (PDP),S5726,020,False,87.4
+47,00026452,116063,11,"Point32Health, Inc.",Tufts Medicare Preferred HMO Smart Saver Rx (HMO),H2256,046,True,87.6
+48,00026119,109985,142,"Devoted Health, Inc.",DEVOTED C-SNP CHOICE PLUS 016 GA (PPO C-SNP),H5453,016,False,87.8
+49,00026219,106900,3,BlueCross BlueShield of Alabama,Blue Advantage Complete (PPO),H0104,012,False,88.1
+50,00026062,102923,12,Henry Ford Health System,HAP Medicare Prime (PPO),H2322,016,False,88.3
+51,00026045,99403,63,"Elevance Health, Inc.",HealthSun MediSun Full Dual Extra (HMO D-SNP),H5431,026,False,88.5
+52,00026127,99019,19,Trinity Health Corporation,Mount Carmel MediGold No Premium (HMO),H3668,019,False,88.7
+53,00026250,98004,12,Guidewell Mutual Holding Corporation,BlueMedicare Premier Rx (PDP),S5904,001,False,88.9
+54,00026263,94635,3,Health Care Service Corporation,Blue Cross MedicareRx Value (PDP),S5715,001,False,89.1
+55,00026230,93857,8,"Risant Health, Inc.",Geisinger Gold Classic 360 Rx (HMO),H3954,160,False,89.3
+56,00026288,93797,5,"Aware Integrated, Inc.",Blue Cross Medicare Advantage Core (PPO),H5959,013,False,89.5
+57,00026201,93454,9,"Independence Health Group, Inc.",Keystone 65 Basic Rx (HMO),H3952,055,False,89.7
+58,00026188,93286,34,Centene Corporation,Wellcare Simple (HMO-POS),H1416,009,False,89.8
+59,00026308,86553,7,UPMC Health System,UPMC for Life Complete Care (HMO D-SNP),H4279,001,False,90.0
+60,00026042,86522,9,"Elevance Health, Inc.",Optimum Diamond Rewards (HMO C-SNP),H5594,028,False,90.2

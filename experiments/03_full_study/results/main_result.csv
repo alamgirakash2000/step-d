@@ -1,0 +1,7 @@
+﻿group,lists,parent_companies,enrollment,weighted_flag_alone,flag_alone_low,flag_alone_high,weighted_flag_or_insurer_rule,flag_or_insurer_rule_low,flag_or_insurer_rule_high,difference,difference_low,difference_high,covered_codes,sum_flag_alone,sum_flag_or_insurer_rule,sum_share_flag_alone,sum_share_flag_or_insurer_rule
+all lists,43,26,29654266,0.7,0.4,1.1,12.6,12.0,13.1,11.8,11.1,12.4,145359,1178,17407,0.8,12.0
+cancer drugs,43,26,29654266,0.0,0.0,0.0,48.4,30.2,56.8,48.4,30.1,56.8,15137,4,5307,0.0,35.1
+other drugs,43,26,29654266,0.9,0.4,1.2,8.8,8.1,10.5,7.9,7.3,10.0,123811,1166,12092,0.9,9.8
+stand-alone,9,5,14952078,0.6,0.4,1.0,13.0,12.2,13.3,12.3,11.4,12.7,29159,190,3775,0.7,12.9
+Medicare Advantage,33,24,14514718,0.8,0.3,1.1,12.1,11.4,12.6,11.3,10.7,12.0,113195,929,13191,0.8,11.7
+both,1,1,187470,2.0,,,14.7,,,12.7,,,3005,59,441,2.0,14.7

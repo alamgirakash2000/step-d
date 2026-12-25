@@ -1,0 +1,8 @@
+# downloaded files (address, size and checksum of each file are in data/download_log.csv)
+data/raw/
+
+# the letter and my working notes
+paper/
+
+__pycache__/
+.vscode/

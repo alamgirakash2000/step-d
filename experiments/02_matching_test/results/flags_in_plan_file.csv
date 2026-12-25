@@ -1,0 +1,10 @@
+﻿lists,prior_authorization_flag,step_therapy_flag,rows
+all lists,Y,Y,347
+all lists,Y,N,322209
+all lists,N,Y,11749
+all lists,N,N,795059
+the 17 lists of this test,Y,Y,0
+the 17 lists of this test,Y,N,16175
+the 17 lists of this test,N,Y,484
+the 17 lists of this test,N,N,42898
+number of lists with a row that has both flags,Y,Y,58

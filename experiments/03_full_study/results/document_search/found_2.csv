@@ -1,0 +1,6 @@
+formulary_id,status,file,url,page_url,insurer,printed_formulary_id,document_date,tie_evidence,mark_seen,reason
+00026000,found,unitedhealthcare_26000.pdf,https://www.uhc.com/medicare/online_documents/ovation/pdf/pdp/en/2026/Prior_Auth_PPREF_2026.pdf,,UnitedHealthcare,00026000,12/1/2026,Formulary ID# 00026000 printed in the document,yes,
+00026007,found,silverscript_26007.pdf,https://www.aetna.com/medicare/documents/individual/2026/formularies/PA_2026_26007.pdf,,SilverScript (Aetna),26007,12/01/2026,Formulary ID: 26007 printed in the document and in the file name; title SilverScript Choice (PDP) - A1,yes,
+00026003,found,unitedhealthcare_26003.pdf,https://www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCSNP_2026.pdf,,UnitedHealthcare,00026003,12/1/2026,Formulary ID# 00026003 printed in the document,yes,
+00026008,found,silverscript_26008.pdf,https://www.aetna.com/medicare/documents/individual/2026/formularies/PA_2026_26008.pdf,,SilverScript (Aetna),26008,12/01/2026,Formulary ID: 26008 printed in the document and in the file name; title SilverScript Choice (PDP) - A2,yes,
+00026001,found,unitedhealthcare_26001.pdf,https://www.uhc.com/medicare/online_documents/ovation/pdf/pdp/en/2026/Prior_Auth_PSAVE_2026.pdf,,UnitedHealthcare,00026001,12/1/2026,Formulary ID# 00026001 printed in the document,yes,

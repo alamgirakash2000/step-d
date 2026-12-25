@@ -1,0 +1,6 @@
+﻿group,lists,drug_codes,matched_to_one_rule,share_matched_to_one_rule,part_b_or_d_codes,share_without_part_b_or_d_codes,products,products_matched,share_of_products_matched,matched_codes_with_a_mark,marked_yes,share_marked_yes,codes_with_step_therapy_flag,share_with_step_therapy_flag,marked_yes_without_flag,share_marked_yes_without_flag,mean_of_the_list_shares,lowest_list_share,highest_list_share,lists_at_90_or_more
+lists not used to write the rules,14,13289,11804,88.8,1368,96.3,6778,6068,89.5,9430,3915,41.5,0,0.0,3915,100.0,88.6,72.1,95.0,4
+"the same without Sanford, which has the same drug list as Arizona",13,12409,11020,88.8,1287,96.2,6336,5677,89.6,8646,3593,41.6,0,0.0,3593,100.0,88.5,72.1,95.0,4
+the same without Humana,13,12449,11198,90.0,1281,97.4,6430,5774,89.8,9430,3915,41.5,0,0.0,3915,100.0,89.8,85.1,95.0,4
+lists used to write the rules,3,2886,2605,90.3,276,99.8,1522,1250,82.1,2605,1230,47.2,0,0.0,1230,100.0,90.3,90.0,90.8,2
+all lists,17,16175,14409,89.1,1644,97.0,8300,7318,88.2,12035,5145,42.8,0,0.0,5145,100.0,88.9,72.1,95.0,6

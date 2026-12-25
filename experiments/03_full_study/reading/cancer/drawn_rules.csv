@@ -1,0 +1,201 @@
+company,ingredient,rule_id,mark,text_id
+Independence Blue Cross,abiraterone / niraparib,independence_26201-088,no,c001
+Independence Blue Cross,alectinib,independence_26201-088,no,c001
+Independence Blue Cross,asciminib,independence_26201-088,no,c001
+Independence Blue Cross,azacitidine,independence_26201-088,no,c001
+Independence Blue Cross,bexarotene,independence_26201-125,no,c002
+Independence Blue Cross,cabozantinib / cabozantinib,independence_26201-088,no,c001
+Independence Blue Cross,dabrafenib,independence_26201-088,no,c001
+Independence Blue Cross,entrectinib,independence_26201-088,no,c001
+Independence Blue Cross,glasdegib,independence_26201-088,no,c001
+Independence Blue Cross,imlunestrant,independence_26201-088,no,c001
+Independence Blue Cross,inavolisib,independence_26201-088,no,c001
+Independence Blue Cross,lapatinib,independence_26201-088,no,c001
+Independence Blue Cross,larotrectinib,independence_26201-088,no,c001
+Independence Blue Cross,lenvatinib,independence_26201-088,no,c001
+Independence Blue Cross,neratinib,independence_26201-088,no,c001
+Independence Blue Cross,pazopanib,independence_26201-088,no,c001
+Independence Blue Cross,pemigatinib,independence_26201-088,no,c001
+Independence Blue Cross,pralsetinib,independence_26201-088,no,c001
+Independence Blue Cross,quizartinib,independence_26201-088,no,c001
+Independence Blue Cross,ripretinib,independence_26201-088,no,c001
+Independence Blue Cross,sotorasib,independence_26201-088,no,c001
+Independence Blue Cross,taletrectinib,independence_26201-088,no,c001
+Independence Blue Cross,tepotinib,independence_26201-088,no,c001
+Independence Blue Cross,vandetanib,independence_26201-088,no,c001
+Independence Blue Cross,zanubrutinib,independence_26201-018,no,c003
+Geisinger,abiraterone / niraparib,geisinger_26230-015,missing,c004
+Geisinger,alectinib,geisinger_26230-018,missing,c005
+Geisinger,asciminib,geisinger_26230-385,missing,c006
+Geisinger,azacitidine,geisinger_26230-313,missing,c007
+Geisinger,bexarotene,geisinger_26230-055,missing,c008
+Geisinger,cabozantinib / cabozantinib,geisinger_26230-091,missing,c007
+Geisinger,dabrafenib,geisinger_26230-418,missing,c009
+Geisinger,entrectinib,geisinger_26230-373,missing,c010
+Geisinger,glasdegib,geisinger_26230-110,missing,c007
+Geisinger,imlunestrant,geisinger_26230-210,missing,c011
+Geisinger,inavolisib,geisinger_26230-220,missing,c012
+Geisinger,lapatinib,geisinger_26230-455,missing,c013
+Geisinger,larotrectinib,geisinger_26230-482,missing,c014
+Geisinger,lenvatinib,geisinger_26230-252,missing,c015
+Geisinger,neratinib,geisinger_26230-286,missing,c016
+Geisinger,pazopanib,geisinger_26230-488,missing,c007
+Geisinger,pemigatinib,geisinger_26230-329,missing,c017
+Geisinger,pralsetinib,geisinger_26230-175,missing,c018
+Geisinger,quizartinib,geisinger_26230-469,missing,c019
+Geisinger,ripretinib,geisinger_26230-344,missing,c007
+Geisinger,sotorasib,geisinger_26230-264,missing,c020
+Geisinger,taletrectinib,geisinger_26230-195,missing,c021
+Geisinger,tepotinib,geisinger_26230-435,missing,c022
+Geisinger,vandetanib,geisinger_26230-468,missing,c007
+Geisinger,zanubrutinib,geisinger_26230-068,missing,c007
+Priority Health,abiraterone / niraparib,priority_health_26328-006,no,c023
+Priority Health,alectinib,priority_health_26328-007,no,c023
+Priority Health,asciminib,priority_health_26328-237,no,c024
+Priority Health,azacitidine,priority_health_26328-189,no,c023
+Priority Health,bexarotene,priority_health_26328-033,yes,c025
+Priority Health,cabozantinib / cabozantinib,priority_health_26328-054,no,c023
+Priority Health,dabrafenib,priority_health_26328-256,no,c023
+Priority Health,entrectinib,priority_health_26328-231,no,c023
+Priority Health,glasdegib,priority_health_26328-065,no,c023
+Priority Health,imlunestrant,priority_health_26328-126,no,c026
+Priority Health,inavolisib,priority_health_26328-130,no,c026
+Priority Health,lapatinib,priority_health_26328-144,no,c023
+Priority Health,larotrectinib,priority_health_26328-297,no,c023
+Priority Health,lenvatinib,priority_health_26328-147,no,c023
+Priority Health,neratinib,priority_health_26328-172,no,c027
+Priority Health,pazopanib,priority_health_26328-203,no,c023
+Priority Health,pemigatinib,priority_health_26328-204,no,c023
+Priority Health,pralsetinib,priority_health_26328-104,no,c023
+Priority Health,quizartinib,priority_health_26328-288,no,c026
+Priority Health,ripretinib,priority_health_26328-215,no,c023
+Priority Health,sotorasib,priority_health_26328-154,no,c023
+Priority Health,taletrectinib,priority_health_26328-117,no,c026
+Priority Health,tepotinib,priority_health_26328-263,no,c023
+Priority Health,vandetanib,priority_health_26328-046,no,c023
+Priority Health,zanubrutinib,priority_health_26328-040,no,c028
+HealthSun and Simply,abiraterone / niraparib,healthsun_26045-007,no,c029
+HealthSun and Simply,alectinib,healthsun_26045-008,no,c030
+HealthSun and Simply,asciminib,healthsun_26045-222,no,c031
+HealthSun and Simply,azacitidine,healthsun_26045-183,no,c032
+HealthSun and Simply,bexarotene,healthsun_26045-246,no,c030
+HealthSun and Simply,cabozantinib / cabozantinib,healthsun_26045-038,no,c030
+HealthSun and Simply,dabrafenib,healthsun_26045-241,no,c033
+HealthSun and Simply,entrectinib,healthsun_26045-217,no,c034
+HealthSun and Simply,glasdegib,healthsun_26045-048,no,c035
+HealthSun and Simply,imlunestrant,healthsun_26045-108,no,c036
+HealthSun and Simply,inavolisib,healthsun_26045-114,no,c037
+HealthSun and Simply,lapatinib,healthsun_26045-268,no,c038
+HealthSun and Simply,larotrectinib,healthsun_26045-280,no,c039
+HealthSun and Simply,lenvatinib,healthsun_26045-132,no,c030
+HealthSun and Simply,neratinib,healthsun_26045-162,no,c040
+HealthSun and Simply,pazopanib,healthsun_26045-285,no,c030
+HealthSun and Simply,pemigatinib,healthsun_26045-194,yes,c041
+HealthSun and Simply,pralsetinib,healthsun_26045-084,no,c042
+HealthSun and Simply,quizartinib,healthsun_26045-273,no,c043
+HealthSun and Simply,ripretinib,healthsun_26045-203,no,c044
+HealthSun and Simply,sotorasib,healthsun_26045-143,yes,c045
+HealthSun and Simply,taletrectinib,healthsun_26045-101,no,c046
+HealthSun and Simply,tepotinib,healthsun_26045-252,no,c047
+HealthSun and Simply,vandetanib,healthsun_26045-034,no,c030
+HealthSun and Simply,zanubrutinib,healthsun_26045-029,no,c048
+HealthSpring,abiraterone / niraparib,healthspring-007,no,c049
+HealthSpring,alectinib,healthspring-009,no,c050
+HealthSpring,asciminib,healthspring-216,yes,c051
+HealthSpring,azacitidine,healthspring-175,no,c052
+HealthSpring,bexarotene,healthspring-236,no,c053
+HealthSpring,cabozantinib / cabozantinib,healthspring-048,yes,c054
+HealthSpring,dabrafenib,healthspring-233,yes,c055
+HealthSpring,entrectinib,healthspring-210,no,c056
+HealthSpring,glasdegib,healthspring-054,no,c057
+HealthSpring,imlunestrant,healthspring-110,yes,c058
+HealthSpring,inavolisib,healthspring-115,yes,c059
+HealthSpring,lapatinib,healthspring-133,yes,c060
+HealthSpring,larotrectinib,healthspring-265,no,c061
+HealthSpring,lenvatinib,healthspring-136,yes,c062
+HealthSpring,neratinib,healthspring-157,yes,c063
+HealthSpring,pazopanib,healthspring-269,yes,c064
+HealthSpring,pemigatinib,healthspring-182,yes,c065
+HealthSpring,pralsetinib,healthspring-083,no,c066
+HealthSpring,quizartinib,healthspring-260,no,c067
+HealthSpring,ripretinib,healthspring-192,yes,c068
+HealthSpring,sotorasib,healthspring-143,yes,c069
+HealthSpring,taletrectinib,healthspring-099,no,c070
+HealthSpring,tepotinib,healthspring-238,no,c071
+HealthSpring,vandetanib,healthspring-040,no,c072
+HealthSpring,zanubrutinib,healthspring-035,yes,c073
+Wellcare,abiraterone / niraparib,wellcare_26195-005,no,c074
+Wellcare,alectinib,wellcare_26195-007,no,c075
+Wellcare,asciminib,wellcare_26195-214,yes,c076
+Wellcare,azacitidine,wellcare_26195-174,no,c077
+Wellcare,bexarotene,wellcare_26195-026,no,c078
+Wellcare,cabozantinib / cabozantinib,wellcare_26195-039,yes,c079
+Wellcare,dabrafenib,wellcare_26195-227,yes,c080
+Wellcare,entrectinib,wellcare_26195-208,no,c081
+Wellcare,glasdegib,wellcare_26195-047,no,c057
+Wellcare,imlunestrant,wellcare_26195-104,yes,c082
+Wellcare,inavolisib,wellcare_26195-108,yes,c059
+Wellcare,lapatinib,wellcare_26195-127,yes,c083
+Wellcare,larotrectinib,wellcare_26195-260,no,c084
+Wellcare,lenvatinib,wellcare_26195-131,yes,c085
+Wellcare,neratinib,wellcare_26195-154,yes,c086
+Wellcare,pazopanib,wellcare_26195-265,yes,c087
+Wellcare,pemigatinib,wellcare_26195-181,yes,c088
+Wellcare,pralsetinib,wellcare_26195-074,no,c089
+Wellcare,quizartinib,wellcare_26195-255,no,c090
+Wellcare,ripretinib,wellcare_26195-193,yes,c091
+Wellcare,sotorasib,wellcare_26195-138,yes,c092
+Wellcare,taletrectinib,wellcare_26195-094,no,c070
+Wellcare,tepotinib,wellcare_26195-232,no,c093
+Wellcare,vandetanib,wellcare_26195-034,no,c094
+Wellcare,zanubrutinib,wellcare_26195-030,yes,c095
+MCS Classicare,abiraterone / niraparib,mcs_classicare_26265-007,no,c096
+MCS Classicare,alectinib,mcs_classicare_26265-008,no,c097
+MCS Classicare,asciminib,mcs_classicare_26265-228,yes,c098
+MCS Classicare,azacitidine,mcs_classicare_26265-185,yes,c099
+MCS Classicare,bexarotene,mcs_classicare_26265-023,yes,c100
+MCS Classicare,cabozantinib / cabozantinib,mcs_classicare_26265-044,no,c101
+MCS Classicare,dabrafenib,mcs_classicare_26265-247,yes,c102
+MCS Classicare,entrectinib,mcs_classicare_26265-222,yes,c103
+MCS Classicare,glasdegib,mcs_classicare_26265-053,no,c104
+MCS Classicare,imlunestrant,mcs_classicare_26265-124,yes,c105
+MCS Classicare,inavolisib,mcs_classicare_26265-131,no,c106
+MCS Classicare,lapatinib,mcs_classicare_26265-148,yes,c107
+MCS Classicare,larotrectinib,mcs_classicare_26265-285,yes,c108
+MCS Classicare,lenvatinib,mcs_classicare_26265-151,yes,c109
+MCS Classicare,neratinib,mcs_classicare_26265-174,yes,c110
+MCS Classicare,pazopanib,mcs_classicare_26265-193,yes,c111
+MCS Classicare,pemigatinib,mcs_classicare_26265-195,yes,c112
+MCS Classicare,pralsetinib,mcs_classicare_26265-090,no,c113
+MCS Classicare,quizartinib,mcs_classicare_26265-277,no,c114
+MCS Classicare,ripretinib,mcs_classicare_26265-206,yes,c115
+MCS Classicare,sotorasib,mcs_classicare_26265-161,yes,c116
+MCS Classicare,taletrectinib,mcs_classicare_26265-115,no,c117
+MCS Classicare,tepotinib,mcs_classicare_26265-254,no,c118
+MCS Classicare,vandetanib,mcs_classicare_26265-037,no,c119
+MCS Classicare,zanubrutinib,mcs_classicare_26265-033,yes,c120
+UnitedHealthcare,abiraterone / niraparib,unitedhealthcare-006,yes,c121
+UnitedHealthcare,alectinib,unitedhealthcare-007,no,c122
+UnitedHealthcare,asciminib,unitedhealthcare-218,no,c123
+UnitedHealthcare,azacitidine,unitedhealthcare-173,yes,c124
+UnitedHealthcare,bexarotene,unitedhealthcare-028,no,c125
+UnitedHealthcare,cabozantinib / cabozantinib,unitedhealthcare-044,no,c126
+UnitedHealthcare,dabrafenib,unitedhealthcare-239,yes,c127
+UnitedHealthcare,entrectinib,unitedhealthcare-215,no,c128
+UnitedHealthcare,glasdegib,unitedhealthcare-053,no,c129
+UnitedHealthcare,imlunestrant,unitedhealthcare-103,yes,c130
+UnitedHealthcare,inavolisib,unitedhealthcare-110,yes,c131
+UnitedHealthcare,lapatinib,unitedhealthcare-129,yes,c132
+UnitedHealthcare,larotrectinib,unitedhealthcare-276,no,c133
+UnitedHealthcare,lenvatinib,unitedhealthcare-132,no,c134
+UnitedHealthcare,neratinib,unitedhealthcare-158,yes,c135
+UnitedHealthcare,pazopanib,unitedhealthcare-282,no,c136
+UnitedHealthcare,pemigatinib,unitedhealthcare-189,yes,c137
+UnitedHealthcare,pralsetinib,unitedhealthcare-086,no,c138
+UnitedHealthcare,quizartinib,unitedhealthcare-268,no,c139
+UnitedHealthcare,ripretinib,unitedhealthcare-200,yes,c140
+UnitedHealthcare,sotorasib,unitedhealthcare-140,yes,c141
+UnitedHealthcare,taletrectinib,unitedhealthcare-095,no,c142
+UnitedHealthcare,tepotinib,unitedhealthcare-245,no,c143
+UnitedHealthcare,vandetanib,unitedhealthcare-267,no,c144
+UnitedHealthcare,zanubrutinib,unitedhealthcare-033,yes,c145

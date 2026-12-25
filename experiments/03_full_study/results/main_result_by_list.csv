@@ -1,0 +1,15 @@
+﻿insurer,formulary_id,enrollment,left_out,covered_codes,flag_alone,flag_or_insurer_rule,share_flag_alone,share_flag_or_insurer_rule
+UnitedHealthcare,00026002,6479811,106,3512,39,427,1.1,12.2
+Wellcare,00026191,2738152,71,2921,17,411,0.6,14.1
+HealthSpring,00026089,1216678,90,3197,29,437,0.9,13.7
+Aetna,00026010,2673780,109,3639,4,444,0.1,12.2
+Blue Cross Blue Shield of Michigan,00026449,187470,77,3008,59,441,2.0,14.7
+Blue Cross Blue Shield of Arizona,00026225,38522,81,3430,42,364,1.2,10.6
+Quartz,00026450,19202,78,3419,42,349,1.2,10.2
+Martin's Point,00026110,3603,128,3253,24,438,0.7,13.5
+BlueCross BlueShield of Tennessee,00026162,31750,134,3269,0,285,0.0,8.7
+Tufts Medicare Preferred,00026452,116063,101,3463,38,352,1.1,10.2
+Mass General Brigham Health Plan,00026445,18376,124,4033,44,418,1.1,10.4
+Contra Costa Health Plan,00026315,874,110,3696,57,528,1.5,14.3
+Excellus BlueCross BlueShield,00026059,235714,106,3977,21,345,0.5,8.7
+all 13 lists,,13759995,1315,44817,416,5239,0.9,11.7

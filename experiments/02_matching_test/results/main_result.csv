@@ -1,0 +1,52 @@
+﻿lists,number_of_lists,drugs,marked_yes,no_step_therapy_flag,share,different_drug_codes
+all lists with a mark,14,all drugs,5145,5145,100.0,1370
+all lists with a mark,14,cancer drugs,1802,1802,100.0,293
+all lists with a mark,14,other drugs,3343,3343,100.0,1077
+"lists with a mark, not used to write the rules",11,all drugs,3915,3915,100.0,1278
+"lists with a mark, not used to write the rules",11,cancer drugs,1300,1300,100.0,286
+"lists with a mark, not used to write the rules",11,other drugs,2615,2615,100.0,992
+"all lists with a mark, without Sanford",13,all drugs,4823,4823,100.0,1370
+"all lists with a mark, without Sanford",13,cancer drugs,1688,1688,100.0,293
+"all lists with a mark, without Sanford",13,other drugs,3135,3135,100.0,1077
+unitedhealthcare,1,all drugs,388,388,100.0,388
+unitedhealthcare,1,cancer drugs,164,164,100.0,164
+unitedhealthcare,1,other drugs,224,224,100.0,224
+wellcare,1,all drugs,394,394,100.0,394
+wellcare,1,cancer drugs,209,209,100.0,209
+wellcare,1,other drugs,185,185,100.0,185
+healthspring,1,all drugs,408,408,100.0,408
+healthspring,1,cancer drugs,224,224,100.0,224
+healthspring,1,other drugs,184,184,100.0,184
+aetna,1,all drugs,440,440,100.0,440
+aetna,1,cancer drugs,116,116,100.0,116
+aetna,1,other drugs,324,324,100.0,324
+bcbs_michigan,1,all drugs,382,382,100.0,382
+bcbs_michigan,1,cancer drugs,162,162,100.0,162
+bcbs_michigan,1,other drugs,220,220,100.0,220
+sanford,1,all drugs,322,322,100.0,322
+sanford,1,cancer drugs,114,114,100.0,114
+sanford,1,other drugs,208,208,100.0,208
+bcbs_arizona,1,all drugs,322,322,100.0,322
+bcbs_arizona,1,cancer drugs,114,114,100.0,114
+bcbs_arizona,1,other drugs,208,208,100.0,208
+quartz,1,all drugs,307,307,100.0,307
+quartz,1,cancer drugs,114,114,100.0,114
+quartz,1,other drugs,193,193,100.0,193
+martins_point,1,all drugs,414,414,100.0,414
+martins_point,1,cancer drugs,101,101,100.0,101
+martins_point,1,other drugs,313,313,100.0,313
+bcbs_tennessee,1,all drugs,285,285,100.0,285
+bcbs_tennessee,1,cancer drugs,106,106,100.0,106
+bcbs_tennessee,1,other drugs,179,179,100.0,179
+tufts,1,all drugs,314,314,100.0,314
+tufts,1,cancer drugs,170,170,100.0,170
+tufts,1,other drugs,144,144,100.0,144
+mass_general_brigham,1,all drugs,374,374,100.0,374
+mass_general_brigham,1,cancer drugs,137,137,100.0,137
+mass_general_brigham,1,other drugs,237,237,100.0,237
+contra_costa,1,all drugs,471,471,100.0,471
+contra_costa,1,cancer drugs,39,39,100.0,39
+contra_costa,1,other drugs,432,432,100.0,432
+excellus,1,all drugs,324,324,100.0,324
+excellus,1,cancer drugs,32,32,100.0,32
+excellus,1,other drugs,292,292,100.0,292

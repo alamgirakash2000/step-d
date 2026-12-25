@@ -1,0 +1,18 @@
+slug,layout,printed_formulary_id,version,document_date,formulary_id,wrote_rules,tie_from
+unitedhealthcare,products_affected,00026002,,2026-12-01,00026002,no,formulary ID printed in the document
+wellcare,products_affected,00026191,,2026-12-01,00026191,no,formulary ID in the title stored in the PDF (2026 5T Basic PDP 26191)
+healthspring,products_affected,,,2026-12-01,00026089,yes,plan name Assurance PDP is the only plan of that name (HealthSpring Assurance Rx)
+aetna,products_affected,00026010,20,2026-12-01,00026010,yes,formulary ID printed in the document
+bcbs_michigan,products_affected,00026449,23,2026-12-01,00026449,yes,formulary ID printed in the document
+humana,humana,00026399,21,2026-12-01,00026399,no,formulary ID printed in the document
+sanford,products_affected,00026213,19,2026-12-01,00026213,no,formulary ID printed in the document
+bcbs_arizona,products_affected,00026225,19,2026-12-01,00026225,no,formulary ID printed in the document
+quartz,products_affected,,,2026-12-01,00026450,no,all Quartz Medicare Advantage plans (contracts H5262 and H9834) use this one list
+martins_point,groups,,,2026-12-01,00026110,no,plan name Select is the only plan of that name (Generations Advantage Select)
+bcbs_tennessee,groups,,,2026-12-01,00026162,no,all BlueCare Plus plans (contract H3259) use this one list
+tufts,products_affected,,,2026-12-01,00026452,no,all plans named Tufts Medicare Preferred use this one list
+mass_general_brigham,products_affected,,,2026-12-01,00026445,no,"four plan names on the first page: three PPO plans use 00026445 and one HMO-POS plan uses 00026444, and the two lists have the same codes, tiers and flags"
+contra_costa,products_affected,00026315,,2026-12-01,00026315,no,formulary ID printed in the document
+excellus,products_affected,00026059,,2026-12-01,00026059,no,formulary ID in the title stored in the PDF (2026 DP MAPD FID 26059)
+bcbs_north_carolina,groups,,,2026-11-01,00026205,no,all Medicare Advantage plans of this insurer use this one list
+community_first,community_first,,,2026-12-01,00026173,no,both plans of this insurer use this one list

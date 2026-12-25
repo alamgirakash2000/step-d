@@ -1,0 +1,3 @@
+Matching rules frozen on 2026-12-24 16:31:41 (local time)
+File: code/matching_rules.py
+SHA-256: 6bd9dc044d3a7a44b09e13527c2fc6fd1a67bf3b79b8043762d89357afaa824f

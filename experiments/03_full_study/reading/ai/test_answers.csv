@@ -1,0 +1,301 @@
+no,reading_a,uses_a,reading_b,uses_b,reading_c,uses_c,quote_a,quote_b
+1,NO,NONE,NO,NONE,,,Must have at least four migraine days per month,Must have at least four migraine days per month
+2,YES,ALL,YES,ALL,,,contraindication to maximum tolerated doses of a NSAID and colchicine,"patient must have had an inadequate response, intolerance, or contraindication"
+3,NO,NONE,NO,NONE,,,patient has documented diagnosis of paroxysmal nocturnal hemoglobinuria (PNH),patient has documented diagnosis of paroxysmal nocturnal hemoglobinuria
+4,NO,NONE,NO,NONE,,,Must have a confirmed APDS-associated genetic PI3K-delta mutation,Must have a confirmed APDS-associated genetic PI3K-delta mutation
+5,YES,SOME,YES,SOME,,,approve if the patient has tried a prescription oral anti-emetic agent,the patient has tried a prescription oral anti-emetic agent
+6,YES,ALL,YES,ALL,,,intolerance or has a contraindication to standard therapy regimen for,has a contraindication to standard therapy regimen for SLE
+7,YES,SOME,YES,SOME,,,inadequate treatment response to either a topical corticosteroid or,inadequate treatment response to either a topical corticosteroid or a topical
+8,NO,NONE,NO,NONE,,,ROS1-positive non-small cell lung cancer as detected by an approved test,
+9,NO,NONE,NO,NONE,,,Diagnosis of seizures associated with Lennox-Gastaut Syndrome (LGS),Diagnosis of seizures associated with Lennox-Gastaut Syndrome
+10,YES,ALL,YES,ALL,,,Must have previous inadequate response or intolerance to imatinib,Must have previous inadequate response or intolerance to imatinib
+11,YES,SOME,YES,SOME,,,intolerance or has a contraindication to trimethoprim-sulfamethoxazole (TMP-SMX),intolerance or has a contraindication to trimethoprim-sulfamethoxazole (TMP-SMX)
+12,YES,ALL,YES,ALL,,,has received one to three prior systemic treatment regimens,has received one to three prior systemic treatment regimens
+13,NO,NONE,NO,NONE,,,documented diagnosis of chronic kidney disease associated with type 2,
+14,YES,ALL,YES,ALL,,,after a minimum 6-month treatment with a multi-drug regimen,obtained after a minimum 6-month treatment with a multi-drug regimen
+15,YES,ALL,YES,ALL,,,Must have previous inadequate response or intolerance to ruxolitinib,Must have previous inadequate response or intolerance to ruxolitinib (Jakafi)
+16,NO,NONE,NO,NONE,,,,prescribed by or in consultation with an infectious diseases specialist
+17,NO,NONE,NO,NONE,,,receiving a chemotherapy regimen associated with greater than 20% incidence,Patient is receiving a chemotherapy regimen associated with
+18,NO,NONE,NO,NONE,,,,Excluded when used to promote fertility
+19,NO,NONE,NO,NONE,,,The physician has documented the indication for the continued use,"Patients aged less than 65 years, approve"
+20,NO,NONE,NO,NONE,,,NON-SMALL CELL LUNG CANCER- approve,NON-SMALL CELL LUNG CANCER- approve
+21,YES,SOME,YES,SOME,,,intolerance to at least one CNS wakefulness promoting drug,the pt has experienced an inadequate treatment response or intolerance
+22,NO,NONE,NO,NONE,,,,approve if the patient has had a response to therapy
+23,YES,SOME,YES,SOME,,,patient has had an oral bisphosphonate trial of at least,patient has had an oral bisphosphonate trial of at least
+24,YES,ALL,YES,ALL,,,Patient has previously been treated with a covalent BTK inhibitor,Patient has received at least two prior systemic therapies
+25,YES,SOME,YES,SOME,,,"trial and failure, contraindication, or intolerance to one NSAID","trial and failure, contraindication, or intolerance to one NSAID"
+26,YES,SOME,YES,SOME,,,"FAILURE ON, INTOLERANCE TO, OR CONTRAINDICATION TO SILDENAFIL","FAILURE ON, INTOLERANCE TO, OR CONTRAINDICATION TO SILDENAFIL"
+27,YES,ALL,YES,ALL,,,has a contraindication to ONE of the following: A) imiquimod,"The patient has experienced an inadequate treatment response, intolerance"
+28,YES,SOME,YES,SOME,,,"FAILURE ON, INTOLERANCE TO, OR CONTRAINDICATION TO OR USE IN COMBINATION","FAILURE ON, INTOLERANCE TO, OR CONTRAINDICATION TO OR USE IN COMBINATION"
+29,NO,NONE,NO,NONE,,,Individual has a diagnosis of acute myeloid leukemia (AML),Individual has a diagnosis of acute myeloid leukemia (AML)
+30,NOT SURE,NONE,NOT SURE,NONE,,,Disease is relapsed or refractory,pediatric low-grade glioma. Disease is relapsed or refractory
+31,NO,NONE,NO,NONE,,,,
+32,NO,NONE,NO,NONE,,,must have a documented diagnosis of cerebrotendinous xanthomatosis (CTX),
+33,YES,ALL,YES,ALL,,,the patient has tried one Bruton tyrosine kinase inhibitor,the patient has tried at least one systemic chemotherapy regimen
+34,YES,ALL,YES,ALL,,,must have a trial of or contraindication to one non-biologic,must have a trial of or contraindication to one non-biologic DMARD
+35,YES,ALL,YES,ALL,,,Previously treated with a ROS1 kinase inhibitor,Previously treated with a ROS1 kinase inhibitor
+36,YES,ALL,YES,ALL,,,Inadequate response or inability to tolerate one of the following,Inadequate response or inability to tolerate one of the following
+37,YES,SOME,YES,SOME,,,Trial of or contraindication of two proton pump inhibitors,Trial of or contraindication of two proton pump inhibitors
+38,NO,NONE,NO,NONE,,,Diagnosis of rapidly progressing ADPKD,Patient has received Jynarque for less than or equal to
+39,NO,NONE,NO,NONE,,,diagnosis of Fabry disease was confirmed by an enzyme assay,diagnosis of Fabry disease was confirmed by an enzyme assay
+40,YES,SOME,YES,SOME,,,at least 4 weeks with an antidepressant at maximally tolerated,at least 4 weeks with an antidepressant at maximally tolerated dose
+41,NO,NONE,NO,NONE,,,,
+42,NOT SURE,NONE,NO,NONE,NOT SURE,NONE,androgen receptor positive recurrent salivary gland tumor,the requested drug is used in combination with norethindrone acetate
+43,YES,SOME,YES,SOME,,,patient has had an oral bisphosphonate trial of at least,patient has had an oral bisphosphonate trial of at least 1-year duration
+44,NO,NONE,NO,NONE,,,"NSCLC, ATC, Solid Tumors, LGG, BRAF V600 mutation status",
+45,YES,SOME,YES,SOME,,,RECEIVING AT LEAST 12 WKS OF HIGH INTENSITY STATIN,PT HAS BEEN RECEIVING AT LEAST 12 WKS OF HIGH INTENSITY
+46,NO,NONE,NO,NONE,,,inadequate or partial response to surgery or radiotherapy,inadequate or partial response to surgery or radiotherapy
+47,NO,NONE,NO,NONE,,,not a candidate for surgery or that previous surgery was not,patient is not a candidate for surgery
+48,NO,NONE,NO,NONE,,,approve if diagnosis is confirmed by genetic testing,
+49,YES,ALL,YES,ALL,,,Trial and failure or intolerance to Xtandi (enzalutamide),Trial and failure or intolerance to Xtandi (enzalutamide)
+50,YES,SOME,YES,SOME,,,previously treated with at least one systemic therapy regimen,previously treated with at least one systemic therapy regimen
+51,NO,NONE,NO,NONE,,,receiving or will be receiving treatment with myelosuppressive anti-cancer therapy,currently receiving or will be receiving treatment with myelosuppressive anti-cancer therapy
+52,NO,NONE,NO,NONE,,,Unable to swallow or intolerance to aripiprazole tablets,Unable to swallow or intolerance to aripiprazole tablets
+53,NO,NONE,NO,NONE,,,directly associated with delivering insulin to the body,a use that is directly associated with delivering insulin
+54,NO,NONE,NO,NONE,,,"Documented diagnosis of ankylosing spondylitis, non-radiographic axial spondyloarthritis","Documented diagnosis of ankylosing spondylitis, non-radiographic axial spondyloarthritis"
+55,NOT SURE,NONE,NOT SURE,NONE,,,approve if the patient has relapsed or refractory disease,approve if the patient has relapsed or refractory disease
+56,YES,SOME,YES,SOME,,,Following progression on at least one endocrine-based regimen,Following progression on at least one endocrine-based regimen
+57,NO,NONE,NO,NONE,,,The diagnosis has been confirmed by sleep lab evaluation,The diagnosis has been confirmed by sleep lab evaluation
+58,YES,ALL,YES,ALL,,,failed to respond adequately to standard antipsychotic treatment,failed to respond adequately to standard antipsychotic treatment
+59,YES,ALL,YES,ALL,,,"THERAPEUTIC FAILURE ON, INTOLERANCE TO, OR CONTRAINDICATION TO KINERET","THERAPEUTIC FAILURE ON, INTOLERANCE TO, OR CONTRAINDICATION TO KINERET"
+60,YES,ALL,YES,ALL,,,"Trial and failure, contraindication or intolerance to two of the","Trial and failure, contraindication or intolerance to two of the following"
+61,NO,NONE,NO,NONE,,,"recurrent, unresectable, or metastatic disease AND androgen receptor-positive disease","recurrent, unresectable, or metastatic disease AND androgen receptor-positive disease"
+62,NO,NONE,NO,NONE,,,Individual has a right heart catheterization showing all of the,
+63,NOT SURE,NONE,NOT SURE,NONE,,,Diagnosis of relapsed or refractory acute myeloid leukemia (AML),Diagnosis of relapsed or refractory acute myeloid leukemia
+64,NO,NONE,NO,NONE,,,,
+65,NO,NONE,NO,NONE,,,Diagnosis of chronic myelogenous/myeloid leukemia (CML),Diagnosis of chronic myelogenous/myeloid leukemia (CML)
+66,NO,NONE,NO,NONE,,,Prescription must be written by an oncologist,Prescription must be written by an oncologist
+67,NO,NONE,NO,NONE,,,presence of at least one indicated mutation was confirmed by,patient has at least one F508del mutation
+68,NO,NONE,NO,NONE,,,after surgical treatment or inoperable CTEPH to improve exercise capacity,Diagnosis confirmed by right heart catheterization
+69,NO,NONE,NO,NONE,,,new patient must have Ph-positive CML for approval of imatinib,new patient must have Ph-positive CML for approval of imatinib
+70,NO,NONE,NO,NONE,,,A TRIAL OF LEVETIRACETAM ORAL SOLUTION,A TRIAL OF LEVETIRACETAM ORAL SOLUTION
+71,NO,NONE,NO,NONE,,,at least two confirmed low morning serum total testosterone concentrations,at least two confirmed low morning serum total testosterone concentrations
+72,NO,NONE,NO,NONE,,,healthcare provider experienced in injection procedures of the hand,
+73,NO,NONE,NO,NONE,,,Human epidermal growth factor receptor 2 (HER2) [ERBB2] activating mutation,
+74,NO,NONE,NO,NONE,,,Diagnosis of progressing desmoid tumors,Diagnosis of progressing desmoid tumors and 2) Patient requires systemic treatment
+75,NO,NONE,NO,NONE,,,"the disease is recurrent, advanced, or metastatic","the disease is recurrent, advanced, or metastatic"
+76,NOT SURE,NONE,NOT SURE,NONE,,,this will be used for relapsed/refractory disease,this will be used for relapsed/refractory disease
+77,YES,ALL,YES,ALL,,,persistent or recurrent disease on or following two systemic therapies,recurrent disease on or following two systemic therapies
+78,YES,ALL,YES,ALL,,,"FAILURE ON, INTOLERANCE TO, OR CONTRAINDICATION TO TWO OF THE","FAILURE ON, INTOLERANCE TO, OR CONTRAINDICATION TO TWO"
+79,YES,SOME,YES,SOME,,,Patient is statin intolerant as evidenced by an inability to,statin intolerant as evidenced by an inability to tolerate at least
+80,YES,ALL,YES,ALL,,,a trial and failure of two different triptans,a trial and failure of two different triptans
+81,YES,SOME,YES,SOME,,,"patient has a trial and failure, contraindication or intolerance to generic","patient has a trial and failure, contraindication or intolerance to generic"
+82,YES,SOME,YES,SOME,,,resistance or intolerance to at least 2 prior kinase inhibitors,has experienced resistance or intolerance to at least 2 prior kinase
+83,NO,NONE,NO,NONE,,,laboratory test demonstrating deficient acid alpha-glucosidase activity,laboratory test demonstrating deficient acid alpha-glucosidase activity
+84,NO,NONE,NO,NONE,,,patient has not previously received gene replacement therapy,patient has not previously received gene replacement therapy
+85,NO,NONE,NO,NONE,,,Diagnosis confirmed by right heart catheterization,
+86,YES,SOME,YES,SOME,,,"contraindication, or intolerance to one of the following topical therapies",intolerance to one of the following topical therapies: corticosteroids
+87,NO,NONE,NO,NONE,,,Diagnosis of one of the following A.) Idiopathic pulmonary fibrosis,Chronic fibrosing interstitial lung disease with a progressive phenotype
+88,YES,SOME,YES,SOME,,,"trial and failure, contraindication, or intolerance to two oral bisphosphonates",Patient has tried and failed two oral biphosphonates
+89,NO,NONE,NO,NONE,,,"PATIENT WEIGHT, GENOTYPE, HCV-RNA QUANTITY AND DATE OF TEST","PATIENT WEIGHT, GENOTYPE, HCV-RNA QUANTITY AND DATE OF TEST"
+90,YES,SOME,YES,SOME,,,The patient has tried two of the following alternative drugs,The patient has tried two of the following alternative drugs
+91,YES,ALL,YES,ALL,,,persistent or recurrent disease on or following two systemic therapies,recurrent disease on or following two systemic therapies
+92,YES,SOME,YES,SOME,,,Inadequate response or inability to tolerate TWO of the following,Inadequate response or inability to tolerate TWO of the following
+93,NO,NONE,NO,NONE,,,Diagnosis of hallucinations and delusions associated with Parkinsons disease psychosis,
+94,NO,NONE,NO,NONE,,,REQUIRED MEDICAL INFORMATION: Documentation of diagnosis,
+95,YES,ALL,YES,ALL,,,individual has had progression after monotherapy with imatinib and sunitinib,individual has had progression after monotherapy with imatinib and sunitinib
+96,NO,NONE,NO,NONE,,,Documentation of genetic testing confirming diagnosis,
+97,YES,ALL,YES,SOME,,,Refractory to recent (within the last 30 days) treatment with intravenous,treatment with intravenous bisphosphonate therapy
+98,YES,SOME,YES,SOME,,,tried one oral bisphosphonate or cannot take due to swallowing,tried one oral bisphosphonate or cannot take due to swallowing difficulties
+99,NO,NONE,NO,NONE,,,Patient has not previously received an ALK-inhibitor,Patient has not previously received an ALK-inhibitor
+100,YES,SOME,YES,SOME,,,"metastatic disease after progression on one approved therapy (e.g., imatinib",metastatic disease after progression on one approved therapy
+101,NO,NONE,NO,NONE,,,Onychomycosis confirmed by one of the following,Onychomycosis confirmed by one of the following
+102,NO,NONE,NO,NONE,,,,
+103,YES,SOME,YES,ALL,,,inadequate response or inability to tolerate both of the following,inadequate response or inability to tolerate both of the following
+104,NO,NONE,NO,NONE,,,Diagnosis of idiopathic pulmonary fibrosis confirmed by CT scan,
+105,YES,ALL,YES,ALL,,,contraindication to at least one tumor necrosis factor (TNF) inhibitor,has a contraindication to at least one tumor necrosis factor
+106,NO,NONE,NO,NONE,,,chart documentation of laboratory result confirming BRCA mutation,chart documentation of laboratory result confirming BRCA mutation
+107,NO,NONE,NO,NONE,,,REQUIRES A DIAGNOSIS OF CHRONIC MODERATE TO SEVERE PLAQUE PSORIASIS,REQUIRES A DIAGNOSIS OF ACTIVE PSORIATIC ARTHRITIS
+108,NO,NONE,NO,NONE,,,who require systemic therapy and who are radioactive iodine-refractory,who require systemic therapy and who are radioactive iodine-refractory
+109,YES,SOME,YES,SOME,,,"contraindication to, or medical reason for not using glucocorticosteroids",medical reason for not using at least one immunosuppressive agent
+110,NO,NONE,NO,NONE,,,laboratory test demonstrating deficient N-acetylgalactosamine 4-sulfatase,
+111,YES,SOME,YES,SOME,,,Patient has been previously treated with neoadjuvant or adjuvant chemotherapy,previously treated with neoadjuvant or adjuvant chemotherapy
+112,NOT SURE,NONE,NOT SURE,NONE,,,this will be used for relapsed/refractory disease,this will be used for relapsed/refractory disease
+113,NO,NONE,NO,NONE,,,"For Melanoma, and ECD, BRAF V600 mutation status","For Melanoma, and ECD, BRAF V600 mutation status"
+114,NOT SURE,NONE,NOT SURE,NONE,,,Disease is relapsed or refractory,(AML). Disease is relapsed or refractory.
+115,NO,NONE,NO,NONE,,,Breast cancer: Diagnosis of breast cancer,Breast cancer: Diagnosis of breast cancer
+116,YES,ALL,YES,ALL,,,must have documented attempts at levodopa/carbidopa dose and/or frequency adjustment,Patient must have documented attempts at levodopa/carbidopa dose and/or frequency adjustment
+117,NO,NONE,NO,NONE,,,Prescribed by an ophthalmologist or an optometrist,the patient has a recurrence of neurotrophic keratitis
+118,YES,SOME,YES,SOME,,,"progressed after two prior therapies, one of which included Velcade","relapsed or progressed after two prior therapies, one of which included"
+119,NO,NONE,NO,NONE,,,Presence of mesenchymal-epithelial transition (MET) exon 14 skipping positive tumors,
+120,NO,NONE,NO,NONE,,,must be used in combination with standard cytarabine and daunorubicin,must be used in combination with standard cytarabine and daunorubicin induction
+121,YES,SOME,YES,SOME,,,CONTRAINDICATION TO ONE FORMULARY ALTERNATIVE,"THERAPEUTIC FAILURE ON, INTOLERANCE TO , OR CONTRAINDICATION TO ONE FORMULARY"
+122,NO,NONE,NO,NONE,,,used in conjunction with other ammonia-lowering therapies,will be used in conjunction with other ammonia-lowering therapies
+123,NO,NONE,NO,NONE,,,REQUIRES USE IN COMBINATION WITH STANDARD CYTARABINE AND ANTHRACYCLINE INDUCTION,REQUIRES USE IN COMBINATION WITH STANDARD CYTARABINE AND ANTHRACYCLINE INDUCTION
+124,YES,SOME,YES,SOME,,,must have trial of one conventional systemic therapy,must have trial of one conventional systemic therapy
+125,NO,NONE,NO,NONE,,,BRCA-mutation was confirmed by an FDA-approved test for AKEEGA,
+126,YES,ALL,YES,ALL,,,"contraindication to at least one prior systemic therapy (e.g., corticosteroids)",has a contraindication to at least one prior systemic therapy
+127,YES,SOME,YES,SOME,,,patient has tried at least two prior anti-HER2 based regimens,the patient has tried at least two prior anti-HER2 based regimens
+128,NO,NONE,NO,NONE,,,"Diagnosis of acne vulgaris (i.e., acne)","Diagnosis of acne vulgaris (i.e., acne)"
+129,NO,NONE,NO,NONE,,,Diagnosis of non-small cell lung cancer (NSCLC),
+130,YES,SOME,YES,SOME,,,intolerant to a prior therapy such as corticosteroids or immunoglobulins,is intolerant to a prior therapy such as corticosteroids or immunoglobulins
+131,NO,NONE,NO,NONE,,,This drug may be covered under Medicare Part B or D,This drug may be covered under Medicare Part B or D
+132,NO,NONE,NO,NONE,,,,
+133,YES,SOME,YES,SOME,,,contraindication to 1 disease modifying antirheumatic drug (DMARD),"Trial of, medical reason for not using, or contraindication to naproxen"
+134,NO,NONE,NO,NONE,,,the tumor is not amenable to improvement with surgery,the tumor is not amenable to improvement with surgery
+135,YES,ALL,YES,ALL,,,contraindication to one of the following generic products: aripiprazole,"The patient has experienced an inadequate treatment response, intolerance, or has"
+136,NOT SURE,NONE,NOT SURE,NONE,,,"has received at least one prior therapy, or has previously untreated","has received at least one prior therapy, or has previously untreated"
+137,YES,SOME,YES,SOME,,,tried one oral bisphosphonate or cannot take due to swallowing,tried one oral bisphosphonate or cannot take due to swallowing difficulties
+138,YES,SOME,YES,SOME,,,Patient has had progression with at least one endocrine-based regimen,Patient has had progression with at least one endocrine-based regimen
+139,NOT SURE,NONE,NO,NONE,NOT SURE,NONE,Recurrent human epidermal growth factor receptor 2 (HER2)-positive breast cancer,
+140,YES,SOME,YES,SOME,,,"pharmacologic treatment with methotrexate, cyclosporine, or acitretin","Pharmacologic treatment with methotrexate, cyclosporine, or acitretin is contraindicated"
+141,YES,SOME,YES,SOME,,,must have a trial of eltrombopag with an inadequate response,must have a trial of eltrombopag with an inadequate response
+142,YES,ALL,YES,ALL,,,Must have a trial of cantharidin (Ycanth) with inadequate responses,Must have a trial of cantharidin (Ycanth) with inadequate responses
+143,NO,NONE,NO,NONE,,,Diagnosis was confirmed by an enzyme assay demonstrating a deficiency,Diagnosis was confirmed by an enzyme assay
+144,YES,SOME,YES,SOME,,,Inadequate response or inability to tolerate two of the following,Inadequate response or inability to tolerate two of the following
+145,YES,SOME,YES,SOME,,,intolerance to one of the following: Pimecrolimus cream or Tacrolimus ointment,intolerance to one of the following: Pimecrolimus cream or Tacrolimus ointment
+146,NOT SURE,NONE,NOT SURE,NONE,,,Individual is unresponsive to other therapies,Individual is unresponsive to other therapies
+147,NO,NONE,NO,NONE,,,the diagnosis has been confirmed by a fungal diagnostic test,the diagnosis has been confirmed by a fungal diagnostic test
+148,NO,NONE,NO,NONE,,,"Diagnosis of acne vulgaris (i.e., acne)",
+149,NOT SURE,NONE,NOT SURE,NONE,,,positive sputum culture taken after completion of a background multidrug regimen,any positive sputum culture taken after completion of a background multidrug regimen
+150,NO,NONE,NO,NONE,,,the patient is receiving therapy for heart failure,the patient is receiving therapy for heart failure
+151,YES,ALL,YES,ALL,,,Trial and failure or intolerance to one triptan,Trial and failure or intolerance to one triptan
+152,NO,NONE,NO,NONE,,,PRESCRIBER RESTRICTIONS: Prescribed by an oncologist,
+153,NO,NONE,NO,NONE,,,must have chart documentation of lab result confirming BRAFV600E mutation,
+154,NO,NONE,NO,NONE,,,CBC and platelet count. 2. Weight,
+155,NOT SURE,NONE,NOT SURE,NONE,,,"the patient has recurrent, refractory or progressive disease","the patient has recurrent, refractory or progressive disease"
+156,YES,ALL,YES,ALL,,,CONTRAINDICATION TO THE ACUTE USE OF AN ANTIPSYCHOTIC AND A BENZODIAZEPINE,CONTRAINDICATION TO THE ACUTE USE OF AN ANTIPSYCHOTIC AND A BENZODIAZEPINE
+157,YES,ALL,YES,ALL,,,patient has tried at least one systemic chemotherapy regimen,the patient has tried at least one systemic chemotherapy regimen
+158,NO,NONE,NO,NONE,,,to be used in combination with low-dose cytarabine,to be used in combination with low-dose cytarabine
+159,YES,SOME,YES,SOME,,,A TRIAL OF ONE DISEASE-MODIFYING ANTIRHEUMATIC DRUG (DMARD),A TRIAL OF ONE DISEASE-MODIFYING ANTIRHEUMATIC DRUG (DMARD)
+160,NO,NONE,NO,NONE,,,Patient has experienced a first clinical episode and has MRI,
+161,YES,SOME,YES,SOME,,,"Patient has received previous adjuvant chemotherapy (e.g., cisplatin + pemetrexed",Patient has received previous adjuvant chemotherapy
+162,YES,ALL,YES,ALL,,,COVERAGE REQUIRES NO IMPROVEMENT ON CURRENT ENZYME REPLACEMENT THERAPY,COVERAGE REQUIRES NO IMPROVEMENT ON CURRENT ENZYME REPLACEMENT THERAPY (ERT)
+163,NO,NONE,NO,NONE,,,chart documentation of laboratory result confirming the T315I mutation,chart documentation of laboratory result confirming the T315I mutation
+164,NO,NONE,NO,NONE,,,Diagnosis of PBA secondary to a brain injury or neurologic,
+165,NO,NONE,NO,NONE,,,Individual is using for Attention Deficit Hyperactivity Disorder/Attention Deficit Disorder,Individual is using for Attention Deficit Hyperactivity Disorder/Attention Deficit Disorder
+166,NO,NONE,NO,NONE,,,individual has deletion 5q cytogenetic abnormality with or without,individual has deletion 5q cytogenetic abnormality
+167,NO,NONE,NO,NONE,,,the medication will be used in combination with Venclexta,the medication will be used in combination with Venclexta
+168,NO,NONE,NO,NONE,,,had 2 GH stim tests with the following,
+169,NO,NONE,NO,NONE,,,Diagnosis is confirmed through low serum leptin levels,Diagnosis is confirmed through low serum leptin levels
+170,NOT SURE,NONE,NOT SURE,NONE,,,The requested drug will be used as subsequent therapy,The requested drug will be used as subsequent therapy
+171,NO,NONE,NO,NONE,,,POLYCYTHEMIA VERA-patient has erythrocytosis,POLYCYTHEMIA VERA-patient has erythrocytosis
+172,YES,SOME,YES,SOME,,,"must have a documented trial of, contraindication to or a","the member must have a documented trial of, contraindication to"
+173,NO,NONE,NO,NONE,,,"Documented diagnosis of polycystic kidney disease, ultrasound results",
+174,NO,NONE,NO,NONE,,,patient is unable to swallow the tablet formulation,the patient is unable to swallow the tablet formulation
+175,NO,NONE,NO,NONE,,,smoldering subtype of adult T-cell leukemia/lymphoma,the patient has smoldering subtype of adult T-cell leukemia/lymphoma
+176,NO,NONE,NO,NONE,,,Covered for the treatment of type 2 diabetes mellitus,
+177,YES,SOME,YES,SOME,,,must have trial of a topical calcineurin inhibitor,must have trial of a topical calcineurin inhibitor
+178,YES,SOME,YES,SOME,,,CONTRAINDICATION TO A MINIMUM 3 MONTH TRIAL OF FORMULARY ADALIMUMAB,A MINIMUM 3 MONTH TRIAL OF FORMULARY ADALIMUMAB PRODUCT OR ENBREL
+179,YES,ALL,YES,ALL,,,APPROPRIATE STANDARD OF CARE ANTIBACTERIAL REGIMEN WAS USED,STANDARD OF CARE ANTIBACTERIAL REGIMEN WAS USED FOR THE TREATMENT
+180,YES,SOME,YES,SOME,,,pt has tried at least one traditional systemic agent,pt has tried at least one traditional systemic agent
+181,YES,SOME,YES,SOME,,,must have trial of pirfenidone (Esbriet) with inadequate response,must have trial of pirfenidone (Esbriet) with inadequate response
+182,YES,SOME,YES,SOME,,,prior trial and insufficient response to an immunosuppressive therapy,prior trial and insufficient response to an immunosuppressive therapy
+183,NO,NONE,NO,NONE,,,Diagnosis of one of the following: A) Moderate-to-severe plaque psoriasis,Diagnosis of one of the following: A) Moderate-to-severe plaque psoriasis
+184,YES,SOME,YES,SOME,,,"intolerance, or has a contraindication to methotrexate (MTX), or corticosteroids","has a contraindication to methotrexate (MTX), or corticosteroids"
+185,YES,ALL,YES,ALL,,,Inadequate response or inability to tolerate TWO of the following,Inadequate response or inability to tolerate TWO of the following
+186,NO,NONE,NO,NONE,,,lung biopsy reveals the usual interstitial pneumonia (UIP) pattern,a high-resolution computed tomography (HRCT) study of the chest
+187,NO,NONE,NO,NONE,,,Patient must first try IV decitabine,Patient must first try IV decitabine
+188,YES,ALL,YES,ALL,,,"contraindication to at least one prior systemic therapy (e.g., corticosteroids)",has a contraindication to at least one prior systemic therapy
+189,YES,SOME,YES,SOME,,,"at least two of the following: Abilify Maintena, Abilify Asimtufii",for not using at least two of the following: Abilify Maintena
+190,NO,NONE,NO,NONE,,,"Diagnosis of migraine, to be used as preventive treatment","Diagnosis of migraine, to be used as preventive treatment"
+191,YES,ALL,YES,ALL,,,Must have previous inadequate response or intolerance to ruxolitinib,Must have previous inadequate response or intolerance to ruxolitinib
+192,YES,ALL,YES,ALL,,,"somatostatin analog (SSA) therapy, inadequately controlled by SSA therapy","(SSA) therapy, inadequately controlled by SSA therapy"
+193,YES,ALL,YES,ALL,,,Must have tried and failed (defined as an intolerance or,Must have tried and failed (defined as an intolerance
+194,NO,NONE,NO,NONE,,,Pituitary surgery has not been curative for the patient,Pituitary surgery has not been curative for the patient
+195,NO,NONE,NO,NONE,,,Patient has at least one mutation in the cystic fibrosis,Patient has at least one mutation in the cystic fibrosis
+196,YES,ALL,YES,ALL,,,Must have trial and failure of or intolerance to one,Must have trial and failure of or intolerance to one generic
+197,YES,ALL,YES,ALL,,,COVERAGE REQUIRES TRIAL OF BOTH 1) JUBBONTI OR STOBOCLO,COVERAGE REQUIRES TRIAL OF BOTH 1) JUBBONTI OR STOBOCLO
+198,YES,ALL,YES,ALL,,,has a contraindication to both of the following: 1) alpha blocker,"the patient has experienced an inadequate treatment response, intolerance"
+199,NO,NONE,NO,NONE,,,"Documentation of diagnosis, and LFTs","Documentation of diagnosis, and LFTs"
+200,YES,ALL,YES,ALL,,,Patient has been receiving the highest tolerable dose of statin,Patient has been receiving the highest tolerable dose of statin
+201,YES,ALL,YES,ALL,,,COVERAGE REQUIRES A TRIAL OF ARMODAFINIL,COVERAGE REQUIRES A TRIAL OF ARMODAFINIL
+202,NO,NONE,NO,NONE,,,was confirmed by an enzyme assay demonstrating a deficiency,
+203,YES,SOME,YES,SOME,,,Hepatocellular carcinoma (HCC) previously treated with sorafenib,Hepatocellular carcinoma (HCC) previously treated with sorafenib
+204,YES,ALL,YES,ALL,,,"FAILURE ON, INTOLERANCE TO, OR CONTRAINDICATION TO TWO FORMULARY STIMULANTS","FAILURE ON, INTOLERANCE TO, OR CONTRAINDICATION TO TWO FORMULARY STIMULANTS"
+205,YES,SOME,YES,SOME,,,trial of combo tx with an inhaled corticosteroid (ICS),trial of combo tx with an inhaled corticosteroid (ICS)
+206,YES,ALL,YES,ALL,,,"patient must have tried and failed, contraindication or intolerance to","patient must have tried and failed, contraindication or intolerance"
+207,NO,NONE,NO,NONE,,,clinical rationale for why pregabalin capsule cannot be used,clinical rationale for why pregabalin capsule cannot be used
+208,YES,SOME,YES,SOME,,,patient had an intolerance or has a contraindication to sulfamethoxazole/trimethoprim,the patient had an intolerance or has a contraindication to sulfamethoxazole/trimethoprim
+209,NO,NONE,NO,NONE,,,Diagnosis of NSCLC. Disease is metastatic.,Disease is positive for one of the following epidermal growth factor
+210,YES,ALL,YES,ALL,,,already receiving and who are tolerant to around-the-clock opioid therapy,already receiving and who are tolerant to around-the-clock opioid therapy
+211,YES,ALL,YES,ALL,,,not using at least two lines of systemic immunosuppressive therapy,not using at least two lines of systemic immunosuppressive therapy
+212,YES,SOME,YES,SOME,,,patient has tried and experienced an inadequate treatment response or,the patient has tried and experienced an inadequate treatment response
+213,YES,ALL,YES,ALL,,,"contraindication to, or medical reason for not using two generic",medical reason for not using two generic antipsychotics
+214,NO,NONE,NO,NONE,,,Must be at risk of rapidly progressing ADPKD,Must be at risk of rapidly progressing ADPKD
+215,NO,NONE,NO,NONE,,,Diagnosis of Friedreichs ataxia. 2. Baseline laboratory test,
+216,YES,ALL,YES,ALL,,,Patient has tried at least one systemic therapy,Patient has tried at least one systemic therapy
+217,YES,SOME,YES,SOME,,,Must have a trial of one generic bisphosphonate,Must have a trial of one generic bisphosphonate
+218,YES,SOME,YES,SOME,,,"patient is not opioid naive, AND 2) non-opioid therapies have",non-opioid therapies have been tried and are being used
+219,YES,ALL,YES,ALL,,,intolerance to two different immunosuppressant therapies,intolerance to two different immunosuppressant therapies
+220,YES,ALL,YES,ALL,,,Documentation of a trial and failure on an oral bisphosphonate,Documentation of a trial and failure on an oral bisphosphonate
+221,NO,NONE,NO,NONE,,,other causes of pulmonary fibrosis have been excluded,
+222,YES,SOME,YES,SOME,,,patient has had an oral bisphosphonate trial of at least,patient has had an oral bisphosphonate trial of at least 6
+223,YES,ALL,YES,ALL,,,Trial and failure of a laxative in the past 90,Trial and failure of a laxative in the past 90 days
+224,NO,NONE,NO,NONE,,,Must not be using in combination with migalastat (Galafold),Must not be using in combination with migalastat
+225,NO,NONE,NO,NONE,,,"supporting the request, including documentation of leishmaniasis diagnosis","Medical records supporting the request, including documentation of leishmaniasis diagnosis"
+226,YES,ALL,YES,ALL,,,The patient had an inadequate response to therapy with a maximally,The patient had an inadequate response to therapy with a maximally
+227,YES,SOME,YES,SOME,,,REQUIRES DISEASE PROGRESSION ON OR AFTER EGFR TYROSINE KINASE INHIBITOR,REQUIRES DISEASE PROGRESSION ON OR AFTER EGFR TYROSINE KINASE INHIBITOR
+228,NO,NONE,NO,NONE,,,patient is a candidate for systemic therapy or phototherapy,patient is a candidate for systemic therapy or phototherapy
+229,NO,NONE,NO,NONE,,,Diagnosis of bile acid synthesis disorder due to a single,
+230,YES,SOME,YES,SOME,,,Must first try and fail (defined as an intolerance or,For narcolepsy with excessive daytime sleepiness in adults: Must first try
+231,YES,SOME,YES,SOME,,,approve if patient has tried at least one systemic regimen,approve if patient has tried at least one systemic regimen
+232,NO,NONE,NO,NONE,,,Must provide trough plasma ADA activity and trough dAXP levels,Must provide trough plasma ADA activity and trough dAXP levels
+233,YES,SOME,YES,SOME,,,"intolerance, or has a contraindication to methotrexate (MTX)",has a contraindication to methotrexate (MTX)
+234,NO,NONE,NO,NONE,,,The member must have a documented diagnosis of RP,Arcalyst is being used to reduce the risk of recurrence
+235,NO,NONE,NO,NONE,,,,
+236,NO,NONE,NO,NONE,,,Prescribed by or in consultation with a neurologist,
+237,NO,NONE,NO,NONE,,,Diagnosis of polyarticular juvenile idiopathic arthritis,
+238,NO,NONE,NO,NONE,,,approve if the prescriber confirms they have assessed risk,"Patients aged less than 65 years, approve"
+239,YES,ALL,YES,ALL,,,Patient has received at least one prior systemic therapy,Patient has received at least one prior systemic therapy
+240,YES,SOME,YES,SOME,,,Patient has received prior therapy with avapritinib,Patient has received prior therapy with avapritinib
+241,YES,ALL,YES,ALL,,,trial/failure or intolerance to at least two generic oral atypical antipsychotic,trial/failure or intolerance to at least two generic oral atypical antipsychotic
+242,YES,ALL,YES,ALL,,,DIAGNOSIS OF ASTHMA AND TRIAL OF ONE OF THE FOLLOWING,REQUIRES A DIAGNOSIS OF ASTHMA AND TRIAL OF ONE
+243,YES,SOME,YES,SOME,,,"Trial and failure, contraindication or intolerance to a dopamine agonist","Trial and failure, contraindication or intolerance to a dopamine agonist"
+244,YES,ALL,YES,ALL,,,minimum of 6 consecutive months of a multidrug background regimen,after a minimum of 6 consecutive months of a multidrug background
+245,YES,ALL,YES,ALL,,,contraindication to at least ONE triptan 5-HT1 receptor agonist,has a contraindication to at least ONE triptan
+246,NO,NONE,NO,NONE,,,Requested drug will be used for the treatment of erythrocytosis,Requested drug will be used for the treatment of erythrocytosis
+247,YES,ALL,YES,ALL,,,must have trial of pirfenidone (Esbriet) with inadequate response,must have trial of pirfenidone (Esbriet) with inadequate response
+248,NO,NONE,NO,NONE,,,documented diagnosis of ECD with a BRAF V600 mutation,must have a documented diagnosis of ECD with a BRAF V600
+249,YES,ALL,YES,ALL,,,treatment failure with two atypical anti-psychotics,treatment failure with two atypical anti-psychotics
+250,NO,NONE,NO,NONE,,,Individual is using in combination with leucovorin,using in combination with a sulfonamide unless CI or not tolerated
+251,NO,NONE,NO,NONE,,,Adjunctive therapy in chronic management of patients with urea cycle,Adjunctive therapy in chronic management of patients with urea cycle disorders
+252,YES,ALL,YES,ALL,,,DAILY TREATMENT WITH AT LEAST MEDIUM POTENCY TOPICAL CORTICOSTEROID,DAILY TREATMENT WITH AT LEAST MEDIUM POTENCY TOPICAL CORTICOSTEROID
+253,NO,NONE,NO,NONE,,,will not be used in combination with other products indicated,Requested drug will not be used in combination with other products
+254,NO,NONE,NO,NONE,,,in combination with standard cytarabine and anthracycline induction,in combination with standard cytarabine and anthracycline induction
+255,NO,NONE,NO,NONE,,,patient exhibits clinical manifestations of the disease,patient exhibits clinical manifestations of the disease
+256,YES,SOME,YES,SOME,,,Inadequate response or inability to tolerate TWO of the following,Inadequate response or inability to tolerate TWO of the following
+257,NO,NONE,NO,NONE,,,FAILURE ON OR INTOLERANCE TO ORAL EQUIVALENT FORM OF MEDICATION,FAILURE ON OR INTOLERANCE TO ORAL EQUIVALENT FORM OF MEDICATION
+258,NO,NONE,NO,NONE,,,Major depressive disorder (MDD) as adjunctive treatment,Major depressive disorder (MDD) as adjunctive treatment
+259,NO,NONE,NO,NONE,,,must have a documented diagnosis of cutaneous T-cell lymphoma,must have a documented diagnosis of cutaneous T-cell lymphoma
+260,NO,NONE,NO,NONE,,,verified alpha-1 antitrypsin level is less than or equal to,verified alpha-1 antitrypsin level is less than or equal to
+261,YES,ALL,YES,ALL,,,approve if the patient has tried imatinib or avapritinib tablets,the patient has tried imatinib or avapritinib tablets
+262,YES,ALL,YES,ALL,,,"Trial and failure, contraindication, or intolerance to an alpha-blocker","Trial and failure, contraindication, or intolerance to an alpha-blocker"
+263,NO,NONE,NO,NONE,,,laboratory test demonstrating deficient alpha-L-iduronidase activity,
+264,NO,NONE,NO,NONE,,,persistent or recurrent CTEPH after pulmonary endarterectomy (PEA),
+265,YES,SOME,YES,SOME,,,Inadequate response or inability to tolerate at least TWO of,Inadequate response or inability to tolerate at least TWO
+266,YES,SOME,YES,SOME,,,HEPATOCELLULAR CARCINOMA (HCC) REQUIRES A TRIAL OF SORAFENIB,HEPATOCELLULAR CARCINOMA (HCC) REQUIRES A TRIAL OF SORAFENIB
+267,YES,ALL,YES,ALL,,,"Must have a failure, intolerance or contraindication to imatinib and Sprycel","Must have a failure, intolerance or contraindication to imatinib and Sprycel"
+268,NO,NONE,NO,NONE,,,Used in combination with a leuteinizing hormone-release hormone (LHRH) agonist,Used in combination with a leuteinizing hormone-release hormone (LHRH) agonist
+269,YES,ALL,YES,ALL,,,patient is not a candidate for enzyme replacement therapy,patient is not a candidate for enzyme replacement therapy
+270,NO,NONE,NO,NONE,,,PRESCRIBING PHYSICIAN IS AN ONCOLOGIST OR DERMATOLOGIST,
+271,YES,SOME,YES,SOME,,,have progressed on or following prior systemic treatment,have progressed on or following prior systemic treatment
+272,YES,ALL,YES,ALL,,,with generic levetiracetam and at least 1 other generic anticonvulsant,with generic levetiracetam and at least 1 other generic anticonvulsant
+273,NO,NONE,NO,NONE,,,Used in combination with standard cytarabine and anthracycline,Used in combination with standard cytarabine and anthracycline
+274,NO,NONE,NO,NONE,,,the requested drug is used as monotherapy or with docetaxel,the requested drug is used as monotherapy or with docetaxel
+275,NO,NONE,NO,NONE,,,the requested drug will not be used in combination with,the requested drug will not be used in combination with other
+276,YES,ALL,YES,ALL,,,one other generic antiseizure medication,one other generic antiseizure medication
+277,YES,ALL,YES,ALL,,,"intolerance, contraindication, or medical reason why lubiprostone is not acceptable","intolerance, contraindication, or medical reason why lubiprostone is not acceptable"
+278,YES,ALL,YES,ALL,,,received prior treatment with 3 or more kinase inhibitors,have received prior treatment with 3 or more kinase inhibitors
+279,YES,ALL,YES,ALL,,,"intolerance, or has a contraindication to a generic anticonvulsant","The patient has experienced an inadequate treatment response, intolerance"
+280,NO,NONE,NO,NONE,,,Diagnosis of mild to moderate acne vulgaris,Diagnosis of mild to moderate acne vulgaris
+281,YES,ALL,YES,ALL,,,Must have a trial of at least 3 months of an,Must have a trial of at least 3 months of an
+282,YES,SOME,YES,SOME,,,had clinical benefit with anakinra subcutaneous injection,had clinical benefit with anakinra subcutaneous injection
+283,NO,NONE,NO,NONE,,,Plaque psoriasis (PsO)(Initial): (1) Diagnosis of PsO,
+284,YES,SOME,YES,SOME,,,resistant to or intolerant to prior therapy that included imatinib,resistant to or intolerant to prior therapy that included imatinib
+285,YES,SOME,YES,SOME,,,pt has had an oral bisphosphonate trial of at least,pt has had an oral bisphosphonate trial of at least 1-year
+286,NO,NONE,NO,NONE,,,Prophylaxis for premature birth in women with a short,
+287,NO,NONE,NO,NONE,,,Type 2 diabetes mellitus for glycemic control,
+288,NOT SURE,NONE,NOT SURE,NONE,,,women who have not responded adequately to conventional therapy,women who have not responded adequately to conventional therapy
+289,NO,NONE,NO,NONE,,,pretreatment serum erythropoietin level is 500 international units/L or less,patient has adequate iron stores
+290,NO,NONE,NO,NONE,,,Either pituitary surgery has not been curative for the patient,pituitary surgery has not been curative for the patient
+291,YES,SOME,YES,SOME,,,must have failed to respond to or been intolerant of,must have failed to respond to or been intolerant of mycophenolate
+292,YES,SOME,YES,SOME,,,must have a trial of or contraindication to cyclosporine or,must have a trial of or contraindication to cyclosporine or methotrexate
+293,YES,SOME,YES,SOME,,,the patient has a contraindication to ambrisentan (Letairis),the patient has a contraindication to ambrisentan
+294,NO,NONE,NO,NONE,,,patient exhibits clinical manifestation of disease,patient exhibits clinical manifestation of disease
+295,YES,SOME,YES,SOME,,,"tried one other therapy (e.g., systemic corticosteroids, intravenous immunoglobulin","tried one other therapy (e.g., systemic corticosteroids"
+296,NO,NONE,NO,NONE,,,Patient must have laboratory confirmation of homozygous F508del mutation,
+297,YES,SOME,YES,SOME,,,medical contraindication to other available osteoporosis therapies,has a medical contraindication to other available osteoporosis therapies
+298,NO,NONE,NO,NONE,,,"PATIENT IS UNABLE TO SWALLOW TABLETS, CHEWABLE TABLETS","THE PATIENT IS UNABLE TO SWALLOW TABLETS, CHEWABLE TABLETS"
+299,NO,NONE,NO,NONE,,,member was evaluated for active or latent TB infection,evaluated for active or latent TB infection
+300,NO,NONE,NO,NONE,,,,Individual is 2 years of age or older

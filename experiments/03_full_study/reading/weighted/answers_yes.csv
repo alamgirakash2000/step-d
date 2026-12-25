@@ -1,0 +1,217 @@
+id,label_product,label_date,first,uses,cat,quote
+y001,isotretinoin:ORAL,20261104,YES,ALL,B,on two of the following conventional therapy regimens
+y002,Cyltezo,20251223,YES,SOME,C,tried one conventional synthetic DMARD for at least 3 months
+y003,Jakafi,20260720,YES,SOME,A,For polycythemia vera patients must have tried hydroxyurea or peginterferon
+y004,Humira,20251223,YES,SOME,C,Minimum duration of a one-month TF/C/I to one NSAID
+y005,promethazine:ORAL,20261208,YES,SOME,C,approve if the patient has tried a prescription oral anti-emetic agent
+y006,Uptravi,20260528,YES,ALL,C,tried one or is currently taking one oral therapy for PAH
+y007,Jakafi,20260720,YES,SOME,A,intolerance to one of the following: hydroxyurea or interferon therapy
+y008,Emflaza,20261013,YES,ALL,C,trial and failure or intolerance to prednisone or prednisolone
+y009,Butrans,20260501,YES,SOME,A,the patient has taken an immediate-release opioid for at least
+y010,MS Contin,20260814,YES,SOME,A,non-opioid therapies have been tried and are being used
+y011,Lenvima,20261014,YES,SOME,A,the patient has tried at least one systemic therapy
+y012,clorazepate:ORAL,20261214,YES,SOME,C,has a contraindication to at least two agents from the following
+y013,Xpovio,20260512,YES,ALL,A,Patient has tried at least four prior regimens for multiple myeloma
+y014,Stelara,20260908,YES,SOME,C,"tried one traditional systemic agent (e.g., methotrexate [MTX]"
+y015,Steqeyma,20261123,YES,SOME,C,"contraindication, or intolerance to one of the following topical therapies"
+y016,Stelara,20260908,YES,SOME,C,"pharmacologic treatment with methotrexate, cyclosporine, or acitretin"
+y017,Afinitor,20260601,YES,SOME,A,pt has tried at least 1 prior endocrine therapy
+y018,Xolair,20261113,YES,SOME,B,combination therapy with an inhaled corticosteroid (ICS) and additional asthma
+y019,Afinitor,20260601,YES,SOME,A,Disease progressed while on or within 12 months of non-steroidal aromatase
+y020,Xpovio,20260512,YES,ALL,A,"Patient has received at least one prior therapy (e.g., lenalidomide"
+y021,Xolair,20261113,YES,SOME,B,"high-dose ICS [eg, greater than 500 mcg fluticasone propionate equivalent/day]"
+y022,Sprycel,20261016,YES,SOME,E,approve if the patient has tried imatinib or avapritinib
+y023,Revlimid,20230324,YES,SOME,A,in combination with rituximab or has tried at least one other regimen
+y024,Promacta,20261218,YES,SOME,A,"the patient has tried ONE other therapy (e.g., systemic corticosteroids"
+y025,Sympazan,20251201,YES,ALL,E,patient has tried and/or is concomitantly receiving one of the following
+y026,Imbruvica,20251021,YES,SOME,A,patient has tried one conventional systemic treatment for graft versus host disease
+y027,Otezla,20260902,YES,SOME,C,"tried at least one traditional systemic agent (e.g., methotrexate [MTX]"
+y028,armodafinil:ORAL,20261216,NO,NONE,E,patient is concurrently receiving other medication therapy for depression
+y029,Lifyorli,20261130,YES,ALL,A,has tried at least one systemic regimen that includes bevacizumab
+y030,"Lupron Depot, all strengths",20260315 20250918 20250910,YES,SOME,C,"trial and failure, contraindication, or intolerance to one NSAID"
+y031,Revlimid,20230324,YES,SOME,E,"history of failure, contraindication, or intolerance to Rytelo (imetelstat)"
+y032,Promacta,20261218,YES,SOME,A,intolerance to at least one course of immunosuppressive therapy
+y033,Imbruvica,20251021,YES,SOME,A,trial and failure of at least one other systemic therapy
+y034,Talzenna,20261113,NO,NONE,E,Taken in combination with Xtandi (enzalutamide)
+y035,Phyrago,20261004,NO,NONE,D,Trial or intolerance to generic dasatinib
+y036,Lifyorli,20261130,YES,ALL,A,Patient has received one prior bevacizumab-containing systemic treatment regimen
+y037,Xalkori,20261029,YES,SOME,C,"must have a trial of Alecensa, Ensacove or Lorbrena"
+y038,Xeljanz,20261110,YES,ALL,A,3 month trial of at least one tumor necrosis factor
+y039,Enbrel,20241031,YES,SOME,C,approve if the patient has tried one preferred adalimumab product
+y040,Tremfya,20261020,YES,SOME,C,pt has tried at least one traditional systemic agent
+y041,Tasigna,20261203,YES,SOME,E,approve if the patient has tried two of the following
+y042,Ayvakit,20261020,YES,SOME,E,if the patient has tried two of the following
+y043,Sandostatin,20260722,YES,SOME,E,patient has tried at least one antimotility medication
+y044,Afinitor,20260601,YES,SOME,A,progressed after use of at least two FDA-approved therapies
+y045,Xeljanz,20261110,YES,ALL,B,one of the following conventional therapies at maximally tolerated doses
+y046,Adempas,20260813,NO,NONE,E,Diagnosis of PAH was confirmed by right heart catheterization
+y047,Somavert,20251218,YES,ALL,B,"Inadequate response, contraindication, or intolerance to a somatostatin analog"
+y048,Enbrel,20241031,YES,SOME,C,one of the following conventional therapies at maximally tolerated doses
+y049,Tremfya,20261020,YES,SOME,C,"contraindication, or intolerance to one of the following topical therapies"
+y050,Ayvakit,20261020,YES,SOME,E,metastatic disease after progression on one approved therapy
+y051,Lumryz,20260908,YES,SOME,C,"Trial and failure, contraindication, or intolerance to both of the following"
+y052,Sandostatin,20260722,YES,SOME,A,"Inadequate response to surgery, radiotherapy, or dopamine agonist"
+y053,Iclusig,20260814,YES,SOME,A,pt tried at least one other tyrosine kinase inhibitor
+y054,Pomalyst,20250226,YES,SOME,A,MM-approve if the patient has tried at least one other regimen
+y055,Sutent,20260220,YES,SOME,A,approve if the patient has tried imatinib
+y056,Cosentyx,20261116,YES,SOME,C,tried at least one traditional systemic agent
+y057,Ibrance,20261130,NO,NONE,E,this medication will be used in combination with anastrozole
+y058,Venclexta,20261210,YES,SOME,E,the patient has tried at least one systemic regimen
+y059,Dupixent,20260422,YES,SOME,C,received an Rx-strength PPI for at least 8 weeks
+y060,Alunbrig,20260112,YES,SOME,C,"must have a trial of Alecensa, Ensacove or Lorbrena"
+y061,Verzenio,20260918,YES,SOME,A,breast cancer has progressed on at least 1 prior endocrine therapy
+y062,vigabatrin:ORAL,20261210,YES,SOME,A,concomitantly receiving at least two other antiepileptic drugs
+y063,Doptelet,20250813,YES,SOME,A,"tried one other therapy (e.g., systemic corticosteroids, intravenous immunoglobulin"
+y064,Valtoco,20260603,NO,NONE,E,patient is currently receiving maintenance antiseizure medication(s)
+y065,Skyrizi,20261023,YES,SOME,C,tried at least one traditional systemic agent for psoriasis
+y066,Winrevair,20260921,YES,ALL,C,currently receiving at least two other PAH therapies
+y067,Jakafi,20260720,YES,SOME,B,patient has an inadequate response or intolerance to Besremi
+y068,Fetzima,20240430,YES,ALL,C,the patient has a contraindication to TWO of the following
+y069,Fanapt,20260506,YES,ALL,C,has a contraindication to one of the following generic products
+y070,Fanapt,20260506,YES,SOME,C,Approve if the patient has tried two of the following
+y071,desipramine:ORAL,20261209,YES,SOME,C,The patient tried two of the following alternative drugs
+y072,pregabalin:ORAL,20261127,YES,SOME,C,"intolerance, or has a contraindication to generic gabapentin"
+y073,Iclusig,20260814,YES,SOME,A,has failed treatment with two or more alternative tyrosine kinase inhibitors
+y074,Pomalyst,20250226,YES,SOME,A,"Trial, contraindication, or intolerance to one of the following"
+y075,Otezla,20260902,YES,SOME,C,"contraindication, or intolerance to one of the following topical therapies"
+y076,Sutent,20260220,YES,SOME,A,"History of disease progression on, contraindication, or intolerance to Gleevec"
+y077,Cosentyx,20261116,YES,SOME,C,one-month TF/C/I to two non-steroidal anti-inflammatory drugs
+y078,Dupixent,20260422,YES,SOME,C,intolerance (TF/C/I) to one of the following: a) proton pump inhibitors
+y079,Verzenio,20260918,YES,SOME,A,patient has already received at least one prior chemotherapy regimen
+y080,Skyrizi,20261023,YES,SOME,C,"contraindication, or intolerance to one of the following topical therapies"
+y081,Camzyos,20260930,YES,ALL,C,"Trial and failure, contraindication, or intolerance to one of the following"
+y082,Voquezna,20260716,YES,ALL,C,"Trial and failure, contraindication, or intolerance to bismuth quadruple therapy"
+y083,Winrevair,20260921,YES,ALL,C,PAH is symptomatic. Patient is currently on at least two
+y084,Cobenfy,20261125,YES,ALL,C,"Trial and failure, contraindication, or intolerance to one of the following"
+y085,Nucala,20250806,YES,ALL,C,"Trial and failure, CI, or intolerance to CS therapy"
+y086,Tyenne,20260826,YES,SOME,C,TF/C/I to two of the following: Enbrel (etanercept)
+y087,Xpovio,20260512,YES,ALL,A,must have been treated with at least two lines of systemic therapy
+y088,Fycompa,20261204,YES,ALL,C,"intolerance, or has a contraindication to a generic anticonvulsant"
+y089,Pomalyst,20250226,YES,SOME,A,patient has previously received at least two prior therapies
+y090,Humira,20251223,YES,SOME,C,"inadequate treatment response, intolerance, or has a contraindication to methotrexate"
+y091,Panzyga,20250508,YES,SOME,E,has been tried but was unsuccessful or not tolerated
+y092,Cometriq,20261130,YES,SOME,E,"has progressed on one of the first-line therapies, Gavreto"
+y093,Mekinist,20260507,NOT SURE,NONE,E,this will be used for relapsed/refractory disease
+y094,Tafinlar,20260520,NOT SURE,NONE,E,this will be used for relapsed/refractory disease
+y095,Cabometyx,20261130,YES,SOME,A,has been previously treated with at least one other systemic therapy
+y096,Rubraca,20261016,YES,ALL,B,the patient has tried the preferred product Lynparza
+y097,Bosulif,20260528,YES,SOME,E,approve if pt has tried at least one other tyrosine kinase inhibitor
+y098,Fasenra,20260513,YES,SOME,C,currently on systemic CS for at least 4 weeks
+y099,Balversa,20251024,YES,SOME,A,"progressed during or following prior platinum-containing chemotherapy, other chemotherapy"
+y100,Piqray,20261028,YES,ALL,A,progressed on or after at least one prior endocrine-based regimen
+y101,Rinvoq,20261119,YES,SOME,A,trial of at least one tumor necrosis factor inhibitor (TNFi)
+y102,Pemazyre,20260609,YES,SOME,A,has been previously treated with at least one systemic therapy
+y103,Lumakras,20261103,YES,SOME,A,has been previously treated with at least one systemic regimen
+y104,Scemblix,20260922,YES,SOME,A,Patient has tried at least one other tyrosine kinase inhibitor
+y105,Lytgobi,20261104,YES,ALL,A,previously treated with at least one systemic regimen
+y106,Zejula,20260728,YES,ALL,B,they must have a trial of Lynparza prior to approval
+y107,Gleevec,20261208,YES,SOME,E,patient has tried at least one conventional systemic treatment
+y108,Tarceva,20240626,NOT SURE,NONE,E,has chordoma and has tried at least one previous therapy
+y109,clomipramine:ORAL,20261111,YES,ALL,C,"The patient has experienced an inadequate treatment response, intolerance"
+y110,benztropine:ORAL,20261209,YES,SOME,C,inadequate treatment response or intolerance to two of the following
+y111,Xeljanz,20261110,YES,ALL,A,has a contraindication to at least one tumor necrosis factor
+y112,paroxetine:ORAL,20261217,YES,SOME,C,contraindication to one other selective serotonin reuptake inhibitor (SSRI)
+y113,Gilotrif,20251113,YES,SOME,A,must have disease progression after treatment with platinum based chemotherapy
+y114,Ninlaro,20260811,YES,SOME,A,pt had received at least ONE prior regimen for multiple myeloma
+y115,doxepin:ORAL,20261119,YES,ALL,C,The patient tried two of the following alternative drugs
+y116,Xolair,20261113,YES,SOME,B,Pt has inadequate asthma control despite current tx with both
+y117,hydroxyzine:ORAL,20261112,YES,SOME,C,The patient has tried two of the following alternative drugs
+y118,promethazine:ORAL,20261208,YES,SOME,C,The patient has tried two of the following non-HRM alternative drugs
+y119,Stelara,20260908,YES,SOME,C,"pharmacologic treatment with methotrexate, cyclosporine, or acitretin"
+y120,Afinitor Disperz,20260601,YES,SOME,A,Disease progressed while on or within 12 months of non-steroidal aromatase
+y121,Mekinist,20260507,YES,SOME,A,Patient has progressed on or following prior systemic treatment
+y122,Tafinlar,20260520,YES,SOME,A,Patient has progressed on or following prior systemic treatment
+y123,Gilotrif,20251113,YES,SOME,A,squamous disease progressing after previous platinum-based chemotherapy
+y124,Northera,20190701,YES,ALL,C,"intolerance to one of the following agents: Fludrocortisone acetate, midodrine"
+y125,Cabometyx,20261130,YES,SOME,A,Disease has progressed following prior VEGFR-targeted therapy
+y126,Octagam,20240129,YES,SOME,E,"TF/C/I to immunomodulator monotherapy (eg, azathioprine, corticosteroids)"
+y127,Rubraca,20261016,YES,ALL,A,"History of failure, contraindication, or intolerance to androgen receptor-directed therapy"
+y128,Marinol,20230214,YES,SOME,B,intolerance (TF/C/I) to a 5HT-3 receptor antagonist
+y129,Fasenra,20260513,YES,ALL,C,"Trial and failure, contraindication, or intolerance to corticosteroid therapy"
+y130,ORKAMBI,20260324,NO,NONE,E,Patient is unable to swallow oral tablets
+y131,Balversa,20251024,YES,ALL,A,Disease has progressed on or after at least one line
+y132,Piqray,20261028,YES,ALL,A,Disease has progressed on or after an endocrine-based regimen
+y133,Pemazyre,20260609,YES,SOME,A,Patient has been previously treated
+y134,Verquvo,20260121,YES,ALL,C,"Trial and failure, contraindication, or intolerance to two of the following"
+y135,Lumakras,20261103,YES,ALL,A,Patient has received at least one prior systemic therapy
+y136,Kerendia,20261217,YES,ALL,C,Minimum 30-day supply trial of a maximally tolerated dose
+y137,Zoryve cream,20260720,YES,ALL,C,intolerance (TF/C/I) to one of the following topical therapies
+y138,Lytgobi,20261104,NOT SURE,NONE,A,Used as second line or subsequent treatment
+y139,Zejula,20260728,YES,ALL,A,in a complete or partial response to platinum-based chemotherapy
+y140,Opipza,20250130,YES,SOME,C,TF/C/I to quetiapine IR/ER
+y141,Hysingla ER,20260529,YES,SOME,A,patient has taken an immediate-release opioid for at least one week
+y142,Rinvoq,20261119,YES,SOME,B,TF/C/I to one of the following: Pimecrolimus cream or Tacrolimus ointment
+y143,Sprycel,20261016,YES,SOME,E,Patient has received prior therapy with avapritinib
+y144,Bosulif,20260528,YES,SOME,C,"has experienced resistance or intolerance to imatinib, dasatinib, or nilotinib"
+y145,Briviact,20261105,YES,ALL,C,has a contraindication to any of the following: Aptiom
+y146,Tasigna,20261203,YES,SOME,E,Disease has progressed on at least 2 Food
+y147,amitriptyline:ORAL,20261214,YES,SOME,C,The patient tried two of the following alternative drugs
+y148,"Lupron Depot, all strengths",20260315 20250918 20250910,YES,SOME,C,Endometriosis-approve if the pt has tried one of the following
+y149,Jakafi,20260720,YES,SOME,A,polycythemia vera patients must have tried hydroxyurea or peginterferon
+y150,Xcopri,20250825,YES,ALL,C,patient has tried one other anticonvulsant therapy
+y151,promethazine:ORAL,20261208,YES,SOME,C,approve if the patient has tried a prescription oral anti-emetic agent
+y152,"Lupron Depot, all strengths",20260315 20250918 20250910,YES,SOME,C,Endometriosis-approve if the pt has tried one of the following
+y153,Inlyta,20260312,YES,SOME,E,Approve if the patient has tried at least one chemotherapy regimen
+y154,Sirturo,20251017,NO,NONE,E,prescribed as part of a combination regimen with other anti-tuberculosis agents
+y155,Forteo,20260803,YES,SOME,B,tried one oral bisphosphonate or cannot take due to
+y156,Praluent,20260716,YES,ALL,C,tried one high-intensity statin and ezetimibe for 8 weeks
+y157,Lonsurf,20261118,YES,ALL,B,is ineligible for or progressed on checkpoint inhibitor therapy
+y158,Tagrisso,20260914,YES,SOME,C,has completely resected disease and has received previous adjuvant chemotherapy
+y159,Haegarda,20220204,YES,SOME,C,family history of angioedema and the angioedema was refractory to
+y160,Lynparza,20250710,YES,SOME,A,previously treated with at least one androgen receptor directed therapy
+y161,ivermectin:ORAL,20260409,NO,NONE,E,"approve if the patient has classic scabies, treatment resistant scabies"
+y162,Copiktra,20251218,YES,SOME,B,patient has tried at least one Bruton tyrosine kinase inhibitor
+y163,Lorbrena,20260626,YES,SOME,E,"has tried at least one of crizotinib, entrectinib or ceritinib"
+y164,Thalomid,20261124,YES,SOME,E,approve if the patient has tried at least two other therapies
+y165,Tukysa,20261014,YES,SOME,A,has received at least one prior anti-HER2-based regimen in the metastatic
+y166,Fotivda,20261111,YES,ALL,A,has tried at least two other systemic regimens
+y167,Orserdu,20261111,YES,ALL,A,Patient has tried at least one endocrine therapy
+y168,Jaypirca,20261002,YES,ALL,C,CLL/SLL-patient tried at least one Bruton tyrosine kinase (BTK) inhibitor
+y169,Truqap,20260916,YES,SOME,B,has had progression with at least one cyclin-dependent kinase (CDK) 4/6
+y170,Fruzaqla,20260731,YES,ALL,B,patient is ineligible for or progressed on checkpoint inhibitor therapy
+y171,Tyenne,20260826,YES,SOME,C,"tried two of the following: preferred adalimumab product, Enbrel, Rinvoq, tofacitinib"
+y172,Itovebi,20260421,YES,ALL,A,has disease progression while on adjuvant endocrine therapy
+y173,Brinsupri,20260316,NO,NONE,E,pulmonary exacerbations in the last 12 months that resulted in
+y174,Firmagon,20240130,YES,ALL,C,are required to try Eligard prior to approval of Firmagon
+y175,Ayvakit,20261020,YES,SOME,E,failure on at least two Food and Drug Administration (FDA)-approved therapies
+y176,Xalkori,20261029,YES,SOME,C,contraindication to ONE of the following products: Alecensa (alectinib)
+y177,Enbrel,20241031,YES,SOME,C,"intolerance, or has a contraindication to methotrexate (MTX)"
+y178,Tremfya,20261020,YES,SOME,C,"pharmacologic treatment with methotrexate, cyclosporine, or acitretin"
+y179,diazepam:ORAL,20261215,YES,SOME,C,has a contraindication to AT LEAST TWO agents
+y180,trimipramine:ORAL,20260317,YES,SOME,C,The patient tried two of the following alternative drugs: SSRIs
+y181,Seroquel XR,20261203,YES,SOME,C,"intolerance, or contraindication to one of the following generic products"
+y182,Humira,20251223,YES,SOME,C,"inadequate treatment response, intolerance, or has a contraindication to methotrexate"
+y183,Selarsdi,20261111,YES,SOME,C,pt has tried at least one traditional systemic agent
+y184,phenobarbital:ORAL,20261124,NO,NONE,E,approve only if the patient is currently taking phenobarbital
+y185,Fycompa,20261204,YES,ALL,C,"intolerance, or has a contraindication to a generic anticonvulsant"
+y186,Daliresp,20200312,YES,ALL,C,"Trial and failure, intolerance, or contraindication to two prior therapies"
+y187,Inlyta,20260312,YES,SOME,A,"Patient has failed one prior systemic therapy (e.g., chemotherapy)"
+y188,Sirturo,20251017,YES,ALL,B,adverse reactions or resistance to standard drugs used to treat MDR-TB
+y189,Forteo,20260803,YES,SOME,B,"TF/C/I to one bisphosphonate (e.g., alendronate)"
+y190,Corlanor,20261109,YES,ALL,C,"Trial and failure, contraindication or intolerance to one of the following"
+y191,Lonsurf,20261118,YES,ALL,A,treatment with at least two prior lines of chemotherapy
+y192,Tagrisso,20260914,YES,SOME,C,Patient has received previous adjuvant chemotherapy
+y193,Idhifa,20250116,NOT SURE,NONE,A,Disease is relapsed or refractory
+y194,Lynparza,20250710,YES,SOME,A,Patient has been previously treated with neoadjuvant or adjuvant chemotherapy
+y195,vigabatrin:ORAL,20261210,YES,SOME,A,intolerance (TF/C/I) to two formulary anticonvulsants
+y196,Xenazine,20261106,YES,SOME,E,"Trial and failure, contraindication, or intolerance to Haldol (haloperidol)"
+y197,modafinil:ORAL,20261221,YES,SOME,E,intolerance to at least two antidepressants from different classes
+y198,Copiktra,20251218,YES,ALL,A,intolerance to at least two prior therapies for CLL/SLL
+y199,Lorbrena,20260626,YES,SOME,E,Disease has progressed on at least one of the following therapies
+y200,Tukysa,20261014,YES,ALL,A,Patient has been previously treated with an anti-HER2-based regimen
+y201,Onureg,20260612,YES,ALL,A,received previous treatment with an intensive induction chemotherapy regimen
+y202,Fotivda,20261111,YES,ALL,A,Patient has received two or more prior systemic therapies
+y203,alosetron:ORAL,20260630,YES,ALL,A,"Trial and failure, contraindication, or intolerance to an anti-diarrheal agent"
+y204,Orserdu,20261111,YES,ALL,A,Disease has progressed following at least one line of endocrine therapy
+y205,Jaypirca,20261002,YES,ALL,C,Patient has previously been treated with a covalent BTK inhibitor
+y206,Yargesa,20251217,YES,SOME,A,Patient is unable to receive enzyme replacement therapy
+y207,Akeega,20251218,NO,NONE,E,Used in combination with prednisone
+y208,Truqap,20260916,YES,SOME,A,Has progressed on at least one endocrine-based regimen
+y209,Fruzaqla,20260731,YES,ALL,A,Patient has been previously treated with both of the following
+y210,Augtyro,20240613,NOT SURE,NONE,A,"Disease has progressed following treatment, or b) There is no"
+y211,Itovebi,20260421,YES,ALL,A,Used following recurrence on or after completing adjuvant endocrine therapy
+y212,Otezla,20260902,YES,SOME,C,"contraindication, or intolerance to one of the following topical therapies"
+y213,Cialis,20260603,YES,ALL,C,"contraindication, or intolerance to two formulary alpha blockers"
+y214,XIFAXAN,20261120,YES,ALL,C,"Trial and failure, contraindication or intolerance to an antidiarrheal agent"
+y215,"tadalafil, Adcirca",20261209,YES,SOME,E,approve if the patient has tried one calcium channel blocker
+y216,Pomalyst,20250226,YES,SOME,A,MM-approve if the patient has tried at least one other regimen

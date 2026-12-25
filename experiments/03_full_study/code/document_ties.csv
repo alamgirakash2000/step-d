@@ -1,0 +1,60 @@
+﻿slug,document,layout,insurer,printed_formulary_id,version,document_date,formulary_id,tie_from
+unitedhealthcare,unitedhealthcare,products_affected,UnitedHealthcare,00026002,,2026-12-01,00026002,formulary ID printed in the document
+wellcare,wellcare,products_affected,Wellcare,00026191,,2026-12-01,00026191,formulary ID in the title stored in the PDF (2026 5T Basic PDP 26191)
+healthspring,healthspring,products_affected,HealthSpring,,,2026-12-01,00026089,plan name Assurance PDP is the only plan of that name (HealthSpring Assurance Rx)
+aetna,aetna,products_affected,Aetna,00026010,20,2026-12-01,00026010,formulary ID printed in the document
+bcbs_michigan,bcbs_michigan,products_affected,Blue Cross Blue Shield of Michigan,00026449,23,2026-12-01,00026449,formulary ID printed in the document
+humana,humana,humana,Humana,00026399,21,2026-12-01,00026399,formulary ID printed in the document
+sanford,sanford,products_affected,Sanford Health Plan,00026213,19,2026-12-01,00026213,formulary ID printed in the document
+bcbs_arizona,bcbs_arizona,products_affected,Blue Cross Blue Shield of Arizona,00026225,19,2026-12-01,00026225,formulary ID printed in the document
+quartz,quartz,products_affected,Quartz,,,2026-12-01,00026450,all Quartz Medicare Advantage plans (contracts H5262 and H9834) use this one list
+martins_point,martins_point,groups,Martin's Point,,,2026-12-01,00026110,plan name Select is the only plan of that name (Generations Advantage Select)
+bcbs_tennessee,bcbs_tennessee,groups,BlueCross BlueShield of Tennessee,,,2026-12-01,00026162,all BlueCare Plus plans (contract H3259) use this one list
+tufts,tufts,products_affected,Tufts Medicare Preferred,,,2026-12-01,00026452,all plans named Tufts Medicare Preferred use this one list
+mass_general_brigham,mass_general_brigham,products_affected,Mass General Brigham Health Plan,,,2026-12-01,00026445,"four plan names on the first page: three PPO plans use 00026445 and one HMO-POS plan uses 00026444, and the two lists have the same codes, tiers and flags"
+contra_costa,contra_costa,products_affected,Contra Costa Health Plan,00026315,,2026-12-01,00026315,formulary ID printed in the document
+excellus,excellus,products_affected,Excellus BlueCross BlueShield,00026059,,2026-12-01,00026059,formulary ID in the title stored in the PDF (2026 DP MAPD FID 26059)
+bcbs_north_carolina,bcbs_north_carolina,groups,Blue Cross NC,,,2026-11-01,00026205,all Medicare Advantage plans of this insurer use this one list
+community_first,community_first,community_first,Community First Health Plans,,,2026-12-01,00026173,both plans of this insurer use this one list
+wellcare_26195,wellcare_26195,products_affected,Wellcare,,,2026-12-01,00026195,formulary ID in the title stored in the PDF
+humana_26408,humana_26408,humana,Humana,00026408,18,2026-12-01,00026408,formulary ID printed in the document
+humana_26400,humana_26400,humana,Humana,00026400,18,2026-12-01,00026400,formulary ID printed in the document
+humana_26411,humana_26411,humana,Humana,00026411,18,2026-12-01,00026411,formulary ID printed in the document
+humana_26402,humana_26402,humana,Humana,00026402,18,2026-12-01,00026402,formulary ID printed in the document
+wellcare_26187,wellcare_26187,products_affected,Wellcare,,,2026-12-01,00026187,formulary ID in the title stored in the PDF
+wellcare_26329,wellcare_26329,products_affected,Wellcare,,,2026-12-01,00026329,formulary ID in the title stored in the PDF
+humana_26412,humana_26412,humana,Humana,00026412,19,2026-12-01,00026412,formulary ID printed in the document
+wellcare_26330,wellcare_26330,products_affected,Wellcare,,,2026-12-01,00026330,formulary ID in the title stored in the PDF
+wellcare_26188,wellcare_26188,products_affected,Wellcare,,,2026-12-01,00026188,formulary ID in the title stored in the PDF
+unitedhealthcare_26000,unitedhealthcare_26000,products_affected,UnitedHealthcare,00026000,,2026-12-01,00026000,formulary ID printed in the document
+silverscript_26007,silverscript_26007,products_affected,SilverScript,00026007,,2026-12-01,00026007,formulary ID printed in the document
+unitedhealthcare_26003,unitedhealthcare_26003,products_affected,UnitedHealthcare,00026003,,2026-12-01,00026003,formulary ID printed in the document
+silverscript_26008,silverscript_26008,products_affected,SilverScript,00026008,,2026-12-01,00026008,formulary ID printed in the document
+unitedhealthcare_26001,unitedhealthcare_26001,products_affected,UnitedHealthcare,00026001,,2026-12-01,00026001,formulary ID printed in the document
+kaiser_26405,kaiser_26405,kaiser,Kaiser Permanente,,,2025-10-01,00026405,"all Kaiser plans outside Washington use this one list. The California document is used, the other regions have the same rule text"
+healthspring_26096,healthspring_26096,products_affected,HealthSpring,,,2026-12-01,00026096,"all HealthSpring Medicare Advantage plans use this one list, and the page of the insurer links this document for them"
+healthspring_26094,healthspring_26094,products_affected,HealthSpring,,,2026-12-01,00026094,"the page of the insurer links this document for Extra Rx, and all Extra Rx plans use this one list"
+blue_medicarerx_26129,blue_medicarerx_26129,groups,Blue MedicareRx,,,2026-12-01,00026129,"the page of the insurer links this document for Value Plus, and it is the only plan on this list"
+mmm_26393,mmm_26393,mmm,MMM,00026393,,2026-11-01,00026393,formulary ID printed in the document
+healthsun_26045,healthsun_26045,products_affected,HealthSun and Simply,,,2026-12-01,00026045,all HealthSun plans use this one list. The Simply document for the same list has the same text
+optimum_26042,optimum_26042,products_affected,Optimum and Freedom,,,2026-12-01,00026042,"all Optimum and Freedom plans use this one list, and the page of the insurer links this document"
+scan_26456,scan_26456,scan,SCAN,,,2026-12-01,00026456,all SCAN plans use this one list
+mcs_classicare_26265,mcs_classicare_26265,products_affected,MCS Classicare,00026265,,2026-12-01,00026265,formulary ID printed in the document
+alignment_26232,alignment_26232,groups,Alignment Health,,,2026-11-01,00026232,all Alignment plans use this one list
+priority_health_26328,priority_health_26328,products_affected,Priority Health,00026328,24,2026-12-01,00026328,formulary ID printed in the document
+healthfirst_26088,healthfirst_26088,groups,Healthfirst,,,2026-12-01,00026088,the page of the insurer names the two plans of this list for this document
+devoted_26124,devoted_26124,groups,Devoted Health,,,2026-12-01,00026124,the page of the insurer names this document for the plans of this list
+molina_26144,molina_26144,groups,Molina,,,2026-12-01,00026144,"the document names the Molina Medicare Complete Care plans, which use this list"
+bcbs_tennessee_26163,bcbs_tennessee_26163,groups,BlueCross BlueShield of Tennessee,,,2026-12-01,00026163,"the page of the insurer links this document for BlueAdvantage, and all BlueAdvantage plans use this list"
+bcbs_minnesota_26291,bcbs_minnesota_26291,groups,Blue Cross Minnesota,,,2026-11-01,00026291,the page of the insurer for Choice Complete links this document
+devoted_26122,devoted_26122,groups,Devoted Health,,,2026-12-01,00026122,the page of the insurer names this document for the plans of this list
+clover_26082,clover_26082,groups,Clover Health,,,2026-12-01,00026082,"the only 2026 document on the page of the insurer, and the drug names fit this list"
+bcbs_kansas_26285,bcbs_kansas_26285,groups,Blue Cross Blue Shield of Kansas,,,2026-11-01,00026285,"the page of the insurer for Essentials links this document, and Essentials is the only plan on this list"
+devoted_26119,devoted_26124,groups,Devoted Health,,,2026-12-01,00026119,the page of the insurer names this document for the plans of this list
+bcbs_alabama_26219,bcbs_minnesota_26291,groups,Blue Cross Blue Shield of Alabama,,,2026-11-01,00026219,"the page of the insurer for this product links this document, the same as for Blue Cross Minnesota"
+hap_26062,hap_26062,products_affected,HAP,,,2026-12-01,00026062,all HAP plans except one CareSource plan use this one list
+trinity_medigold_26127,trinity_medigold_26127,groups,Trinity Health,,,2026-12-01,00026127,all Trinity Health plans use this one list
+geisinger_26230,geisinger_26230,geisinger,Geisinger,,,2026-12-01,00026230,all Geisinger Gold plans use this one list
+bcbs_minnesota_26288,bcbs_minnesota_26288,groups,Blue Cross Minnesota,,,2026-11-01,00026288,the page of the insurer for Core and Comfort links this document
+independence_26201,independence_26201,products_affected,Independence Blue Cross,,,2026-11-19,00026201,formulary ID in the title stored in the PDF
+upmc_26308,upmc_26308,products_affected,UPMC,,,2026-12-01,00026308,"the document names the UPMC SNP Premier Rx formulary, which is this list"

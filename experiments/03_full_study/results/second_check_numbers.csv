@@ -1,0 +1,5 @@
+﻿only_rules_that,yes_of_200_marked_yes,yes_of_60_marked_no,flag_alone,value,low,high,difference,difference_low,difference_high
+ask for a different drug first,188,1,0.73,12.1,11.3,12.8,11.4,10.4,12.1
+ask for more than the FDA label,106,0,0.73,7.0,6.1,7.9,6.3,5.4,7.2
+cover all uses named in the rule,48,0,0.73,3.6,2.8,4.3,2.8,2.1,3.6
+cover all uses and ask for more than the label,31,0,0.73,2.6,1.9,3.2,1.8,1.3,2.5

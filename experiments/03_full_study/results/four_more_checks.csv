@@ -1,0 +1,31 @@
+﻿what,value
+label: rules compared,147
+label: same category in both readings,137
+label: label asks for no earlier drug,77
+label: stricter than the label,25
+label: follows the label,37
+label: no earlier drug really asked,8
+label: same drug,0
+label: cannot tell,0
+"label: ask for more than the label, all rules","102 of 147, 69.4% (61.5 to 76.3)"
+"label: ask for more than the label, cancer drugs","18 of 41, 43.9% (29.9 to 59.0)"
+"label: ask for more than the label, other drugs","84 of 106, 79.2% (70.6 to 85.9)"
+"main number, only rules that ask for more than the label",8.8 (7.8 to 9.7)
+"main number, only rules for all uses of the drug",5.8 (4.8 to 6.8)
+"main number, rules for all uses that also ask for more than the label",4.4 (3.4 to 5.3)
+spending 2024: total,288.7 billion dollars
+spending 2024: drugs with the flag,"0.27%, 0.8 billion dollars"
+spending 2024: drugs with an insurer rule and no flag,"14.5%, 41.7 billion dollars"
+spending 2024: not joined,0.4%
+fills 2024: total,1711.7 million fills
+fills 2024: drugs with the flag,"0.12%, 2.0 million fills"
+fills 2024: drugs with an insurer rule and no flag,"1.3%, 22.7 million fills"
+fills 2024: not joined,1.8%
+"cancer, 25 drugs, Independence Blue Cross","marked yes 0, text asks 0, mark and text agree 25"
+"cancer, 25 drugs, Geisinger","marked yes 0, text asks 0, mark and text agree 25"
+"cancer, 25 drugs, Priority Health","marked yes 1, text asks 3, mark and text agree 23"
+"cancer, 25 drugs, HealthSun and Simply","marked yes 2, text asks 4, mark and text agree 23"
+"cancer, 25 drugs, HealthSpring","marked yes 13, text asks 12, mark and text agree 24"
+"cancer, 25 drugs, Wellcare","marked yes 13, text asks 12, mark and text agree 24"
+"cancer, 25 drugs, MCS Classicare","marked yes 15, text asks 11, mark and text agree 19"
+"cancer, 25 drugs, UnitedHealthcare","marked yes 11, text asks 10, mark and text agree 22"
