@@ -61,6 +61,8 @@ def main():
     humana = [float(r["share_matched_without_part_b_or_d"]) for r in below]
     old, corrected = first[0], first[1]
     second, agree = table("second_check_numbers"), table("second_check_agreement")
+    group = table("second_check_by_drug_group")
+    group_table = "\n".join(f"| {r['drugs']} | {r['only_rules_that']} | **{r['value']}** ({r['low']} to {r['high']}) | {r['difference']} ({r['difference_low']} to {r['difference_high']}) |" for r in group if r["drugs"] != "all drugs")
     second_table = "\n".join(f"| {r['only_rules_that']} | **{r['value']}** ({r['low']} to {r['high']}) | {r['difference']} ({r['difference_low']} to {r['difference_high']}) |" for r in second)
     text = f"""# Full study: report
 
@@ -129,9 +131,17 @@ Ripha and I read {agree[0]['rules']} rules drawn in proportion to people, each a
 - The mark of the insurer was right for {second[0]['yes_of_200_marked_yes']} of 200 entries marked yes and for {60 - int(second[0]['yes_of_60_marked_no'])} of 60 marked no.
 - AI against people, on {agree[3]['rules']} rules that people had not read before: {agree[3]['same']}, {agree[4]['same']} and {agree[5]['same']} the same for different drug first, more than the label and all uses.
 
+**Second check by drug group, added after all results were seen** (`second_check_by_drug_group.csv`, `gaps_and_mistakes.csv`, `code/step14_drug_groups_and_gaps.py`)
+
+| Drugs | Only rules that | With insurer rules (95% interval) | Difference in points |
+| --- | --- | --- | --- |
+{group_table}
+
+Most rules for cancer drugs do not ask for more than the FDA label. Most rules for other drugs do.
+
 **Numbers of step 11** (`final_numbers.csv`, `code/step11_final_numbers.py`)
 
-For all drugs these are replaced by the second check above. For cancer drugs and other drugs apart they stay. Every rule text is weighted by the drug codes and people that it covers. Texts read by people or AI carry {final[0]['weight_read_in_percent']}% of the weight. The rest is estimated from the random sample of 300 texts. This replaces the first correction, which gave every rule the same weight.
+For all drugs these are replaced by the second check above. For cancer drugs and other drugs apart they were the planned numbers. The letter gives the ones of the second check by people. Every rule text is weighted by the drug codes and people that it covers. Texts read by people or AI carry {final[0]['weight_read_in_percent']}% of the weight. The rest is estimated from the random sample of 300 texts. This replaces the first correction, which gave every rule the same weight.
 
 | Drugs and lists | Only rules that | Flag alone | With insurer rules (95% interval) | Difference in points |
 | --- | --- | --- | --- | --- |

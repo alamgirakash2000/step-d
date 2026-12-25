@@ -8,7 +8,7 @@ from common import RESULTS
 
 GROUPS = [["step1_check_documents.py", "step2_read_documents.py", "main_result.py"], ["step3_drug_lists.py"], ["step4_match.py"],
           ["step1_test_ties.py", "step5_results.py", "step6_rules_to_check.py", "step7_missing_lists.py"], ["step8_check_of_rules.py", "step9_humana.py"], ["step10_four_more_checks.py", "step11_final_numbers.py"],
-          ["step12_draw_second_check.py", "step12_second_check.py", "letter_figure.py"], ["step13_letter_numbers.py", "write_report.py"]]
+          ["step12_draw_second_check.py", "step12_second_check.py", "step14_drug_groups_and_gaps.py", "letter_figure.py"], ["step13_letter_numbers.py", "write_report.py"]]
 
 
 def state():

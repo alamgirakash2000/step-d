@@ -1,0 +1,27 @@
+﻿what,value
+43 lists: codes with prior authorization,38127
+"43 lists: of them, no single rule found",745
+43 lists: no single rule found in %,2.0
+43 lists: points that these codes could add to the main number at most,0.23
+43 lists: main number in % if all of them asked for a different drug first,12.8
+43 lists: number of lists,43
+43 lists: people in %,61.1
+"43 lists: codes with flag in %, weighted by people",0.71
+"43 lists: codes with prior authorization in %, weighted by people",27.05
+Humana: number of lists,6
+Humana: people in %,19.4
+"Humana: codes with flag in %, weighted by people",0.82
+"Humana: codes with prior authorization in %, weighted by people",26.56
+"lists without a mark, not Humana: number of lists",9
+"lists without a mark, not Humana: people in %",5.9
+"lists without a mark, not Humana: codes with flag in %, weighted by people",0.0
+"lists without a mark, not Humana: codes with prior authorization in %, weighted by people",17.02
+lists without a document: number of lists,9
+lists without a document: people in %,4.1
+"lists without a document: codes with flag in %, weighted by people",0.37
+"lists without a document: codes with prior authorization in %, weighted by people",29.91
+"Humana: codes with prior authorization and no single rule found, lowest and highest list in %",16.1 and 17.1
+"Humana: the same in %, weighted by people",16.6
+test of the language model: different rule texts to draw from,5057
+"test of the language model: people YES, model not YES",4
+"test of the language model: people not YES, model YES",0

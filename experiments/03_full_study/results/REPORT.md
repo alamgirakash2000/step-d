@@ -83,9 +83,24 @@ Ripha and I read 233 rules drawn in proportion to people, each alone and without
 - The mark of the insurer was right for 188 of 200 entries marked yes and for 59 of 60 marked no.
 - AI against people, on 137 rules that people had not read before: 137, 133 and 132 the same for different drug first, more than the label and all uses.
 
+**Second check by drug group, added after all results were seen** (`second_check_by_drug_group.csv`, `gaps_and_mistakes.csv`, `code/step14_drug_groups_and_gaps.py`)
+
+| Drugs | Only rules that | With insurer rules (95% interval) | Difference in points |
+| --- | --- | --- | --- |
+| cancer drugs | ask for a different drug first | **47.1** (30.7 to 55.7) | 47.1 (30.6 to 55.7) |
+| cancer drugs | ask for more than the FDA label | **9.0** (4.6 to 13.4) | 9.0 (4.5 to 13.4) |
+| cancer drugs | cover all uses named in the rule | **8.1** (3.9 to 12.3) | 8.1 (3.9 to 12.3) |
+| cancer drugs | cover all uses and ask for more than the label | **2.1** (0.4 to 4.5) | 2.1 (0.4 to 4.5) |
+| other drugs | ask for a different drug first | **8.3** (7.6 to 10.0) | 7.5 (6.8 to 9.4) |
+| other drugs | ask for more than the FDA label | **7.3** (6.5 to 8.8) | 6.5 (5.7 to 8.2) |
+| other drugs | cover all uses named in the rule | **3.2** (2.5 to 4.1) | 2.4 (1.7 to 3.3) |
+| other drugs | cover all uses and ask for more than the label | **2.8** (2.1 to 3.6) | 2.0 (1.3 to 2.8) |
+
+Most rules for cancer drugs do not ask for more than the FDA label. Most rules for other drugs do.
+
 **Numbers of step 11** (`final_numbers.csv`, `code/step11_final_numbers.py`)
 
-For all drugs these are replaced by the second check above. For cancer drugs and other drugs apart they stay. Every rule text is weighted by the drug codes and people that it covers. Texts read by people or AI carry 61.8% of the weight. The rest is estimated from the random sample of 300 texts. This replaces the first correction, which gave every rule the same weight.
+For all drugs these are replaced by the second check above. For cancer drugs and other drugs apart they were the planned numbers. The letter gives the ones of the second check by people. Every rule text is weighted by the drug codes and people that it covers. Texts read by people or AI carry 61.8% of the weight. The rest is estimated from the random sample of 300 texts. This replaces the first correction, which gave every rule the same weight.
 
 | Drugs and lists | Only rules that | Flag alone | With insurer rules (95% interval) | Difference in points |
 | --- | --- | --- | --- | --- |

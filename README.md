@@ -2,11 +2,11 @@
 
 **Step Therapy Embedded in Prior authorization, Part D**
 
-Code and data of the research letter "Step Therapy Requirements in Medicare Part D Prior Authorization Criteria" by Mst Ripha, MBBS, and Alamgir Hossain, MS.
+Code and data of the research letter "Step Therapy Indicators and Prerequisite Drug Requirements in Medicare Part D" by Mst Ripha, MBBS, and Alamgir Hossain, MS.
 
 ## The problem
 
-Medicare drug plans often ask a patient to try another drug first. This is step therapy. Medicare publishes a file that should show which drugs have it, but many insurers write the same demand inside their prior authorization criteria. The public file then shows no step therapy.
+Medicare drug plans often ask a patient to try another drug first. This is step therapy. Medicare publishes a file with a step therapy indicator for every drug, but insurers can also ask for an earlier drug inside their prior authorization criteria, which are published separately. The indicator does not show these requirements.
 
 ## What we did
 
@@ -19,6 +19,8 @@ We joined the 2026 criteria that insurers publish, drug by drug, to the Medicare
 | As stated by the insurers | 0.7% | 12.6% (12.0 to 13.1) |
 | After we verified a sample | 0.7% | 12.1% (11.3 to 12.8) |
 | Only criteria that ask for more than the FDA label | 0.7% | 7.0% (6.1 to 7.9) |
+| The same, cancer drugs | <0.1% | 9.0% (4.6 to 13.4) |
+| The same, other drugs | 0.9% | 7.3% (6.5 to 8.8) |
 
 This is for 43 formularies of 26 companies with 29.7 million enrollees. Every number of the letter, with the file that it comes from, is in [`letter_numbers.csv`](experiments/03_full_study/results/letter_numbers.csv).
 
@@ -48,6 +50,7 @@ All in `experiments/03_full_study/`.
 | Humana criteria, read by a language model | `code/step9_humana.py`, `reading/ai/` (instructions, texts and answers) |
 | Comparison with FDA labels and other checks | `code/step10`, `code/step11`, `reading/label/`, `reading/cancer/`, `reading/weighted/` |
 | Verification in the letter, 233 criteria | `code/step12_draw_second_check.py`, `code/step12_second_check.py`, `reading/second_check/` |
+| Verification by drug group, unmatched codes, lists left out | `code/step14_drug_groups_and_gaps.py` |
 | Figure and numbers of the letter | `code/letter_figure.py`, `code/step13_letter_numbers.py` |
 
 `code/run_all.py` runs every step again from the saved files and compares the results with the ones from before. The environment is in `environment.yml`.

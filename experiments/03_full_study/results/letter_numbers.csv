@@ -15,9 +15,16 @@ Language model: right answers in the test of 300 criteria,296 (98.7%),ai_reading
 "After verification, criteria that ask for more than the FDA label, %",7.0 (6.1 to 7.9),second_check_numbers.csv
 "After verification, criteria that cover all uses named in the rule, %",3.6 (2.8 to 4.3),second_check_numbers.csv
 "After verification, criteria that cover all uses and ask for more than the label, %",2.6 (1.9 to 3.2),second_check_numbers.csv
+"After verification, cancer drugs, criteria that ask for more than the FDA label, %",9.0 (4.6 to 13.4),second_check_by_drug_group.csv
+"After verification, other drugs, criteria that ask for more than the FDA label, %",7.3 (6.5 to 8.8),second_check_by_drug_group.csv
+"After verification, cancer drugs, criteria that ask for a different drug first, %",47.1 (30.7 to 55.7),second_check_by_drug_group.csv
+"After verification, other drugs, criteria that ask for a different drug first, %",8.3 (7.6 to 10.0),second_check_by_drug_group.csv
 "Prerequisite found by the authors: of 200 with, of 60 without a stated prerequisite",188 and 1,second_check_numbers.csv
 "Agreement, two people: different drug first",95.7% (kappa 0.9),second_check_agreement.csv
 "Agreement, two people: all uses or some, both said YES",96.3% (kappa 0.91),second_check_agreement.csv
 "Agreement, two people: more than the label, both said YES",95.0% (kappa 0.9),second_check_agreement.csv
+"Combinations with prior authorization and no unique matching criterion, %",2.0,gaps_and_mistakes.csv
+Weighted % if all of these had required a prerequisite,12.8,gaps_and_mistakes.csv
+"Humana: combinations with prior authorization and no unique matching criterion, %",16.6,gaps_and_mistakes.csv
 "Enrollees of formularies with criteria and in the main count, %",86.4 and 61.1,people_covered.csv
 "Enrollees not included, %",19.5,people_covered.csv
